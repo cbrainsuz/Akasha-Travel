@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import TourGrid from '../../components/TourGrid.astro';
+import Icon from '../../components/Icon.astro';
+import { TOURS } from '../../data/tours';
+
+// hero slider: background + city name shown in the breadcrumb
+const slides = [
+  { img: 'hero-samarkand.jpg', city: 'Samarkand' },
+  { img: 'hero-destinations.jpg', city: 'Bukhara' },
+  { img: 'hero-blog.jpg', city: 'Khiva' },
+  { img: 'hero-tours.jpg', city: 'Samarkand' },
+];
+const C = 'max-w-site mx-auto px-5';
+---
+<BaseLayout title="Uzbekistan Tours — Akasha Travel" description="Samarkand, Bukhara, Khiva and more: tour packages across Uzbekistan." active="destinations">
+<PageHero id="destHero" title="Uzbekistan" img="hero-samarkand.jpg"
+  crumbs={[{ label: 'Home', href: '/' }, { label: 'Destinations', href: '/destinations' }, { label: 'Samarkand' }]}>
+  <Fragment slot="extra">
+    {slides.map((s, i) => (
+      <div class={`dest-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ${i === 0 ? 'opacity-100' : 'opacity-0'}`} data-city={s.city} style={`background-image:url('/assets/img/${s.img}')`}></div>
+    ))}
+    <div class="absolute inset-x-0 bottom-[80px] lg:bottom-[100px] z-10 flex justify-center gap-14 text-white">
+      <button class="dest-prev hover:scale-110 transition" aria-label="Previous"><Icon name="chev-left" class="w-10 h-10 lg:w-12 lg:h-12" /></button>
+      <button class="dest-next hover:scale-110 transition" aria-label="Next"><Icon name="chev-right" class="w-10 h-10 lg:w-12 lg:h-12" /></button></div>
+  </Fragment>
+</PageHero>
+<section class={`${C} pt-14 lg:pt-[80px]`}>
+  <div class="grid lg:grid-cols-2 gap-6 lg:gap-12 text-[14px] lg:text-[17px] font-light text-ink/70 leading-[1.7]">
+    <p>Samarkand is one of the oldest continuously inhabited cities in the world, where history feels alive at every step. Once a key stop on the Silk Road, it blends Persian, Islamic, and Central Asian influences into a unique cultural experience. The iconic Registan Square, with its grand madrasahs covered in intricate blue tilework, creates a sense of scale and beauty that few places can match. Walking through the city, you're surrounded by architectural masterpieces like Shah-i-Zinda and Gur-e-Amir, each telling stories of empires, scholars, and ancient trade routes.</p>
+    <p>Beyond its monuments, Samarkand offers a warm, authentic atmosphere that makes travel here deeply personal. Local bazaars are filled with spices, fresh bread, and traditional sweets, while the pace of life feels relaxed compared to bigger cities. It's a place where you can explore rich history during the day and enjoy simple, memorable moments in the evening—whether it's sharing plov with locals or watching the sun set over centuries-old domes.</p>
+  </div>
+</section>
+<section class={`${C} pt-14 lg:pt-[80px] pb-16 lg:pb-[90px]`}>
+  <h2 class="font-oswald font-semibold uppercase text-center text-[32px] lg:text-[48px] mb-10 lg:mb-[60px]">Available Tour Packages</h2>
+  <TourGrid tours={TOURS} />
+  <div class="text-center mt-14 lg:mt-[80px]"><a href="/tours" class="text-brand text-[17px] lg:text-[21px] font-medium border-b border-brand pb-0.5 hover:text-brand-dark">See More Packages</a></div>
+</section>
+</BaseLayout>

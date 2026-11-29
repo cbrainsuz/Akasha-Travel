@@ -1,0 +1,11 @@
+---
+interface Props { big: string; small: string; bigColor?: string; class?: string; size?: string }
+const {
+  big, small, bigColor = 'text-[#F3F3F3]', class: cls = '',
+  size = 'text-[60px] sm:text-[120px] lg:text-[170px] 2xl:text-[200px]',
+} = Astro.props;
+---
+<div class={`relative text-center select-none overflow-hidden ${cls}`}>
+  <div aria-hidden="true" class={`font-oswald font-bold uppercase leading-none ${size} ${bigColor}`}>{big}</div>
+  <h2 class="absolute inset-0 flex items-center justify-center text-brand font-light uppercase tracking-[0.3em] text-[16px] sm:text-[22px] lg:text-[30px] px-4">{small}</h2>
+</div>

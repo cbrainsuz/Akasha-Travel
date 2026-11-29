@@ -1,0 +1,9 @@
+---
+import TourCard from './TourCard.astro';
+import type { Tour } from '../data/tours';
+interface Props { tours: Tour[]; id?: string }
+const { tours, id } = Astro.props;
+---
+<div id={id} class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-[30px]">
+  {tours.map((t) => <TourCard tour={t} />)}
+</div>

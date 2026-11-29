@@ -1,0 +1,27 @@
+---
+// Card with bottom title; on hover reveals the dark overlay from the design.
+import Icon from './Icon.astro';
+import MetaRow from './MetaRow.astro';
+import type { Tour } from '../data/tours';
+interface Props { tour: Tour }
+const { tour: t } = Astro.props;
+const href = `/tours/${t.slug}`;
+const price = t.price.toLocaleString('en-US');
+---
+<article class="tour-card group relative rounded-[20px] overflow-hidden aspect-[487/459] bg-ink text-white" data-region={t.region} data-category={t.category} data-months={t.months.join(' ')}>
+  <img src={`/assets/img/${t.img}`} alt={t.title} loading="lazy" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent transition duration-300 group-hover:opacity-0"></div>
+  <a href={href} class="absolute inset-x-0 bottom-0 p-6 lg:p-8 transition duration-300 group-hover:opacity-0">
+    <h3 class="text-[19px] lg:text-[23px] leading-snug font-medium mb-3">{t.title}</h3>
+    <MetaRow tour={t} />
+  </a>
+  <div class="absolute inset-0 bg-[#3a3a3a]/80 backdrop-blur-[1px] flex flex-col items-center justify-center text-center px-8 lg:px-12 opacity-0 group-hover:opacity-100 transition duration-300">
+    <h3 class="text-[20px] lg:text-[25px] leading-snug font-medium">{t.title}</h3>
+    <div class="flex items-center gap-10 text-[14px] lg:text-[15px] font-light mt-6">
+      <span class="flex items-center gap-2"><Icon name="money" class="w-5 h-5" />from ${price}</span>
+      <span class="flex items-center gap-2"><Icon name="clock" class="w-5 h-5" />{t.duration}</span>
+    </div>
+    <p class="mt-4 text-[14px] lg:text-[16px] font-light text-white/85 leading-relaxed">{t.teaser}</p>
+    <a href={href} class="mt-6 inline-block border-[1.5px] border-white rounded-lg px-5 py-2.5 text-[14px] lg:text-[16px] font-medium hover:bg-white hover:text-ink transition">Learn More</a>
+  </div>
+</article>

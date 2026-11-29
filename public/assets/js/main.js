@@ -1,0 +1,127 @@
+// Akasha Travel – site interactions (vanilla JS)
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+  // Mobile menu
+  const btn = $('#menuBtn'), menu = $('#mobileMenu');
+  if (btn && menu) btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+  // Accordions: only one open at a time per group
+  ['.faq', '.itin'].forEach(sel => {
+    const items = $$(sel);
+    items.forEach(d => d.addEventListener('toggle', () => {
+      if (d.open) items.forEach(o => { if (o !== d) o.open = false; });
+    }));
+  });
+
+  // Demo forms (no backend): show a confirmation
+  $$('.js-fake-form').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault();
+    let msg = f.querySelector('.form-msg');
+    if (!msg) { msg = document.createElement('p'); msg.className = 'form-msg mt-5 text-brand text-[15px]'; f.appendChild(msg); }
+    msg.textContent = f.dataset.success || 'Thank you!';
+    f.reset();
+  }));
+  $$('.js-file').forEach(inp => inp.addEventListener('change', () => {
+    const out = inp.closest('form').querySelector('.js-file-names');
+    if (out) out.textContent = Array.from(inp.files).map(f => f.name).join('; ') || 'No photo selected';
+  }));
+
+  // Booking form total
+  const bf = $('#bookForm');
+  if (bf) {
+    const price = +bf.dataset.price, g = $('#bkGuests'), x = $('#bkExtra'), out = $('#bkTotal');
+    const calc = () => {
+      const [a, k] = g.value.split(',').map(Number);
+      const total = price * a + Math.round(price * 0.5) * k + +x.value;
+      out.textContent = '$ ' + total.toLocaleString('en-US');
+    };
+    g.addEventListener('change', calc); x.addEventListener('change', calc); calc();
+    bf.addEventListener('submit', e => { e.preventDefault(); $('#bkMsg').classList.remove('hidden'); });
+  }
+
+  // Tours filter
+  const grid = $('#tourGrid');
+  if (grid) {
+    const cards = $$('.tour-card', grid);
+    const params = new URLSearchParams(location.search);
+    const apply = () => {
+      const r = $('#fRegion').value, c = $('#fCategory').value, m = $('#fMonth').value;
+      let shown = 0;
+      cards.forEach(card => {
+        const ok = (!r || card.dataset.region === r) && (!c || card.dataset.category === c) && (!m || card.dataset.months.split(' ').includes(m));
+        card.style.display = ok ? '' : 'none'; if (ok) shown++;
+      });
+      $('#noTours').classList.toggle('hidden', shown > 0);
+    };
+    $('#fSearch').addEventListener('click', apply);
+    // Pre-filter from homepage search (destination=City, Country)
+    const dest = (params.get('destination') || '').split(',')[0].trim().toLowerCase();
+    if (dest && $('#fRegion').querySelector(`option[value="${dest}"]`)) { $('#fRegion').value = dest; apply(); }
+    const date = params.get('date');
+    if (date) { const mm = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ')[new Date(date).getMonth()]; if (mm) { $('#fMonth').value = mm; apply(); } }
+  }
+
+  // Destination hero slider
+  const hero = $('#destHero');
+  if (hero) {
+    const slides = $$('.dest-slide', hero), crumb = $('[data-crumb-last]', hero);
+    $('.hero-bg', hero).style.display = 'none';
+    let i = 0, timer;
+    const show = n => {
+      slides[i].classList.replace('opacity-100', 'opacity-0');
+      i = (n + slides.length) % slides.length;
+      slides[i].classList.replace('opacity-0', 'opacity-100');
+      if (crumb) crumb.textContent = slides[i].dataset.city;
+    };
+    const auto = () => { clearInterval(timer); timer = setInterval(() => show(i + 1), 6000); };
+    $('.dest-prev', hero).addEventListener('click', () => { show(i - 1); auto(); });
+    $('.dest-next', hero).addEventListener('click', () => { show(i + 1); auto(); });
+    auto();
+  }
+
+  // Blog: category + search filtering
+  const pg = $('#postGrid');
+  if (pg) {
+    const posts = [$('#postFeatured .post-card'), ...$$('.post-card', pg)];
+    const chips = $$('.cat-chip');
+    const params = new URLSearchParams(location.search);
+    const slug = s => s.toLowerCase().replace(/ & /g, '-').replace(/ /g, '-');
+    let cat = params.get('cat') || '', q = (params.get('q') || '').toLowerCase();
+    const search = $('#blogSearch'); if (search) search.value = q;
+    const run = () => {
+      let shown = 0;
+      posts.forEach(p => {
+        const ok = (!cat || slug(p.dataset.cat) === cat) && (!q || p.dataset.text.includes(q));
+        p.style.display = ok ? '' : 'none'; if (ok) shown++;
+      });
+      chips.forEach(c => {
+        const on = cat ? slug(c.dataset.cat) === cat : c.dataset.cat === 'Travel';
+        c.classList.toggle('bg-brand', on); c.classList.toggle('text-white', on); c.classList.toggle('bg-soft', !on);
+      });
+      $('#recentTitle').textContent = cat ? chips.find(c => slug(c.dataset.cat) === cat)?.dataset.cat || 'Recent Articles' : q ? `Results for “${q}”` : 'Recent Articles';
+      $('#noPosts').classList.toggle('hidden', shown > 0);
+    };
+    chips.forEach(c => c.addEventListener('click', e => {
+      e.preventDefault(); const s = slug(c.dataset.cat); cat = cat === s ? '' : s;
+      history.replaceState(null, '', cat ? `?cat=${cat}` : location.pathname); run();
+    }));
+    if (search) search.addEventListener('input', () => { q = search.value.trim().toLowerCase(); run(); });
+    if (search) search.form.addEventListener('submit', e => e.preventDefault());
+    if (cat || q) run();
+  }
+
+  // Contact: prefill destination request
+  const cm = $('#contactMsg'), dq = new URLSearchParams(location.search).get('destination');
+  if (cm && dq) cm.value = `Hi! I'm interested in a trip to ${dq}. `;
+
+  // Lightbox for tour gallery
+  const links = $$('.js-lightbox');
+  if (links.length) {
+    const lb = document.createElement('div'); lb.id = 'lightbox'; lb.innerHTML = '<img alt="">'; document.body.appendChild(lb);
+    links.forEach(a => a.addEventListener('click', e => { e.preventDefault(); lb.querySelector('img').src = a.href; lb.classList.add('open'); }));
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+  }
+})();

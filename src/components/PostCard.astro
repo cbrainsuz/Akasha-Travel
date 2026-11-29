@@ -1,0 +1,11 @@
+---
+import type { Post } from '../data/posts';
+interface Props { post: Post; big?: boolean }
+const { post: p, big = false } = Astro.props;
+const text = `${p.title} ${p.excerpt}`.toLowerCase();
+---
+<a href={`/blog/${p.slug}`} class="post-card group block" data-cat={p.category} data-text={text}>
+  <div class={`rounded-[20px] overflow-hidden ${big ? 'aspect-[962/664]' : 'aspect-[447/326]'}`}><img src={`/assets/img/${p.img}`} alt="" loading={big ? undefined : 'lazy'} class="w-full h-full object-cover group-hover:scale-105 transition duration-700"></div>
+  <p class="mt-5 text-brand uppercase tracking-[0.3em] text-[12px] lg:text-[13px]">{p.category}</p>
+  <h3 class={`mt-2 ${big ? 'text-[22px] lg:text-[28px]' : 'text-[18px] lg:text-[22px]'} font-medium leading-snug group-hover:text-brand transition`}>{p.title}</h3>
+</a>

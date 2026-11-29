@@ -1,0 +1,31 @@
+---
+interface Crumb { label: string; href?: string }
+interface Props {
+  /** may contain <br> */
+  title: string;
+  crumbs: Crumb[];
+  img: string;
+  titleClass?: string;
+  id?: string;
+}
+const {
+  title, crumbs, img, id,
+  titleClass = 'text-[40px] sm:text-[72px] lg:text-[110px] 2xl:text-[130px]',
+} = Astro.props;
+---
+<section id={id} class="hero relative h-[400px] sm:h-[520px] md:h-[680px] 2xl:h-[900px] overflow-hidden bg-ink">
+  <div class="hero-bg absolute inset-0 bg-cover bg-center" style={`background-image:url('/assets/img/${img}')`}></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/30"></div>
+  <slot name="extra" />
+  <div class="relative h-full flex flex-col items-center justify-center text-center text-white px-5 pt-20 lg:pt-10">
+    <div class="flex items-center gap-2.5 lg:gap-4 text-[12px] sm:text-[14px] lg:text-[16px] mb-2">
+      {crumbs.map((c, i) => (
+        <>
+          {i > 0 && <span class="opacity-90">|</span>}
+          {c.href ? <a href={c.href} class="hover:underline">{c.label}</a> : <span class="font-medium" data-crumb-last>{c.label}</span>}
+        </>
+      ))}
+    </div>
+    <h1 class={`font-oswald font-bold uppercase leading-[1.05] tracking-tight ${titleClass}`} set:html={title}></h1>
+  </div>
+</section>

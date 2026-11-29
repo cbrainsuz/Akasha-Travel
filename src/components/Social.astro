@@ -1,0 +1,10 @@
+---
+import Icon from './Icon.astro';
+interface Props { darkBg?: boolean }
+const { darkBg = true } = Astro.props;
+const c = darkBg ? 'bg-white text-ink hover:bg-brand hover:text-white' : 'bg-ink text-white hover:bg-brand';
+const networks = ['facebook', 'twitter', 'instagram'];
+---
+{networks.map((n) => (
+  <a href="#" aria-label={n} class={`w-[52px] h-[52px] rounded-full ${c} flex items-center justify-center transition`}><Icon name={n} class={n !== 'instagram' ? 'w-8 h-8' : 'w-7 h-7'} /></a>
+))}
