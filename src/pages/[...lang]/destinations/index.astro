@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Icon from '../../../components/Icon.astro';
+import { langParams, localizePath, type Lang } from '../../../i18n/config';
+import { useTranslations } from '../../../i18n/ui';
+import { getContent } from '../../../data/i18n';
+
+export const getStaticPaths = langParams;
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const { destinations } = getContent(lang);
+---
+<BaseLayout title={u.meta.destinations.title} description={u.meta.destinations.description} active="destinations">
+<PageHero title={u.destinations.title} crumbs={[{ label: u.common.home, href: L('/') }, { label: u.destinations.title }]} img="hero-destinations.jpg" />
+<section class="max-w-site mx-auto px-5 py-16 lg:py-[110px]">
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-[30px]">
+    {destinations.map((d) => (
+      <a id={d.key} href={L(d.href)} class="group relative rounded-[20px] overflow-hidden aspect-[487/459] block text-white scroll-mt-10">
+        <img src={`/assets/img/${d.img}`} alt={d.name} loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/5 to-transparent"></div>
+        <div class="absolute left-8 bottom-8">
+          <h3 class="text-[26px] lg:text-[36px] font-medium">{d.name}</h3>
+          <p class="flex items-center gap-2 text-[15px] lg:text-[18px] font-light mt-1"><Icon name="pin" class="w-4 h-5" />{u.common.toursCount(d.tours)}</p>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+</BaseLayout>

@@ -1,33 +1,42 @@
 ---
 import Icon from './Icon.astro';
-import { DESTINATIONS } from '../data/site';
-import { TOURS } from '../data/tours';
+import { LOCALES, LANG_LABELS, HTML_LANG, localizePath, stripLang, pageLang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
+import { getContent } from '../data/i18n';
 
 interface Props { active?: string }
 const { active = '' } = Astro.props;
+const lang = pageLang(Astro.currentLocale, Astro.url);
+const u = useTranslations(lang);
+const { destinations, tours } = getContent(lang);
+const L = (p: string) => localizePath(p, lang);
 const linkCls = (key: string) => (key === active ? 'text-white font-medium' : 'text-white/90 hover:text-white');
 
 const dropdowns = [
-  { key: 'destinations', label: 'Destinations', href: '/destinations', width: 'w-56',
-    items: DESTINATIONS.map((d) => ({ label: d.name, href: d.href })), footer: null },
-  { key: 'tours', label: 'Tours', href: '/tours', width: 'w-80',
-    items: TOURS.map((t) => ({ label: t.title, href: `/tours/${t.slug}` })),
-    footer: { label: 'All tour packages →', href: '/tours' } },
+  { key: 'destinations', label: u.nav.destinations, href: L('/destinations'), width: 'w-56',
+    items: destinations.map((d) => ({ label: d.name, href: L(d.href) })), footer: null },
+  { key: 'tours', label: u.nav.tours, href: L('/tours'), width: 'w-80',
+    items: tours.map((t) => ({ label: t.title, href: L(`/tours/${t.slug}`) })),
+    footer: { label: u.nav.allTours, href: L('/tours') } },
 ];
 const plain = [
-  { key: 'about', label: 'About', href: '/about' },
-  { key: 'blog', label: 'Blog', href: '/blog' },
-  { key: 'contact', label: 'Contact', href: '/contact' },
+  { key: 'about', label: u.nav.about, href: L('/about') },
+  { key: 'blog', label: u.nav.blog, href: L('/blog') },
+  { key: 'contact', label: u.nav.contact, href: L('/contact') },
 ];
 const mobile = [
-  ['Home', '/'], ['Destinations', '/destinations'], ['Tours', '/tours'],
-  ['About', '/about'], ['Blog', '/blog'], ['Contact', '/contact'],
+  [u.nav.home, L('/')], [u.nav.destinations, L('/destinations')], [u.nav.tours, L('/tours')],
+  [u.nav.about, L('/about')], [u.nav.blog, L('/blog')], [u.nav.contact, L('/contact')],
 ];
+
+// language switcher: same page in each language
+const here = stripLang(Astro.url.pathname.replace(/(.)\/$/, '$1'));
+const langs = LOCALES.map((l) => ({ code: l, label: LANG_LABELS[l], href: localizePath(here, l), current: l === lang }));
 ---
 <header class="absolute inset-x-0 top-0 z-40">
-  <div class="flex items-center justify-between pl-4 pr-4 lg:pl-[30px] lg:pr-[160px] 2xl:pr-[258px] pt-4 lg:pt-6">
-    <a href="/" class="shrink-0"><img src="/assets/img/logo-white.png" alt="Akasha Travel" class="w-[130px] lg:w-[190px] 2xl:w-[225px] h-auto"></a>
-    <nav class="hidden lg:flex items-center gap-12 2xl:gap-[72px] text-[15px] 2xl:text-[17px] -mt-4">
+  <div class="flex items-center justify-between pl-4 pr-4 lg:pl-[30px] lg:pr-8 xl:pr-[160px] 2xl:pr-[258px] pt-4 lg:pt-6">
+    <a href={L('/')} class="shrink-0"><img src="/assets/img/logo-white.png" alt="Akasha Travel" class="w-[130px] lg:w-[190px] 2xl:w-[225px] h-auto"></a>
+    <nav class="hidden lg:flex items-center gap-7 xl:gap-12 2xl:gap-[72px] whitespace-nowrap text-[15px] 2xl:text-[17px] -mt-4">
       {dropdowns.map((dd) => (
         <div class="relative group">
           <a href={dd.href} class={`flex items-center gap-1.5 ${linkCls(dd.key)} transition py-4`}>{dd.label}<Icon name="chev-down" class="w-3.5 h-3.5" /></a>
@@ -41,11 +50,24 @@ const mobile = [
       ))}
       {plain.map((l) => <a href={l.href} class={`${linkCls(l.key)} transition`}>{l.label}</a>)}
     </nav>
-    <a href="/contact" class="hidden lg:inline-flex -mt-4 items-center border-[1.5px] border-white text-white uppercase font-medium text-[15px] 2xl:text-[18px] px-5 py-3 rounded-lg hover:bg-white hover:text-ink transition">Send Request</a>
-    <button id="menuBtn" class="lg:hidden text-white p-2" aria-label="Open menu"><Icon name="menu" class="w-8 h-8" /></button>
+    <div class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 whitespace-nowrap -mt-4">
+      <div class="relative group">
+        <button type="button" class="flex items-center gap-1.5 text-white/90 hover:text-white transition py-4 text-[15px] 2xl:text-[17px]" aria-haspopup="true" aria-label={`${u.nav.language}: ${LANG_LABELS[lang]}`}>{LANG_LABELS[lang]}<Icon name="chev-down" class="w-3.5 h-3.5" /></button>
+        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition duration-200 z-50">
+          <div class="w-28 bg-white rounded-xl shadow-card py-2 overflow-hidden">
+            {langs.map((x) => <a href={x.href} hreflang={HTML_LANG[x.code]} lang={HTML_LANG[x.code]} data-lang-link aria-current={x.current ? 'true' : undefined} class={`block px-5 py-2.5 text-[15px] hover:bg-soft hover:text-brand ${x.current ? 'text-brand font-medium' : 'text-ink'}`}>{x.label}</a>)}
+          </div>
+        </div>
+      </div>
+      <a href={L('/contact')} class="inline-flex items-center border-[1.5px] border-white text-white uppercase font-medium text-[15px] 2xl:text-[18px] px-5 py-3 rounded-lg hover:bg-white hover:text-ink transition">{u.nav.sendRequest}</a>
+    </div>
+    <button id="menuBtn" class="lg:hidden text-white p-2" aria-label={u.nav.openMenu}><Icon name="menu" class="w-8 h-8" /></button>
   </div>
   <div id="mobileMenu" class="hidden lg:hidden mx-4 mt-2 rounded-2xl bg-ink/95 backdrop-blur text-white px-6 py-4 text-[16px]">
     {mobile.map(([n, h]) => <a href={h} class="block py-3 border-b border-white/10">{n}</a>)}
-    <a href="/contact" class="mt-4 mb-2 block text-center border border-white rounded-lg py-3 uppercase font-medium">Send Request</a>
+    <a href={L('/contact')} class="mt-4 mb-2 block text-center border border-white rounded-lg py-3 uppercase font-medium">{u.nav.sendRequest}</a>
+    <div class="flex flex-wrap justify-center gap-2 pt-3 pb-1" aria-label={u.nav.language}>
+      {langs.map((x) => <a href={x.href} hreflang={HTML_LANG[x.code]} lang={HTML_LANG[x.code]} data-lang-link aria-current={x.current ? 'true' : undefined} class={`min-w-[48px] text-center rounded-md px-3 py-2 text-[14px] font-medium ${x.current ? 'bg-white text-ink' : 'text-white/80 border border-white/20'}`}>{x.label}</a>)}
+    </div>
   </div>
 </header>

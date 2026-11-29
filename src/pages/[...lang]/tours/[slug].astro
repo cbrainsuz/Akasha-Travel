@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHero from '../../../components/PageHero.astro';
+import MetaRow from '../../../components/MetaRow.astro';
+import Icon from '../../../components/Icon.astro';
+import { TOURS } from '../../../data/tours';
+import { esc } from '../../../lib/html';
+import { langParams, localizePath, type Lang } from '../../../i18n/config';
+import { useTranslations } from '../../../i18n/ui';
+import { getContent } from '../../../data/i18n';
+
+export function getStaticPaths() {
+  return langParams().flatMap(({ params, props }) =>
+    TOURS.map((tour) => ({ params: { ...params, slug: tour.slug }, props: { ...props, slug: tour.slug } })));
+}
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const { tours, toursBySlug, pages } = getContent(lang);
+const t = toursBySlug[slug];
+const base = TOURS.find((x) => x.slug === slug)!; // English original (for the "1 Day" check)
+const review = pages.home.testimonials[1];
+
+const [g0, ...gRest] = t.gallery;
+const others = tours.filter((x) => x.slug !== t.slug);
+const idx = tours.indexOf(t);
+const rec = [5, 6, 7].map((k) => others[(idx + k) % others.length]);
+const guests = [[1, 0], [2, 0], [2, 1], [2, 2], [3, 0], [4, 0], [4, 2]].map(([a, k]) => ({
+  value: `${a},${k}`, selected: a === 2 && k === 1, label: u.tour.guestLabel(a, k),
+}));
+const time = (s: string) => s.replace(/^Day (\d+)$/, (_, n) => u.tour.day(n));
+const titleHtml = esc(t.title).replace(' – ', ' –<br>');
+const C = 'max-w-site mx-auto px-5';
+---
+<BaseLayout title={`${t.title} — ${u.meta.tourSuffix}`} description={t.teaser} active="tours">
+<PageHero title={titleHtml} img={t.hero} titleClass="text-[28px] sm:text-[44px] lg:text-[62px] 2xl:text-[72px] max-w-[1100px]"
+  crumbs={[{ label: u.common.home, href: L('/') }, { label: u.nav.tours, href: L('/tours') }, { label: t.location }]} />
+<section class={`${C} pt-12 lg:pt-[50px]`}>
+  <div class="grid lg:grid-cols-[minmax(0,1fr)_400px] 2xl:grid-cols-[minmax(0,1fr)_440px] gap-12 lg:gap-[70px]">
+    <div class="min-w-0">
+      <div class="grid grid-cols-[1.05fr_1fr] gap-3 lg:gap-[12px]">
+        <a href={`/assets/img/${g0}`} class="js-lightbox rounded-[10px] overflow-hidden aspect-[425/404] block"><img src={`/assets/img/${g0}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500"></a>
+        <div class="grid grid-cols-2 gap-3 lg:gap-[12px]">
+          {gRest.slice(0, 4).map((x, i) => (
+            <a href={`/assets/img/${x}`} class="js-lightbox rounded-[10px] overflow-hidden block aspect-[205/196] relative"><img src={`/assets/img/${x}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500">{i === 3 && x !== 'tour-g-dark.jpg' && <span class="absolute inset-0 bg-black/45 flex items-center justify-center font-oswald text-white text-[30px] lg:text-[54px]">20+</span>}</a>
+          ))}
+        </div>
+      </div>
+      <div class="lg:px-2">
+        <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px] mt-10">{u.tour.overview}</h2>
+        <p class="mt-3 text-[15px] lg:text-[17px] font-light text-ink/75 leading-relaxed">{t.overview}</p>
+        <div class="grid grid-cols-2 gap-y-5 gap-x-6 mt-7 text-[14px] lg:text-[16px] max-w-[560px]">
+          <span class="flex items-center gap-3"><span class="text-brand"><Icon name="pin" class="w-5 h-5" /></span>{u.tour.inCountry(t.location)}</span>
+          <span class="flex items-center gap-3"><span class="text-brand"><Icon name="clock" class="w-5 h-5" /></span>{base.duration === '1 Day' ? u.tour.fullDay : t.duration}</span>
+          <span class="flex items-center gap-3"><span class="text-brand"><Icon name="money" class="w-5 h-5" /></span>{u.tour.startFrom(t.price)}</span>
+          <span class="flex items-center gap-3"><span class="text-brand"><Icon name="user" class="w-5 h-5" /></span>{t.group}</span>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-10 mt-12">
+          <div><h3 class="font-oswald font-semibold uppercase text-[26px] lg:text-[34px]">{u.tour.included}</h3><ul class="mt-5 space-y-3 text-[14px] lg:text-[16px] font-light">{t.included.map((x) => <li class="flex items-center gap-3"><span class="text-brand"><Icon name="check" class="w-5 h-5" /></span>{x}</li>)}</ul></div>
+          <div><h3 class="font-oswald font-semibold uppercase text-[26px] lg:text-[34px]">{u.tour.notIncluded}</h3><ul class="mt-5 space-y-3 text-[14px] lg:text-[16px] font-light">{t.not_included.map((x) => <li class="flex items-center gap-3"><span class="text-brand"><Icon name="x" class="w-5 h-5" /></span>{x}</li>)}</ul></div>
+        </div>
+
+        <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px] mt-16 lg:mt-[80px] mb-7">{u.tour.itinerary}</h2>
+        <div class="space-y-4">
+          {t.itinerary.map((s, i) => (
+            <details class={`itin bg-white rounded-[16px] border border-gray-100 ${i === 0 ? 'shadow-card' : ''} px-5 lg:px-7 py-5`} open={i === 0}>
+              <summary class="flex items-center gap-6 lg:gap-10 cursor-pointer list-none">
+                <span class="font-oswald text-brand text-[22px] lg:text-[28px] font-medium w-[64px] lg:w-[84px] shrink-0">{time(s.time)}</span>
+                <span class="flex-1 text-[16px] lg:text-[20px]">{s.title}</span>
+                <span class="itin-ico text-ink/70 transition"><Icon name="chev-down" class="w-5 h-5 lg:w-6 lg:h-6" /></span>
+              </summary>
+              <div class="lg:pl-[124px] pt-5 pb-3">
+                <div class="rounded-[14px] overflow-hidden aspect-[600/240]"><img src={`/assets/img/${s.img}`} alt="" loading="lazy" class="w-full h-full object-cover"></div>
+                <p class="mt-4 text-[14px] lg:text-[16px] font-light text-ink/75 leading-relaxed">{s.text}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+
+        <div class="relative mt-16 lg:mt-[90px]">
+          <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px] mb-7">{u.tour.reviews}</h2>
+          <img src="/assets/icons/Dots_Ornament.svg" alt="" class="hidden lg:block absolute right-0 top-0 w-[150px]">
+          <div class="relative bg-white rounded-[20px] shadow-card px-8 lg:px-12 py-10 max-w-[740px]">
+            <p class="text-[15px] lg:text-[17px] font-light text-ink/75 leading-relaxed">{review.q}</p>
+            <div class="flex items-center justify-between mt-10">
+              <div class="flex items-center gap-5"><img src="/assets/img/avatar-2.jpg" alt="" class="w-[60px] h-[60px] lg:w-[68px] lg:h-[68px] rounded-full object-cover"><div><p class="text-[16px] lg:text-[18px]">Rupert Green</p><p class="text-[13px] lg:text-[14px] font-light text-ink/70">{review.f}</p></div></div>
+              <img src="/assets/img/google-reviews.png" alt={u.common.googleReviews} class="w-[100px] lg:w-[120px]">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="relative">
+      <form id="bookForm" class="lg:sticky lg:top-6 bg-white rounded-[16px] shadow-[0_10px_50px_rgba(0,0,0,0.10)] p-6 lg:p-8" data-price={t.price}>
+        <h3 class="font-oswald font-semibold uppercase text-[26px] lg:text-[30px]">{u.tour.join}</h3>
+        <p class="mt-1.5 text-[13px] lg:text-[14px] font-light text-ink/75">{u.tour.joinText}</p>
+        <label class="block mt-5 text-[14px] font-medium">{u.tour.fullName}<span class="text-brand">*</span>
+          <input required type="text" placeholder={u.tour.namePh} class="mt-2 w-full bg-soft rounded-lg px-5 py-3.5 text-[14px] font-light outline-none focus:ring-2 focus:ring-brand/40"></label>
+        <label class="block mt-4 text-[14px] font-medium">{u.tour.startDate}<span class="text-brand">*</span>
+          <input required type="date" value="2026-05-03" class="mt-2 w-full bg-soft rounded-lg px-5 py-3.5 text-[14px] font-light text-ink/70 outline-none focus:ring-2 focus:ring-brand/40"></label>
+        <label class="block mt-4 text-[14px] font-medium">{u.tour.guests}<span class="text-brand">*</span>
+          <span class="relative block mt-2"><select id="bkGuests" class="appearance-none w-full bg-soft rounded-lg px-5 py-3.5 text-[14px] font-light text-ink/70 outline-none">{guests.map((o) => <option value={o.value} selected={o.selected}>{o.label}</option>)}</select><span class="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 text-brand"><Icon name="chev-down" class="w-4 h-4" /></span></span></label>
+        <label class="block mt-4 text-[14px] font-medium">{u.tour.extras}
+          <span class="relative block mt-2"><select id="bkExtra" class="appearance-none w-full bg-soft rounded-lg px-5 py-3.5 text-[14px] font-light text-ink/70 outline-none"><option value="0">{u.tour.extraOpts[0]}</option><option value="60" selected>{u.tour.extraOpts[1]}</option><option value="90">{u.tour.extraOpts[2]}</option><option value="120">{u.tour.extraOpts[3]}</option></select><span class="pointer-events-none absolute right-5 top-1/2 -translate-y-1/2 text-brand"><Icon name="chev-down" class="w-4 h-4" /></span></span></label>
+        <div class="flex items-end justify-between mt-6">
+          <div><p class="text-[14px] font-medium">{u.tour.total}</p><p id="bkTotal" class="font-oswald font-semibold text-[28px] lg:text-[32px] leading-tight">$ 0</p></div>
+          <button class="bg-brand hover:bg-brand-dark text-white rounded-md px-6 py-3 text-[14px] lg:text-[15px] transition">{u.tour.book}</button>
+        </div>
+        <p id="bkMsg" class="hidden mt-4 text-brand text-[14px]">{u.tour.booked}</p>
+      </form>
+    </aside>
+  </div>
+</section>
+
+<section class={`${C} pt-16 lg:pt-[110px] pb-16 lg:pb-[110px]`}>
+  <h2 class="font-oswald font-semibold uppercase text-center text-[28px] lg:text-[36px] mb-10 lg:mb-[70px]">{u.tour.recommend}</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-[40px] max-w-[1520px] mx-auto">
+    {rec.map((r) => (
+      <a href={L(`/tours/${r.slug}`)} class="group relative rounded-[20px] overflow-hidden aspect-[487/459] block text-white">
+        <img src={`/assets/img/${r.img}`} alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+        <div class="absolute inset-x-0 bottom-0 p-6 lg:p-8"><h3 class="text-[19px] lg:text-[23px] leading-snug font-medium mb-3">{r.title}</h3><MetaRow tour={r} /></div>
+      </a>
+    ))}
+  </div>
+</section>
+</BaseLayout>

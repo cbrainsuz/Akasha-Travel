@@ -1,11 +1,4 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
+import NotFound from '../views/NotFound.astro';
 ---
-<BaseLayout title="Page not found — Akasha Travel" description="This page could not be found.">
-<PageHero title="Page not found" crumbs={[{ label: 'Home', href: '/' }, { label: '404' }]} img="hero-contact.jpg" titleClass="text-[40px] sm:text-[64px] lg:text-[90px]" />
-<section class="max-w-site mx-auto px-5 py-16 lg:py-[110px] text-center">
-  <p class="text-[16px] lg:text-[20px] font-light text-ink/70">The page you're looking for has moved or doesn't exist.</p>
-  <a href="/tours" class="mt-8 inline-block bg-brand hover:bg-brand-dark text-white rounded-lg px-8 py-3.5 text-[16px] uppercase font-medium transition">Browse Tours</a>
-</section>
-</BaseLayout>
+<NotFound lang="en" />

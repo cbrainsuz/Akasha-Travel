@@ -2,6 +2,10 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { LOCALES, DEFAULT_LANG, HTML_LANG, localizePath, stripLang, pageLang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
+import { getContent } from '../data/i18n';
+import { DESTINATIONS } from '../data/site';
 
 interface Props {
   title: string;
@@ -10,23 +14,46 @@ interface Props {
   active?: 'home' | 'destinations' | 'tours' | 'about' | 'blog' | 'contact';
   /** home page uses the white footer variant */
   lightFooter?: boolean;
+  /** hreflang alternates (off for the 404 page) */
+  alternates?: boolean;
 }
-const { title, description, active = 'home', lightFooter = false } = Astro.props;
+const { title, description, active = 'home', lightFooter = false, alternates = true } = Astro.props;
+const lang = pageLang(Astro.currentLocale, Astro.url);
+const u = useTranslations(lang);
+
+// same page in every language, for hreflang
+const base = stripLang(Astro.url.pathname.replace(/(.)\/$/, '$1'));
+const abs = (l: typeof lang) => new URL(localizePath(base, l), Astro.site).href;
+
+// strings used by public/assets/js/main.js
+const dests = getContent(lang).destinations;
+const jsStrings = {
+  thanks: u.js.thanks,
+  prefill: u.js.prefill,
+  recent: u.blog.recent,
+  resultsFor: u.blog.resultsFor,
+  noPhoto: u.blog.noPhoto,
+  cats: u.blog.cats,
+  dests: Object.fromEntries(DESTINATIONS.map((d, i) => [d.name, dests[i].name])),
+};
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang={HTML_LANG[lang]}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <meta name="description" content={description}>
 <meta name="generator" content={Astro.generator}>
+{alternates && LOCALES.map((l) => <link rel="alternate" hreflang={HTML_LANG[l]} href={abs(l)}>)}
+{alternates && <link rel="alternate" hreflang="x-default" href={abs(DEFAULT_LANG)}>}
 <link rel="icon" type="image/png" href="/assets/img/logo-black.png">
 </head>
 <body class="font-sans text-ink bg-white antialiased overflow-x-hidden">
 <Header active={active} />
 <slot />
 <Footer light={lightFooter} />
+<script type="application/json" id="i18n-strings" set:html={JSON.stringify(jsStrings).replace(/</g, '\\u003c')}></script>
 <script is:inline src="/assets/js/main.js"></script>
 </body>
 </html>

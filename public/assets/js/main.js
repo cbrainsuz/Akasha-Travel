@@ -3,6 +3,16 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
+  // Translated strings rendered by the layout (<script type="application/json" id="i18n-strings">)
+  let T = {};
+  try { T = JSON.parse(($('#i18n-strings') || {}).textContent || '{}'); } catch (e) { /* keep English fallbacks */ }
+  const tr = (key, fallback) => (typeof T[key] === 'string' ? T[key] : fallback);
+
+  // Language switcher: keep ?query and #hash when moving to the same page in another language
+  $$('[data-lang-link]').forEach(a => a.addEventListener('click', () => {
+    if (location.search || location.hash) a.href = a.href.split(/[?#]/)[0] + location.search + location.hash;
+  }));
+
   // Mobile menu
   const btn = $('#menuBtn'), menu = $('#mobileMenu');
   if (btn && menu) btn.addEventListener('click', () => menu.classList.toggle('hidden'));
@@ -20,12 +30,12 @@
     e.preventDefault();
     let msg = f.querySelector('.form-msg');
     if (!msg) { msg = document.createElement('p'); msg.className = 'form-msg mt-5 text-brand text-[15px]'; f.appendChild(msg); }
-    msg.textContent = f.dataset.success || 'Thank you!';
+    msg.textContent = f.dataset.success || tr('thanks', 'Thank you!');
     f.reset();
   }));
   $$('.js-file').forEach(inp => inp.addEventListener('change', () => {
     const out = inp.closest('form').querySelector('.js-file-names');
-    if (out) out.textContent = Array.from(inp.files).map(f => f.name).join('; ') || 'No photo selected';
+    if (out) out.textContent = Array.from(inp.files).map(f => f.name).join('; ') || tr('noPhoto', 'No photo selected');
   }));
 
   // Booking form total
@@ -100,7 +110,10 @@
         const on = cat ? slug(c.dataset.cat) === cat : c.dataset.cat === 'Travel';
         c.classList.toggle('bg-brand', on); c.classList.toggle('text-white', on); c.classList.toggle('bg-soft', !on);
       });
-      $('#recentTitle').textContent = cat ? chips.find(c => slug(c.dataset.cat) === cat)?.dataset.cat || 'Recent Articles' : q ? `Results for “${q}”` : 'Recent Articles';
+      // data-cat holds the English category key; the visible label comes from the translated map
+      const recent = tr('recent', 'Recent Articles'), chip = cat && chips.find(c => slug(c.dataset.cat) === cat);
+      $('#recentTitle').textContent = cat ? (chip ? (T.cats || {})[chip.dataset.cat] || chip.dataset.cat : recent)
+        : q ? tr('resultsFor', 'Results for “{q}”').replace('{q}', q) : recent;
       $('#noPosts').classList.toggle('hidden', shown > 0);
     };
     chips.forEach(c => c.addEventListener('click', e => {
@@ -114,7 +127,7 @@
 
   // Contact: prefill destination request
   const cm = $('#contactMsg'), dq = new URLSearchParams(location.search).get('destination');
-  if (cm && dq) cm.value = `Hi! I'm interested in a trip to ${dq}. `;
+  if (cm && dq) cm.value = tr('prefill', "Hi! I'm interested in a trip to {dest}. ").replace('{dest}', (T.dests || {})[dq] || dq);
 
   // Lightbox for tour gallery
   const links = $$('.js-lightbox');

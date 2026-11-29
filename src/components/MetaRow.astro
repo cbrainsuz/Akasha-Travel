@@ -1,11 +1,14 @@
 ---
 import Icon from './Icon.astro';
 import type { Tour } from '../data/tours';
+import { pageLang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
 interface Props { tour: Tour; size?: string }
 const { tour: t, size = 'text-[13px] lg:text-[15px]' } = Astro.props;
+const u = useTranslations(pageLang(Astro.currentLocale, Astro.url));
 ---
 <div class={`flex items-center justify-between gap-2 ${size} font-light`}>
   <span class="flex items-center gap-2"><Icon name="pin" class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" />{t.location}</span>
-  <span class="flex items-center gap-2"><Icon name="money" class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" />from ${t.price.toLocaleString('en-US')}</span>
+  <span class="flex items-center gap-2"><Icon name="money" class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" />{u.common.from(t.price)}</span>
   <span class="flex items-center gap-2"><Icon name="clock" class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" />{t.duration}</span>
 </div>

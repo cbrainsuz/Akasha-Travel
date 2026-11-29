@@ -1,8 +1,13 @@
 ---
 import Social from './Social.astro';
+import { localizePath, pageLang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
 interface Props { light?: boolean }
 const { light = false } = Astro.props;
-const links = [['Destinations', '/destinations'], ['Tours', '/tours'], ['About', '/about'], ['Blog', '/blog'], ['Contact', '/contact']];
+const lang = pageLang(Astro.currentLocale, Astro.url);
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const links = [[u.nav.destinations, L('/destinations')], [u.nav.tours, L('/tours')], [u.nav.about, L('/about')], [u.nav.blog, L('/blog')], [u.nav.contact, L('/contact')]];
 const wrap = light ? 'bg-white text-ink' : 'bg-[#252525] text-white';
 const logo = light ? 'logo-black.png' : 'logo-white.png';
 const txt = light ? 'text-ink' : 'text-white';
@@ -13,13 +18,13 @@ const txt = light ? 'text-ink' : 'text-white';
     <div class="absolute inset-0 bg-gradient-to-r from-[#0d2a45]/90 via-[#0d2a45]/70 to-[#0d2a45]/20"></div>
     <div class="relative px-7 py-12 lg:px-16 lg:py-[70px] flex flex-col lg:flex-row lg:items-center justify-between gap-8">
       <div class="max-w-[640px]">
-        <p class="uppercase tracking-[0.3em] text-[12px] lg:text-[14px] text-white/80">Plan your journey</p>
-        <h2 class="mt-3 font-oswald font-semibold uppercase text-[32px] sm:text-[40px] lg:text-[52px] leading-[1.05]">Ready to explore Uzbekistan?</h2>
-        <p class="mt-4 text-[14px] lg:text-[17px] font-light text-white/85 leading-relaxed">Tell us your dates and interests — our local team will craft a tailor-made itinerary and reply within 24 hours.</p>
+        <p class="uppercase tracking-[0.3em] text-[12px] lg:text-[14px] text-white/80">{u.footer.kicker}</p>
+        <h2 class="mt-3 font-oswald font-semibold uppercase text-[32px] sm:text-[40px] lg:text-[52px] leading-[1.05]">{u.footer.title}</h2>
+        <p class="mt-4 text-[14px] lg:text-[17px] font-light text-white/85 leading-relaxed">{u.footer.text}</p>
       </div>
       <div class="flex flex-wrap gap-4 shrink-0">
-        <a href="/contact" class="bg-brand hover:bg-brand-dark rounded-lg px-7 py-3.5 text-[15px] lg:text-[16px] font-medium uppercase transition">Send Request</a>
-        <a href="/tours" class="border-[1.5px] border-white hover:bg-white hover:text-ink rounded-lg px-7 py-3.5 text-[15px] lg:text-[16px] font-medium uppercase transition">Browse Tours</a>
+        <a href={L('/contact')} class="bg-brand hover:bg-brand-dark rounded-lg px-7 py-3.5 text-[15px] lg:text-[16px] font-medium uppercase transition">{u.nav.sendRequest}</a>
+        <a href={L('/tours')} class="border-[1.5px] border-white hover:bg-white hover:text-ink rounded-lg px-7 py-3.5 text-[15px] lg:text-[16px] font-medium uppercase transition">{u.footer.browseTours}</a>
       </div>
     </div>
   </div>
@@ -28,7 +33,7 @@ const txt = light ? 'text-ink' : 'text-white';
 <footer class={wrap}>
   <div class="max-w-site mx-auto px-5 pt-10 lg:pt-14 pb-10">
     <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
-      <a href="/"><img src={`/assets/img/${logo}`} alt="Akasha Travel" class="w-[180px] lg:w-[220px]"></a>
+      <a href={L('/')}><img src={`/assets/img/${logo}`} alt="Akasha Travel" class="w-[180px] lg:w-[220px]"></a>
       <nav class={`flex flex-wrap justify-center gap-x-10 lg:gap-x-[70px] gap-y-3 text-[15px] lg:text-[17px] font-light ${txt}`}>
         {links.map(([n, h]) => <a href={h} class="hover:text-brand transition">{n}</a>)}
       </nav>
@@ -36,8 +41,8 @@ const txt = light ? 'text-ink' : 'text-white';
     </div>
     {!light && (
       <div class="border-t border-white/40 mt-10 pt-6 flex flex-col sm:flex-row gap-3 justify-between text-[14px] lg:text-[16px] font-light">
-        <p>Copyright © 2026. Akasha Travel. All rights reserved.</p>
-        <p><a href="#" class="hover:text-brand">Privacy Policy</a> &nbsp;|&nbsp; <a href="#" class="hover:text-brand">Terms &amp; Condition</a></p>
+        <p>{u.footer.copyright}</p>
+        <p><a href="#" class="hover:text-brand">{u.footer.privacy}</a> &nbsp;|&nbsp; <a href="#" class="hover:text-brand">{u.footer.terms}</a></p>
       </div>
     )}
   </div>

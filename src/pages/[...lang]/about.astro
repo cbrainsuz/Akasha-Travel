@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import Icon from '../../components/Icon.astro';
+import { SERVICE_ICONS } from '../../lib/icons';
+import { langParams, localizePath, type Lang } from '../../i18n/config';
+import { useTranslations } from '../../i18n/ui';
+import { getContent } from '../../data/i18n';
+
+export const getStaticPaths = langParams;
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const P = getContent(lang).pages.about;
+
+const services = ['map', 'walk', 'ticket', 'hotel', 'guide', 'passport'].map((k, i) => ({ k, ...P.services[i] }));
+const team = [
+  { img: 'team-ceo.jpg', name: 'Paul Johnson', ceo: true },
+  { img: 'team-rowena.jpg', name: 'Rowena Chen', ceo: false },
+  { img: 'team-david.jpg', name: 'David Ronald', ceo: false },
+  { img: 'team-miranda.jpg', name: 'Miranda Shimmer', ceo: false },
+].map((m, i) => ({ ...m, role: P.roles[i] }));
+const C = 'max-w-site mx-auto px-5';
+---
+<BaseLayout title={u.meta.about.title} description={u.meta.about.description} active="about">
+<PageHero title={u.about.title} crumbs={[{ label: u.common.home, href: L('/') }, { label: u.about.title }]} img="hero-about.jpg" />
+<section class={`${C} pt-14 lg:pt-[80px] text-center`}><div class="max-w-[860px] mx-auto">
+  <h2 class="font-oswald font-semibold text-[30px] lg:text-[38px]">Akasha Travel</h2>
+  {P.intro.map((x) => <p class="mt-5 text-[14px] lg:text-[16px] font-light text-ink/80 leading-relaxed">{x}</p>)}
+</div></section>
+<section class={`${C} pt-20 lg:pt-[140px]`}>
+  <SectionTitle big={u.about.services[0]} small={u.about.services[1]} />
+  <div class="mt-12 lg:mt-[80px] grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6 max-w-[1200px] mx-auto">
+    {services.map((s) => (
+      <div class="bg-white rounded-[16px] shadow-[0_15px_45px_rgba(0,0,0,0.08)] px-6 py-7 lg:px-8 lg:py-8 flex flex-col items-center text-center hover:-translate-y-1 transition">
+        <div class="svc-ico" set:html={SERVICE_ICONS[s.k]}></div>
+        <h3 class="mt-4 font-oswald font-medium uppercase text-[19px] lg:text-[22px] text-[#333]">{s.t}</h3><p class="mt-1.5 text-[13px] lg:text-[15px] text-ink/75 leading-snug max-w-[300px]">{s.d}</p>
+      </div>
+    ))}
+  </div>
+</section>
+<section class={`${C} pt-20 lg:pt-[140px] pb-20 lg:pb-[140px]`}>
+  <SectionTitle big={u.about.team[0]} small={u.about.team[1]} />
+  <div class="mt-12 lg:mt-[80px] grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 max-w-[1520px] mx-auto">
+    {team.map((m) => (
+      <div class="group relative rounded-[18px] overflow-hidden text-white aspect-[3/4]">
+        <img src={`/assets/img/${m.img}`} alt={m.name} loading="lazy" class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/0 to-transparent"></div>
+        <div class="absolute inset-x-0 bottom-0 p-5 lg:p-7">
+          <p class="font-oswald font-semibold uppercase text-[20px] lg:text-[28px] leading-tight">{m.role}</p>
+          <p class="text-[15px] lg:text-[20px]">{m.name}</p>
+          {m.ceo && (
+            <div class="flex items-end justify-between gap-4 mt-3"><p class="text-[11px] lg:text-[13px] font-light text-white/85 max-w-[240px]">{P.ceoQuote}</p>
+            <a href={L('/contact')} class="shrink-0 w-[40px] h-[40px] lg:w-[48px] lg:h-[48px] rounded-full bg-brand flex items-center justify-center"><Icon name="chev-right" class="w-6 h-6" /></a></div>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+</BaseLayout>
