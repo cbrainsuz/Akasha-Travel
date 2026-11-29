@@ -9,8 +9,9 @@ import type { ContentPack } from './types';
 import fr from './fr';
 import ru from './ru';
 import it from './it';
+import es from './es';
 
-const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru, it };
+const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru, it, es };
 
 export interface Content {
   tours: Tour[];
