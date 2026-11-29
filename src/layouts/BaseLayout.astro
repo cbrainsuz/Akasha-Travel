@@ -20,6 +20,7 @@ const { title, description, active = 'home', lightFooter = false } = Astro.props
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <meta name="description" content={description}>
+<meta name="generator" content={Astro.generator}>
 <link rel="icon" type="image/png" href="/assets/img/logo-black.png">
 </head>
 <body class="font-sans text-ink bg-white antialiased overflow-x-hidden">
