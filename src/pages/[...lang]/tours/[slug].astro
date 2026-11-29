@@ -30,6 +30,8 @@ const guests = [[1, 0], [2, 0], [2, 1], [2, 2], [3, 0], [4, 0], [4, 2]].map(([a,
   value: `${a},${k}`, selected: a === 2 && k === 1, label: u.tour.guestLabel(a, k),
 }));
 const time = (s: string) => s.replace(/^Day (\d+)$/, (_, n) => u.tour.day(n));
+// "Giorno 1" etc. are wider than "Day 1": let the column grow instead of wrapping (English keeps its fixed width)
+const timeW = lang === 'en' ? 'w-[64px] lg:w-[84px]' : 'min-w-[64px] lg:min-w-[84px] whitespace-nowrap';
 const titleHtml = esc(t.title).replace(' – ', ' –<br>');
 const C = 'max-w-site mx-auto px-5';
 ---
@@ -66,7 +68,7 @@ const C = 'max-w-site mx-auto px-5';
           {t.itinerary.map((s, i) => (
             <details class={`itin bg-white rounded-[16px] border border-gray-100 ${i === 0 ? 'shadow-card' : ''} px-5 lg:px-7 py-5`} open={i === 0}>
               <summary class="flex items-center gap-6 lg:gap-10 cursor-pointer list-none">
-                <span class="font-oswald text-brand text-[22px] lg:text-[28px] font-medium w-[64px] lg:w-[84px] shrink-0">{time(s.time)}</span>
+                <span class={`font-oswald text-brand text-[22px] lg:text-[28px] font-medium ${timeW} shrink-0`}>{time(s.time)}</span>
                 <span class="flex-1 text-[16px] lg:text-[20px]">{s.title}</span>
                 <span class="itin-ico text-ink/70 transition"><Icon name="chev-down" class="w-5 h-5 lg:w-6 lg:h-6" /></span>
               </summary>

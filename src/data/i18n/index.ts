@@ -8,8 +8,9 @@ import { PAGES, type PagesText } from '../pages';
 import type { ContentPack } from './types';
 import fr from './fr';
 import ru from './ru';
+import it from './it';
 
-const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru };
+const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru, it };
 
 export interface Content {
   tours: Tour[];
