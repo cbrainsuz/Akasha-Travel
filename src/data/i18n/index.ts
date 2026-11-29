@@ -1,5 +1,5 @@
 // Localized content: the English data with a language's translated text laid over it.
-// Anything a pack doesn't translate falls back to English.
+// Every language has a complete pack; the English fallback only matters while adding a new language.
 import type { Lang } from '../../i18n/config';
 import { TOURS, type Tour } from '../tours';
 import { POSTS, COMMENTS, type Post } from '../posts';
@@ -10,8 +10,9 @@ import fr from './fr';
 import ru from './ru';
 import it from './it';
 import es from './es';
+import zh from './zh';
 
-const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru, it, es };
+const PACKS: Partial<Record<Lang, ContentPack>> = { fr, ru, it, es, zh };
 
 export interface Content {
   tours: Tour[];
