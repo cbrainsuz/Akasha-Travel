@@ -37,31 +37,55 @@
       "time": "09:00",
       "title": "Hotel Pickup & Tour Introduction",
       "text": "Meet your guide at the hotel and begin your journey into Samarkand's rich history. On the way, get a short introduction to the city, its role in the Silk Road, and the legacy of Amir Timur.",
-      "img": "tour-itin-shahizinda.jpg"
+      "img": "tour-itin-shahizinda.jpg",
+      "images": [
+        "tour-itin-shahizinda.jpg",
+        "tour-samarkand-day.jpg"
+      ]
     },
     {
       "time": "10:00",
       "title": "Registan Square",
       "text": "Stand at the heart of Timurid Samarkand, framed by the Ulugbek, Sher-Dor and Tilla-Kari madrasahs. Your guide explains the astronomy, calligraphy and tile-work hidden in every façade, with time to explore the courtyards and artisan workshops.",
-      "img": "promo-registan.jpg"
+      "img": "promo-registan.jpg",
+      "images": [
+        "promo-registan.jpg",
+        "quality-registan.jpg",
+        "tour-g-ceiling.jpg",
+        "tour-g-dark.jpg"
+      ]
     },
     {
       "time": "11:00",
       "title": "Gur-e-Amir Mausoleum",
       "text": "Visit the ribbed turquoise dome that shelters the tomb of Amir Timur and his descendants. Inside, the gilded papier-mâché ceiling and the dark-green jade tombstone are among the most striking interiors in Central Asia.",
-      "img": "tour-samarkand-day.jpg"
+      "img": "tour-samarkand-day.jpg",
+      "images": [
+        "tour-samarkand-day.jpg",
+        "promo-dome.jpg",
+        "tour-g-ceiling.jpg"
+      ]
     },
     {
       "time": "12:00",
       "title": "Bibi-Khanym Mosque",
       "text": "Once one of the largest mosques in the Islamic world, Bibi-Khanym still overwhelms with its scale. After the visit, cross the street to Siab Bazaar for dried fruit, fresh non bread and a relaxed lunch break.",
-      "img": "tour-g-birds.jpg"
+      "img": "tour-g-birds.jpg",
+      "images": [
+        "tour-g-birds.jpg",
+        "tour-g-dark.jpg"
+      ]
     },
     {
       "time": "15:00",
       "title": "Shah-i-Zinda Necropolis",
       "text": "Finish on the 'Avenue of Mausoleums', a narrow street of shrines covered in the finest majolica and carved terracotta in Samarkand. Late-afternoon light makes the blues glow—an unforgettable end to the day before your hotel drop-off.",
-      "img": "tour-itin-shahizinda.jpg"
+      "img": "tour-itin-shahizinda.jpg",
+      "images": [
+        "tour-itin-shahizinda.jpg",
+        "tour-g-dark.jpg",
+        "tour-g-ceiling.jpg"
+      ]
     }
   ],
   "included": [
