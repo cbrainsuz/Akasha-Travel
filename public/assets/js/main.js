@@ -18,12 +18,34 @@
   if (btn && menu) btn.addEventListener('click', () => menu.classList.toggle('hidden'));
 
   // Accordions: only one open at a time per group
+  // (tour itinerary: the "View all / Hide all" button can open every stop at once)
+  let itinAll = false;
   ['.faq', '.itin'].forEach(sel => {
     const items = $$(sel);
     items.forEach(d => d.addEventListener('toggle', () => {
-      if (d.open) items.forEach(o => { if (o !== d) o.open = false; });
+      if (d.open && !(sel === '.itin' && itinAll)) items.forEach(o => { if (o !== d) o.open = false; });
     }));
   });
+  const itinBtn = $('#itinToggle');
+  if (itinBtn) {
+    const stops = $$('.itin'), label = $('span', itinBtn);
+    const sync = () => {
+      const all = stops.every(d => d.open);
+      label.textContent = all ? itinBtn.dataset.hide : itinBtn.dataset.view;
+      itinBtn.setAttribute('aria-pressed', all ? 'true' : 'false');
+    };
+    stops.forEach(d => {
+      $('summary', d).addEventListener('click', () => { itinAll = false; });
+      d.addEventListener('toggle', sync);
+    });
+    itinBtn.addEventListener('click', () => {
+      const open = !stops.every(d => d.open);
+      itinAll = open;
+      stops.forEach(d => { d.open = open; });
+      sync();
+    });
+    sync();
+  }
 
   // Demo forms (no backend): show a confirmation
   $$('.js-fake-form').forEach(f => f.addEventListener('submit', e => {

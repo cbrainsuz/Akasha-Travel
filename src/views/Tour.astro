@@ -45,10 +45,10 @@ const jsonLd = [
   <div class="grid lg:grid-cols-[minmax(0,1fr)_400px] 2xl:grid-cols-[minmax(0,1fr)_440px] gap-12 lg:gap-[70px]">
     <div class="min-w-0">
       <div class="grid grid-cols-[1.05fr_1fr] gap-3 lg:gap-[12px]">
-        <a href={`/assets/img/${g0}`} class="js-lightbox rounded-[10px] overflow-hidden aspect-[425/404] block"><img src={`/assets/img/${g0}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500"></a>
+        <a href={`/assets/img/${g0}`} data-lb="gallery" class="js-lightbox rounded-[10px] overflow-hidden aspect-[425/404] block"><img src={`/assets/img/${g0}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500"></a>
         <div class="grid grid-cols-2 gap-3 lg:gap-[12px]">
           {gRest.slice(0, 4).map((x, i) => (
-            <a href={`/assets/img/${x}`} class="js-lightbox rounded-[10px] overflow-hidden block aspect-[205/196] relative"><img src={`/assets/img/${x}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500">{i === 3 && x !== 'tour-g-dark.jpg' && <span class="absolute inset-0 bg-black/45 flex items-center justify-center font-oswald text-white text-[30px] lg:text-[54px]">20+</span>}</a>
+            <a href={`/assets/img/${x}`} data-lb="gallery" class="js-lightbox rounded-[10px] overflow-hidden block aspect-[205/196] relative"><img src={`/assets/img/${x}`} alt="" class="w-full h-full object-cover hover:scale-105 transition duration-500">{i === 3 && x !== 'tour-g-dark.jpg' && <span class="absolute inset-0 bg-black/45 flex items-center justify-center font-oswald text-white text-[30px] lg:text-[54px]">20+</span>}</a>
           ))}
         </div>
       </div>
@@ -66,8 +66,11 @@ const jsonLd = [
           <div><h3 class="font-oswald font-semibold uppercase text-[26px] lg:text-[34px]">{u.tour.notIncluded}</h3><ul class="mt-5 space-y-3 text-[14px] lg:text-[16px] font-light">{t.not_included.map((x) => <li class="flex items-center gap-3"><span class="text-brand"><Icon name="x" class="w-5 h-5" /></span>{x}</li>)}</ul></div>
         </div>
 
-        <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px] mt-16 lg:mt-[80px] mb-7">{u.tour.itinerary}</h2>
-        <div class="space-y-4">
+        <div class="flex items-center justify-between gap-4 mt-16 lg:mt-[80px] mb-7">
+          <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px]">{u.tour.itinerary}</h2>
+          <button type="button" id="itinToggle" data-view={u.tour.viewAll} data-hide={u.tour.hideAll} aria-controls="itinList" aria-pressed="false" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brand text-brand hover:bg-brand hover:text-white px-4 lg:px-5 py-2 text-[13px] lg:text-[15px] transition"><span>{u.tour.viewAll}</span></button>
+        </div>
+        <div id="itinList" class="space-y-4">
           {t.itinerary.map((s, i) => (
             <details class={`itin bg-white rounded-[16px] border border-gray-100 ${i === 0 ? 'shadow-card' : ''} px-5 lg:px-7 py-5`} open={i === 0}>
               <summary class="flex items-center gap-6 lg:gap-10 cursor-pointer list-none">
@@ -76,8 +79,12 @@ const jsonLd = [
                 <span class="itin-ico text-ink/70 transition"><Icon name="chev-down" class="w-5 h-5 lg:w-6 lg:h-6" /></span>
               </summary>
               <div class="lg:pl-[124px] pt-5 pb-3">
-                <div class="rounded-[14px] overflow-hidden aspect-[600/240]"><img src={`/assets/img/${s.img}`} alt="" loading="lazy" class="w-full h-full object-cover"></div>
-                <p class="mt-4 text-[14px] lg:text-[16px] font-light text-ink/75 leading-relaxed">{s.text}</p>
+                <p class="text-[14px] lg:text-[16px] font-light text-ink/75 leading-relaxed">{s.text}</p>
+                <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 lg:gap-3 max-w-[560px]">
+                  {(base.itinerary[i]?.images?.length ? base.itinerary[i].images : [base.itinerary[i]?.img ?? s.img]).slice(0, 4).map((im) => (
+                    <a href={`/assets/img/${im}`} data-lb="itinerary" class="js-lightbox block rounded-[10px] overflow-hidden aspect-[4/3] bg-soft"><img src={`/assets/img/${im}`} alt={s.title} loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500"></a>
+                  ))}
+                </div>
               </div>
             </details>
           ))}
