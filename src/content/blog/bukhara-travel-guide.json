@@ -1,0 +1,36 @@
+{
+  "order": 5,
+  "title": "Bukhara Travel Guide: What to See, Eat & Experience",
+  "category": "Tips & Trick",
+  "date": "March 10, 2026",
+  "img": "blog-woman-madrasa.jpg",
+  "thumb": "blog-woman-madrasa.jpg",
+  "hero": "hero-destinations.jpg",
+  "excerpt": "Monuments, hammams, trading domes and the best plov in town.",
+  "intro": "Bukhara is the most atmospheric city in Uzbekistan—a place to wander, get lost and slow down.",
+  "sections": [
+    {
+      "heading": "What to See",
+      "paragraphs": [
+        "The Ark Fortress, Po-i-Kalyan complex, Chor-Minor, Bolo-Hauz Mosque and the Samanid Mausoleum are the essentials. Most are within a 20-minute walk."
+      ],
+      "img": "blog-poi-kalyan.jpg"
+    },
+    {
+      "heading": "What to Eat",
+      "paragraphs": [
+        "Try Bukharan plov with chickpeas and raisins, oshi sabzi, and fresh samsa from a clay oven. End the day with green tea at Lyabi-Hauz."
+      ],
+      "img": "blog-ceramics.jpg"
+    },
+    {
+      "heading": "What to Experience",
+      "paragraphs": [
+        "Book a traditional hammam, watch a folk show at the Nadir Divan-Begi Madrasah and shop for hand-embroidered suzani in the trading domes."
+      ],
+      "img": "blog-bukhara-sunset.jpg"
+    }
+  ],
+  "quote": "In Bukhara, the best plan is no plan—just walk and let the city reveal itself.",
+  "outro": "Join our Bukhara Heritage Escape for a guided introduction to the city."
+}

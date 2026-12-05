@@ -1,0 +1,44 @@
+{
+  "title": "Fuga nel patrimonio di Bukhara",
+  "location": "Bukhara",
+  "duration": "1 giorno",
+  "group": "Fino a 12 persone",
+  "teaser": "Passeggia tra strade antiche, esplora monumenti iconici e vivi lo spirito senza tempo di Bukhara in una breve fuga perfettamente organizzata.",
+  "overview": "Bukhara è un museo a cielo aperto con oltre 140 monumenti protetti, quasi tutti raggiungibili a piedi l’uno dall’altro. Questa escursione di un giorno segue le antiche rotte carovaniere tra cupole commerciali, madrase e tranquilli vicoli residenziali, e termina al tramonto accanto alla vasca di Lyabi-Hauz con una tazza di tè verde.",
+  "itinerary": [
+    {
+      "title": "Prelievo in hotel e fortezza dell’Ark",
+      "text": "Inizia dall’Ark, la cittadella reale che ospitò gli emiri di Bukhara per oltre un millennio. Percorri i bastioni e la sala del trono mentre la guida introduce la giornata."
+    },
+    {
+      "title": "Moschea Bolo-Hauz e mausoleo di Ismail Samani",
+      "text": "Ammira le venti esili colonne di legno di Bolo-Hauz riflesse nella vasca, poi il mausoleo samanide del X secolo, un capolavoro precoce della decorazione in mattoni."
+    },
+    {
+      "title": "Complesso Po-i-Kalyan",
+      "text": "Fermati ai piedi del minareto Kalyan, alto 47 metri, che perfino Gengis Khan scelse di risparmiare, tra la moschea Kalyan e la madrasa Mir-i-Arab, ancora in attività."
+    },
+    {
+      "title": "Cupole commerciali e botteghe artigiane",
+      "text": "Curiosa tra i bazar coperti del XVI secolo alla ricerca di ricami suzani, forbici forgiate a mano e miniature, e incontra gli artigiani che vi lavorano ancora."
+    },
+    {
+      "title": "Lyabi-Hauz al tramonto",
+      "text": "Rilassati nel luogo di ritrovo preferito di Bukhara, accanto alla madrasa Nadir Divan-Begi, poi rientro in hotel."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

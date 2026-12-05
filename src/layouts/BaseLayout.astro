@@ -4,8 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { LOCALES, DEFAULT_LANG, HTML_LANG, localizePath, stripLang, pageLang } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
-import { getContent } from '../data/i18n';
-import { DESTINATIONS } from '../data/site';
+import { getContent } from '../lib/content';
 
 interface Props {
   title: string;
@@ -34,7 +33,7 @@ const jsStrings = {
   resultsFor: u.blog.resultsFor,
   noPhoto: u.blog.noPhoto,
   cats: u.blog.cats,
-  dests: Object.fromEntries(DESTINATIONS.map((d, i) => [d.name, dests[i].name])),
+  dests: Object.fromEntries(getContent(DEFAULT_LANG).destinations.map((d, i) => [d.name, dests[i].name])),
 };
 ---
 <!DOCTYPE html>

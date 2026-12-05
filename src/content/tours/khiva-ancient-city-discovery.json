@@ -1,0 +1,70 @@
+{
+  "order": 3,
+  "title": "Khiva Ancient City Discovery",
+  "location": "Khiva",
+  "region": "khiva",
+  "category": "cultural",
+  "months": [
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "sep",
+    "oct",
+    "nov"
+  ],
+  "price": 275,
+  "duration": "2 Days",
+  "group": "Up to 10 people",
+  "img": "tour-khiva.jpg",
+  "hero": "hero-contact.jpg",
+  "teaser": "Two days inside Itchan Kala, the walled inner city that feels frozen in the 19th century.",
+  "overview": "Khiva's Itchan Kala is a complete walled city—minarets, palaces, mosques and caravanserais all enclosed within mud-brick ramparts. Over two unhurried days you will explore it at golden hour and at night, when the crowds leave and the city is lit only by lanterns.",
+  "gallery": [
+    "tour-khiva.jpg",
+    "blog-khiva-aerial.jpg",
+    "blog-kalta-minor.jpg",
+    "tour-samarkand-bukhara.jpg",
+    "dest-combined.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Arrival & West Gate Walk",
+      "text": "Arrive from Urgench and enter the old city through Ata Darvoza. Visit the Kalta Minor minaret, Kunya Ark fortress and Mohammed Amin Khan Madrasah, then climb the watchtower for sunset over the walls.",
+      "img": "blog-kalta-minor.jpg"
+    },
+    {
+      "time": "Day 1",
+      "title": "Evening in Itchan Kala",
+      "text": "Dinner in a restored madrasah courtyard followed by a lantern-lit walk through empty lanes.",
+      "img": "blog-khiva-aerial.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Juma Mosque & Tash-Hauli Palace",
+      "text": "Wander through the forest of 218 carved wooden columns in the Juma Mosque, then the tiled harem courtyards of Tash-Hauli.",
+      "img": "tour-khiva.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Islam Khoja Minaret & Departure",
+      "text": "Climb the tallest minaret in Khiva for a 360° panorama, enjoy a farewell lunch, and transfer to Urgench.",
+      "img": "tour-samarkand-bukhara.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

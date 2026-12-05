@@ -1,0 +1,44 @@
+{
+  "title": "Escapada al patrimonio de Bujará",
+  "location": "Bujará",
+  "duration": "1 día",
+  "group": "Hasta 12 personas",
+  "teaser": "Pasea por calles antiguas, explora monumentos emblemáticos y vive el espíritu eterno de Bujará en una escapada corta y perfectamente organizada.",
+  "overview": "Bujará es un museo vivo con más de 140 monumentos protegidos, casi todos a poca distancia a pie unos de otros. Esta escapada de un día sigue las antiguas rutas de caravanas entre cúpulas comerciales, madrasas y tranquilas callejuelas residenciales, y termina al atardecer junto al estanque de Lyabi-Hauz con una taza de té verde.",
+  "itinerary": [
+    {
+      "title": "Recogida en el hotel y fortaleza del Ark",
+      "text": "Empieza por el Ark, la ciudadela real donde vivieron los emires de Bujará durante más de un milenio. Recorre sus murallas y su salón del trono mientras tu guía te pone en contexto."
+    },
+    {
+      "title": "Mezquita Bolo-Hauz y mausoleo de Ismail Samani",
+      "text": "Contempla las veinte esbeltas columnas de madera de Bolo-Hauz reflejadas en su estanque y después el mausoleo samánida del siglo X, una obra maestra temprana de la decoración en ladrillo."
+    },
+    {
+      "title": "Conjunto Po-i-Kalyan",
+      "text": "Sitúate al pie del minarete Kalyan, de 47 metros, que hasta Gengis Kan decidió respetar, entre la mezquita Kalyan y la madrasa Mir-i-Arab, todavía en funcionamiento."
+    },
+    {
+      "title": "Cúpulas comerciales y talleres artesanos",
+      "text": "Recorre los bazares cubiertos del siglo XVI en busca de bordados suzani, tijeras forjadas a mano y miniaturas, y conoce a los artesanos que todavía trabajan allí."
+    },
+    {
+      "title": "Lyabi-Hauz al atardecer",
+      "text": "Relájate en el lugar de encuentro favorito de Bujará, junto a la madrasa Nadir Divan-Begi, y regreso al hotel."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

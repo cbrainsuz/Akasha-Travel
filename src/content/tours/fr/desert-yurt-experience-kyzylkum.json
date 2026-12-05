@@ -1,0 +1,40 @@
+{
+  "title": "Désert et yourte – Aventure dans le Kyzylkoum",
+  "location": "Navoï",
+  "duration": "3 jours",
+  "group": "Jusqu’à 14 personnes",
+  "teaser": "Balades à dos de chameau, une nuit à la belle étoile dans une yourte de feutre et une baignade dans le lac Aïdarkoul.",
+  "overview": "Échangez les villes contre le silence du Kyzylkoum, le désert des « sables rouges ». Vous dormirez dans un campement de yourtes traditionnelles en feutre, chevaucherez des chameaux à travers les dunes, partagerez des histoires autour du feu avec un chanteur akyn kazakh et vous rafraîchirez dans l’immense lac Aïdarkoul.",
+  "itinerary": [
+    {
+      "title": "Route vers Nourata",
+      "text": "Visite de la forteresse d’Alexandre le Grand et de la source sacrée de Tchachma avant de poursuivre vers le désert."
+    },
+    {
+      "title": "Campement de yourtes et feu de camp",
+      "text": "Installation au campement, dîner et chants traditionnels autour du feu, puis observation des étoiles loin de toute lumière urbaine."
+    },
+    {
+      "title": "Chameaux et lac Aïdarkoul",
+      "text": "Balade à dos de chameau sur les dunes au lever du soleil, puis route vers le lac Aïdarkoul pour une baignade et un déjeuner de poisson grillé."
+    },
+    {
+      "title": "Village de Sentob et retour",
+      "text": "Randonnée dans le village de montagne de Sentob, puis transfert vers Samarcande ou Boukhara."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

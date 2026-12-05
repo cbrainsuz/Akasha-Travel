@@ -1,0 +1,68 @@
+{
+  "order": 9,
+  "title": "Nurata Mountains & Aydarkul Lake Retreat",
+  "location": "Jizzakh",
+  "region": "jizzakh",
+  "category": "nature",
+  "months": [
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep"
+  ],
+  "price": 290,
+  "duration": "1 Day",
+  "group": "Up to 12 people",
+  "img": "tour-nurata.jpg",
+  "hero": "tour-nurata.jpg",
+  "teaser": "A day of mountain villages, petroglyphs and a swim in a desert lake.",
+  "overview": "A refreshing day trip from Samarkand to the Nurata range and Aydarkul Lake. See ancient petroglyphs, lunch with a village family, and swim in a turquoise lake surrounded by desert.",
+  "gallery": [
+    "tour-nurata.jpg",
+    "tour-kyzylkum.jpg",
+    "dest-kazakhstan.jpg",
+    "blog-mountains.jpg",
+    "dest-tajikistan.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "08:00",
+      "title": "Departure from Samarkand",
+      "text": "Drive north through cotton fields and the Jizzakh steppe.",
+      "img": "blog-mountains.jpg"
+    },
+    {
+      "time": "10:30",
+      "title": "Sarmishsay Petroglyphs",
+      "text": "Walk a gorge holding more than 4,000 rock carvings dating back up to 5,000 years.",
+      "img": "dest-tajikistan.jpg"
+    },
+    {
+      "time": "13:00",
+      "title": "Village Lunch",
+      "text": "Home-cooked lunch with a local family in the Nurata foothills.",
+      "img": "tour-nurata.jpg"
+    },
+    {
+      "time": "15:00",
+      "title": "Aydarkul Lake",
+      "text": "Free time to swim and relax on the shore before returning to Samarkand by evening.",
+      "img": "dest-kazakhstan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

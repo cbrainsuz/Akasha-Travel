@@ -1,0 +1,34 @@
+{
+  "destinations": {
+    "uzbekistan": "Ouzbékistan",
+    "tajikistan": "Tadjikistan",
+    "kyrgyzstan": "Kirghizistan",
+    "kazakhstan": "Kazakhstan",
+    "turkmenistan": "Turkménistan",
+    "combined": "Circuits combinés"
+  },
+  "faq": [
+    {
+      "q": "Ai-je besoin d’un visa pour visiter l’Ouzbékistan ?",
+      "a": "De nombreuses nationalités peuvent entrer sans visa ou obtenir un e-visa. Nous vous conseillerons en fonction de votre passeport avant la réservation."
+    },
+    {
+      "q": "Quelle est la meilleure période pour voyager en Ouzbékistan ?",
+      "a": "Le printemps (avril–mai) et l’automne (septembre–octobre) offrent des journées chaudes et des soirées fraîches, idéales pour les visites. L’été est parfait pour les montagnes et les lacs."
+    },
+    {
+      "q": "Vos circuits sont-ils privés ou en groupe ?",
+      "a": "Les deux. Chaque circuit peut être réservé en privé, et nous organisons aussi des départs en petits groupes de 12 personnes maximum à dates fixes."
+    },
+    {
+      "q": "Puis-je personnaliser mon itinéraire ?",
+      "a": "Absolument. Indiquez-nous vos dates, vos centres d’intérêt et votre budget, et nous adapterons itinéraires, hôtels et guides à vos envies."
+    }
+  ],
+  "blog": {
+    "comments": [
+      "Je rentre tout juste d’Ouzbékistan et c’est tout à fait juste. Le train entre Samarcande et Boukhara était très confortable, et avoir un guide local a vraiment fait la différence — sinon, nous serions passés à côté de tant d’histoire.",
+      "Super conseils ! Je ne pensais pas que l’organisation de l’itinéraire était si importante. J’aurais aimé lire ça avant mon voyage — j’ai perdu du temps à faire des allers-retours entre les villes 😅"
+    ]
+  }
+}

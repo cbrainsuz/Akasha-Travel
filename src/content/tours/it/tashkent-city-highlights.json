@@ -1,0 +1,40 @@
+{
+  "title": "Il meglio di Tashkent",
+  "location": "Tashkent",
+  "duration": "2 giorni",
+  "group": "Fino a 12 persone",
+  "teaser": "Mosaici sovietici, stazioni della metro decorate, il bazar Chorsu e il nuovo volto di una capitale moderna.",
+  "overview": "Tashkent è il luogo in cui passato e futuro dell’Uzbekistan si incontrano. Questo tour di due giorni unisce la città vecchia intorno a Khast Imam — che custodisce uno dei Corani più antichi del mondo — all’architettura modernista sovietica, alla famosa metropolitana decorata e ai viali moderni del parco Tashkent City.",
+  "itinerary": [
+    {
+      "title": "Città vecchia e Khast Imam",
+      "text": "Visita il complesso di Khast Imam e il Corano di Uthman, poi tuffati nel bazar a cupola di Chorsu tra spezie, frutta secca e pane fresco."
+    },
+    {
+      "title": "Tour artistico della metro",
+      "text": "Viaggia tra le stazioni Kosmonavtlar, Alisher Navoi e Tashkent, illuminate da lampadari: ognuna è una diversa dichiarazione artistica."
+    },
+    {
+      "title": "Piazza dell’Indipendenza e piazza Amir Timur",
+      "text": "Passeggia nel cuore verde della città, dagli edifici del Senato alla statua equestre di Amir Timur."
+    },
+    {
+      "title": "Tashkent City e Centro del plov",
+      "text": "Concludi con un pranzo al Centro del plov dell’Asia centrale, dove il plov si cuoce in calderoni giganti, poi una passeggiata nel parco Tashkent City."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

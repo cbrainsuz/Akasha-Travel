@@ -1,0 +1,36 @@
+{
+  "title": "Samarcanda y Bujará exprés",
+  "location": "Samarcanda",
+  "duration": "3 días",
+  "group": "Hasta 12 personas",
+  "teaser": "Dos legendarias ciudades de la Ruta de la Seda unidas por el tren de alta velocidad Afrosiyob.",
+  "overview": "La pareja imprescindible de Uzbekistán en solo tres días. Explora la monumental arquitectura timúrida de Samarcanda, viaja en el tren de alta velocidad Afrosiyob y pasa un día entero en el casco histórico peatonal de Bujará. Hoteles, billetes de tren y guías: todo organizado para ti.",
+  "itinerary": [
+    {
+      "title": "Lo mejor de Samarcanda",
+      "text": "El Registán, Gur-e-Amir y Bibi-Janym con un guía local, y cena con vistas al Registán iluminado."
+    },
+    {
+      "title": "Shah-i-Zinda y tren Afrosiyob",
+      "text": "Mañana en Shah-i-Zinda y el observatorio de Ulugh Beg, y después 90 minutos en tren de alta velocidad hasta Bujará."
+    },
+    {
+      "title": "Bujará, día completo",
+      "text": "El Ark, Po-i-Kalyan, las cúpulas comerciales y Lyabi-Hauz, para terminar con una cena de despedida."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

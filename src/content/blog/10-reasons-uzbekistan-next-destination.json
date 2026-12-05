@@ -1,0 +1,36 @@
+{
+  "order": 2,
+  "title": "10 Reasons Why Uzbekistan Should Be Your Next Travel Destination",
+  "category": "Travel",
+  "date": "March 28, 2026",
+  "img": "blog-kalyan.jpg",
+  "thumb": "blog-kalyan.jpg",
+  "hero": "hero-home.jpg",
+  "excerpt": "From visa-free entry to the friendliest people on the Silk Road—why now is the time to go.",
+  "intro": "Uzbekistan has quietly become one of the most rewarding destinations in Asia. Here are ten reasons it deserves the top spot on your list.",
+  "sections": [
+    {
+      "heading": "1–3. Architecture, History and Easy Entry",
+      "paragraphs": [
+        "Few places pack so much world-class architecture into such compact cities. Samarkand, Bukhara and Khiva are all UNESCO World Heritage sites, and citizens of more than 90 countries can now visit visa-free or with a simple e-visa."
+      ],
+      "img": "blog-kalyan.jpg"
+    },
+    {
+      "heading": "4–6. Food, Hospitality and Safety",
+      "paragraphs": [
+        "Plov, samsa and fresh tandoor bread are reason enough to visit. Uzbeks are famously hospitable—expect invitations to tea—and the country is consistently ranked among the safest in the region."
+      ],
+      "img": "blog-ceramics.jpg"
+    },
+    {
+      "heading": "7–10. Trains, Crafts, Nature and Value",
+      "paragraphs": [
+        "Modern high-speed trains connect the main cities, master craftsmen still work in silk, ceramics and wood, mountains and deserts are only a short drive away, and your budget goes remarkably far."
+      ],
+      "img": "tour-nurata.jpg"
+    }
+  ],
+  "quote": "The Silk Road isn't a museum here—it's a living, welcoming country waiting to be explored.",
+  "outro": "Ready to see it for yourself? Browse our tour packages or send us a request and we'll tailor a trip around you."
+}

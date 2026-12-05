@@ -1,0 +1,108 @@
+{
+  "destinations": [
+    {
+      "key": "uzbekistan",
+      "name": "Uzbekistan",
+      "tours": 20,
+      "img": "dest-uzbekistan.jpg",
+      "sm": "dest-uzbekistan-sm.jpg",
+      "href": "/destinations/uzbekistan"
+    },
+    {
+      "key": "tajikistan",
+      "name": "Tajikistan",
+      "tours": 15,
+      "img": "dest-tajikistan.jpg",
+      "sm": "dest-tajikistan-sm.jpg",
+      "href": "/contact?destination=Tajikistan"
+    },
+    {
+      "key": "kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "tours": 17,
+      "img": "dest-kyrgyzstan.jpg",
+      "sm": "dest-kyrgyzstan-sm.jpg",
+      "href": "/contact?destination=Kyrgyzstan"
+    },
+    {
+      "key": "kazakhstan",
+      "name": "Kazakhstan",
+      "tours": 16,
+      "img": "dest-kazakhstan.jpg",
+      "sm": "dest-kazakhstan-sm.jpg",
+      "href": "/contact?destination=Kazakhstan"
+    },
+    {
+      "key": "turkmenistan",
+      "name": "Turkmenistan",
+      "tours": 8,
+      "img": "dest-turkmenistan.jpg",
+      "sm": "dest-turkmenistan.jpg",
+      "href": "/contact?destination=Turkmenistan"
+    },
+    {
+      "key": "combined",
+      "name": "Combined Tours",
+      "tours": 12,
+      "img": "dest-combined.jpg",
+      "sm": "dest-combined.jpg",
+      "href": "/tours"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a visa to visit Uzbekistan?",
+      "a": "Many nationalities can enter visa-free or get an e-visa. We'll guide you based on your passport before booking."
+    },
+    {
+      "q": "What is the best time to travel to Uzbekistan?",
+      "a": "Spring (April–May) and autumn (September–October) offer warm days and cool evenings—ideal for sightseeing. Summer is great for mountains and lakes."
+    },
+    {
+      "q": "Are your tours private or group-based?",
+      "a": "Both. Every tour can be booked privately, and we also run small-group departures of up to 12 people on fixed dates."
+    },
+    {
+      "q": "Can I customize my itinerary?",
+      "a": "Absolutely. Tell us your dates, interests and budget, and we'll tailor routes, hotels and guides to suit you."
+    }
+  ],
+  "blog": {
+    "categories": [
+      "Travel",
+      "Adventure",
+      "Food",
+      "Destination",
+      "Tips & Trick",
+      "Culture & History",
+      "Inspiration"
+    ],
+    "popular": [
+      "top-7-hidden-gems-uzbekistan",
+      "what-to-eat-in-uzbekistan",
+      "best-time-to-visit-uzbekistan",
+      "travel-uzbekistan-on-a-budget"
+    ],
+    "recent": [
+      "10-reasons-uzbekistan-next-destination",
+      "ultimate-uzbekistan-travel-guide-2026",
+      "samarkand-in-one-day-itinerary",
+      "bukhara-travel-guide",
+      "khiva-old-town-walking-guide"
+    ],
+    "comments": [
+      {
+        "text": "Just came back from Uzbekistan and this is spot on. The train between Samarkand and Bukhara was super comfortable, and having a local guide really made a difference—otherwise we would've missed so much history.",
+        "name": "Jessica Laurens",
+        "date": "March 31, 2026",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "text": "Great tips! I didn't realize how important route planning is. Wish I saw this before my trip—ended up wasting time going back and forth between cities 😅",
+        "name": "Jack Smith",
+        "date": "March 24, 2026",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  }
+}

@@ -1,84 +1,11 @@
 ---
-import BaseLayout from '../../../layouts/BaseLayout.astro';
-import PageHero from '../../../components/PageHero.astro';
-import BlogSidebar from '../../../components/BlogSidebar.astro';
-import Icon from '../../../components/Icon.astro';
-import { POSTS } from '../../../data/posts';
-import { esc } from '../../../lib/html';
+import View from '../../../views/Post.astro';
 import { langParams, localizePath, formatDate, type Lang } from '../../../i18n/config';
-import { useTranslations } from '../../../i18n/ui';
-import { getContent } from '../../../data/i18n';
-
+import { getContent } from '../../../lib/content';
 export function getStaticPaths() {
   return langParams().flatMap(({ params, props }) =>
-    POSTS.map((post) => ({ params: { ...params, slug: post.slug }, props: { ...props, slug: post.slug } })));
+    getContent('en').posts.map((post) => ({ params: { ...params, slug: post.slug }, props: { ...props, slug: post.slug } })));
 }
-interface Props { lang: Lang; slug: string }
-const { lang, slug } = Astro.props;
-const u = useTranslations(lang);
-const L = (p: string) => localizePath(p, lang);
-const { posts, comments } = getContent(lang);
-const i = posts.findIndex((x) => x.slug === slug);
-const p = posts[i];
-const prev = posts[(i - 1 + posts.length) % posts.length];
-const next = posts[(i + 1) % posts.length];
-const body = 'text-[15px] lg:text-[17px] font-light text-ink/80 leading-relaxed';
+const props = Astro.props as any;
 ---
-<BaseLayout title={`${p.title} — ${u.meta.postSuffix}`} description={p.excerpt} active="blog">
-<PageHero title={esc(p.title)} img={p.hero} titleClass="text-[26px] sm:text-[40px] lg:text-[58px] 2xl:text-[68px] max-w-[1200px]"
-  crumbs={[{ label: u.common.home, href: L('/') }, { label: u.blog.crumb, href: L('/blog') }]} />
-<section class="max-w-site mx-auto px-5 pt-12 lg:pt-[80px] pb-16 lg:pb-[140px]">
-  <div class="flex flex-col-reverse lg:flex-row gap-16 lg:gap-[70px]">
-    <BlogSidebar activeCat={p.category} />
-    <article class="flex-1 min-w-0">
-      <p class="text-brand uppercase tracking-[0.3em] text-[13px] lg:text-[15px]">{u.blog.cats[p.category]} &nbsp;·&nbsp; <span class="text-ink/50 tracking-normal normal-case">{formatDate(p.date, lang)}</span></p>
-      <p class={`mt-4 ${body}`}>{p.intro}</p>
-      {p.sections.map((s) => (
-        <>
-          <h2 class="text-brand text-[20px] lg:text-[24px] font-medium mt-12 mb-5">{s.heading}</h2>
-          {s.img && <div class="rounded-[20px] overflow-hidden aspect-[955/545] mb-7"><img src={`/assets/img/${s.img}`} alt="" loading="lazy" class="w-full h-full object-cover"></div>}
-          {s.paragraphs.map((x) => <p class={body}>{x}</p>)}
-        </>
-      ))}
-      <blockquote class="mt-14 bg-soft rounded-[20px] px-7 lg:px-12 py-10 lg:py-12 flex gap-5 lg:gap-8">
-        <span class="font-oswald text-brand text-[60px] lg:text-[80px] leading-[0.7] select-none">&ldquo;</span>
-        <p class="font-oswald font-medium text-[20px] lg:text-[28px] leading-[1.3]">{p.quote}</p>
-      </blockquote>
-      <p class={`mt-10 ${body}`}>{p.outro}</p>
-      <div class="flex justify-between items-center mt-16 text-[14px] lg:text-[17px] text-brand gap-6">
-        <a href={L(`/blog/${prev.slug}`)} class="flex items-center gap-3 hover:text-brand-dark"><Icon name="chev-left" class="w-5 h-5" />{u.blog.prev}</a>
-        <a href={L(`/blog/${next.slug}`)} class="flex items-center gap-3 hover:text-brand-dark">{u.blog.next}<Icon name="chev-right" class="w-5 h-5" /></a>
-      </div>
-      <div class="relative mt-14">
-        <h2 class="font-oswald font-semibold uppercase text-[30px] lg:text-[42px]">{u.blog.comments}</h2>
-        <img src="/assets/icons/Dots_Ornament.svg" alt="" class="hidden lg:block absolute right-0 -top-2 w-[150px]">
-        <img src="/assets/icons/Dots_Ornament.svg" alt="" class="hidden lg:block absolute left-0 -bottom-[100px] w-[150px]">
-        <div class="relative space-y-8 mt-10">
-          {comments.map((c) => (
-            <div class="bg-white rounded-[16px] shadow-card px-7 lg:px-16 py-10 lg:py-14">
-              <p class="text-[15px] lg:text-[19px] font-light text-ink/80 leading-relaxed">{c.text}</p>
-              <div class="flex items-center gap-5 mt-8"><img src={`/assets/img/${c.avatar}`} alt="" class="w-[64px] h-[64px] lg:w-[80px] lg:h-[80px] rounded-full object-cover"><div><p class="text-[16px] lg:text-[19px] font-medium">{c.name}</p><p class="text-[13px] lg:text-[14px] font-light text-ink/60">{formatDate(c.date, lang)}</p></div></div>
-            </div>
-          ))}
-        </div>
-      </div>
-      <div class="flex items-center justify-end gap-8 lg:gap-12 mt-14 font-oswald text-[26px] lg:text-[42px]">
-        <span class="text-gray-300"><Icon name="chev-left" class="w-6 h-6" /></span><span>01</span><a href="#" class="text-gray-300 hover:text-brand">02</a><a href="#" class="text-gray-300 hover:text-brand">03</a><a href="#" class="text-brand"><Icon name="chev-right" class="w-6 h-6" /></a>
-      </div>
-      <form class="js-fake-form mt-16 bg-ink rounded-[20px] p-7 lg:p-10 text-white" data-success={u.blog.thanks}>
-        <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[42px]">{u.blog.write}</h2>
-        <div class="grid sm:grid-cols-2 gap-6 mt-8">
-          <label class="block uppercase text-[13px] lg:text-[17px] font-medium">{u.blog.name}<input required class="mt-4 w-full bg-white text-ink rounded-xl px-6 py-5 font-light normal-case outline-none" placeholder={u.blog.namePh}></label>
-          <label class="block uppercase text-[13px] lg:text-[17px] font-medium">{u.blog.email}<input required type="email" class="mt-4 w-full bg-white text-ink rounded-xl px-6 py-5 font-light normal-case outline-none" placeholder={u.blog.emailPh}></label>
-        </div>
-        <label class="block mt-6 uppercase text-[13px] lg:text-[17px] font-medium">{u.blog.comment}<textarea required rows="6" class="mt-4 w-full bg-white text-ink rounded-xl px-6 py-5 font-light normal-case outline-none resize-none" placeholder={u.blog.commentPh}></textarea></label>
-        <div class="flex flex-wrap items-center gap-5 mt-6">
-          <label class="bg-white text-ink rounded-lg px-5 py-3 text-[14px] lg:text-[16px] font-medium cursor-pointer hover:bg-soft">{u.blog.addPhoto}<input type="file" accept="image/*" multiple class="hidden js-file"></label>
-          <span class="js-file-names text-[14px] lg:text-[16px] text-white/60 flex-1">{u.blog.noPhoto}</span>
-          <button class="bg-brand hover:bg-brand-dark rounded-lg px-6 py-3 text-[14px] lg:text-[16px] uppercase font-medium">{u.blog.submit}</button>
-        </div>
-      </form>
-    </article>
-  </div>
-</section>
-</BaseLayout>
+<View {...props} />

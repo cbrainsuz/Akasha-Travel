@@ -1,0 +1,39 @@
+{
+  "intro": [
+    "Nous sommes une équipe de voyage locale, passionnée par la vraie beauté de l’Ouzbékistan. Grâce à notre connaissance approfondie de l’histoire, de la culture et des trésors cachés de notre pays, nous créons des voyages soigneusement conçus qui vont au-delà des circuits touristiques classiques. De l’architecture emblématique de Samarcande au charme paisible des cités anciennes comme Boukhara et Khiva, chaque expérience est pensée pour vous offrir un lien authentique et mémorable avec l’Ouzbékistan.",
+    "Notre objectif est simple : rendre votre voyage fluide, personnel et inspirant. Nous nous occupons de chaque détail, de la préparation des itinéraires au choix des meilleurs guides, en passant par votre confort tout au long du séjour. Que ce soit votre première visite ou un retour pour approfondir, nous sommes là pour créer un voyage adapté à votre rythme, à vos envies et à vos attentes."
+  ],
+  "services": [
+    {
+      "t": "Circuits sur mesure",
+      "d": "Des itinéraires conçus selon votre rythme, vos envies et votre budget"
+    },
+    {
+      "t": "Visites de villes et excursions",
+      "d": "Promenades guidées et excursions à Samarcande, Boukhara, Khiva et Tachkent"
+    },
+    {
+      "t": "Billets de train et d’avion",
+      "d": "Trains Afrosiyob et vols intérieurs réservés et synchronisés avec votre itinéraire"
+    },
+    {
+      "t": "Hôtels et yourtes",
+      "d": "Hôtels centraux 3 à 5*, hôtels de charme et campements de yourtes"
+    },
+    {
+      "t": "Guides locaux agréés",
+      "d": "Des conteurs experts en histoire, culture et lieux secrets"
+    },
+    {
+      "t": "Assistance 24 h/24, 7 j/7",
+      "d": "Aide pour l’e-visa / la lettre d’invitation et assistance WhatsApp / Telegram"
+    }
+  ],
+  "roles": [
+    "Directeur",
+    "Tour-opérateur",
+    "Guide",
+    "Guide"
+  ],
+  "ceoQuote": "« Je crois qu’il faut offrir à nos clients uniquement un service de voyage de la meilleure qualité. »"
+}

@@ -1,7 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import { CATEGORIES, POPULAR } from '../data/posts';
-import { getContent } from '../data/i18n';
+import { getContent } from '../lib/content';
 import { localizePath, pageLang } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
 interface Props { activeCat?: string; onBlogPage?: boolean }
@@ -10,7 +9,7 @@ const catSlug = (c: string) => c.replaceAll(' & ', '-').replaceAll(' ', '-').toL
 const lang = pageLang(Astro.currentLocale, Astro.url);
 const u = useTranslations(lang);
 const L = (p: string) => localizePath(p, lang);
-const { postsBySlug } = getContent(lang);
+const { postsBySlug, popular: POPULAR, categories: CATEGORIES } = getContent(lang);
 const popular = POPULAR.map((s) => postsBySlug[s]);
 ---
 <aside class="lg:w-[300px] 2xl:w-[320px] shrink-0">

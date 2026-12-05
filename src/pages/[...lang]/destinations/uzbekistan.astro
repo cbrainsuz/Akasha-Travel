@@ -1,44 +1,7 @@
 ---
-import BaseLayout from '../../../layouts/BaseLayout.astro';
-import PageHero from '../../../components/PageHero.astro';
-import TourGrid from '../../../components/TourGrid.astro';
-import Icon from '../../../components/Icon.astro';
+import View from '../../../views/Uzbekistan.astro';
 import { langParams, localizePath, type Lang } from '../../../i18n/config';
-import { useTranslations } from '../../../i18n/ui';
-import { getContent } from '../../../data/i18n';
-
 export const getStaticPaths = langParams;
-interface Props { lang: Lang }
-const { lang } = Astro.props;
-const u = useTranslations(lang);
-const L = (p: string) => localizePath(p, lang);
-const { tours, pages } = getContent(lang);
-const P = pages.uzbekistan;
-
-// hero slider: background + city name shown in the breadcrumb
-const slides = ['hero-samarkand.jpg', 'hero-destinations.jpg', 'hero-blog.jpg', 'hero-tours.jpg'].map((img, i) => ({ img, city: P.cities[i] }));
-const C = 'max-w-site mx-auto px-5';
+const props = Astro.props as any;
 ---
-<BaseLayout title={u.meta.uzbekistan.title} description={u.meta.uzbekistan.description} active="destinations">
-<PageHero id="destHero" title={u.uzbekistan.title} img="hero-samarkand.jpg"
-  crumbs={[{ label: u.common.home, href: L('/') }, { label: u.destinations.title, href: L('/destinations') }, { label: P.cities[0] }]}>
-  <Fragment slot="extra">
-    {slides.map((s, i) => (
-      <div class={`dest-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ${i === 0 ? 'opacity-100' : 'opacity-0'}`} data-city={s.city} style={`background-image:url('/assets/img/${s.img}')`}></div>
-    ))}
-    <div class="absolute inset-x-0 bottom-[80px] lg:bottom-[100px] z-10 flex justify-center gap-14 text-white">
-      <button class="dest-prev hover:scale-110 transition" aria-label={u.uzbekistan.prev}><Icon name="chev-left" class="w-10 h-10 lg:w-12 lg:h-12" /></button>
-      <button class="dest-next hover:scale-110 transition" aria-label={u.uzbekistan.next}><Icon name="chev-right" class="w-10 h-10 lg:w-12 lg:h-12" /></button></div>
-  </Fragment>
-</PageHero>
-<section class={`${C} pt-14 lg:pt-[80px]`}>
-  <div class="grid lg:grid-cols-2 gap-6 lg:gap-12 text-[14px] lg:text-[17px] font-light text-ink/70 leading-[1.7]">
-    {P.paragraphs.map((x) => <p>{x}</p>)}
-  </div>
-</section>
-<section class={`${C} pt-14 lg:pt-[80px] pb-16 lg:pb-[90px]`}>
-  <h2 class="font-oswald font-semibold uppercase text-center text-[32px] lg:text-[48px] mb-10 lg:mb-[60px]">{u.uzbekistan.packages}</h2>
-  <TourGrid tours={tours} />
-  <div class="text-center mt-14 lg:mt-[80px]"><a href={L('/tours')} class="text-brand text-[17px] lg:text-[21px] font-medium border-b border-brand pb-0.5 hover:text-brand-dark">{u.uzbekistan.seeMore}</a></div>
-</section>
-</BaseLayout>
+<View {...props} />

@@ -1,0 +1,75 @@
+{
+  "order": 4,
+  "title": "Tashkent City Highlights",
+  "location": "Tashkent",
+  "region": "tashkent",
+  "category": "city",
+  "months": [
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov",
+    "dec"
+  ],
+  "price": 290,
+  "duration": "2 Days",
+  "group": "Up to 12 people",
+  "img": "tour-tashkent.jpg",
+  "hero": "tour-tashkent.jpg",
+  "teaser": "Soviet mosaics, ornate metro stations, Chorsu Bazaar and the new face of a modern capital.",
+  "overview": "Tashkent is where Uzbekistan's past and future meet. This two-day tour mixes the old town around Khast Imam—home to one of the world's oldest Qurans—with Soviet modernist architecture, the famously decorated metro, and the modern boulevards of Tashkent City Park.",
+  "gallery": [
+    "tour-tashkent.jpg",
+    "blog-silk-road.jpg",
+    "blog-ceramics.jpg",
+    "quality-registan.jpg",
+    "dest-uzbekistan.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Old Town & Khast Imam",
+      "text": "Visit the Khast Imam complex and the Uthman Quran, then dive into the domed Chorsu Bazaar for spices, dried fruit and fresh bread.",
+      "img": "blog-silk-road.jpg"
+    },
+    {
+      "time": "Day 1",
+      "title": "Metro Art Tour",
+      "text": "Ride between the chandeliered Kosmonavtlar, Alisher Navoi and Tashkent stations—each one a different artistic statement.",
+      "img": "blog-ceramics.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Independence Square & Amir Timur Square",
+      "text": "Walk the green heart of the city, from the Senate buildings to the equestrian statue of Amir Timur.",
+      "img": "tour-tashkent.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Tashkent City & Plov Center",
+      "text": "Finish with lunch at the Central Asian Plov Center, where plov is cooked in giant cauldrons, then stroll Tashkent City Park.",
+      "img": "dest-uzbekistan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

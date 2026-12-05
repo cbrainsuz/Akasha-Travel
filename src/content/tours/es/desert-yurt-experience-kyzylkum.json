@@ -1,0 +1,40 @@
+{
+  "title": "Desierto y yurta – Aventura en el Kyzylkum",
+  "location": "Navoí",
+  "duration": "3 días",
+  "group": "Hasta 14 personas",
+  "teaser": "Paseos en camello, una noche bajo las estrellas en una yurta de fieltro y un baño en el lago Aydarkul.",
+  "overview": "Cambia las ciudades por el silencio del Kyzylkum, el desierto de las «arenas rojas». Dormirás en un campamento de yurtas tradicionales de fieltro, montarás en camello por las dunas, compartirás historias junto al fuego con un cantor akyn kazajo y te refrescarás en el inmenso lago Aydarkul.",
+  "itinerary": [
+    {
+      "title": "Ruta a Nurata",
+      "text": "Visita la fortaleza de Alejandro Magno y el manantial sagrado de Chashma antes de adentrarte en el desierto."
+    },
+    {
+      "title": "Campamento de yurtas y hoguera",
+      "text": "Instalación en el campamento, cena y canciones populares junto al fuego, y observación de estrellas lejos de las luces de la ciudad."
+    },
+    {
+      "title": "Camellos y lago Aydarkul",
+      "text": "Paseo en camello por las dunas al amanecer y traslado al lago Aydarkul para bañarse y almorzar pescado a la parrilla."
+    },
+    {
+      "title": "Pueblo de Sentob y regreso",
+      "text": "Caminata por el pueblo de montaña de Sentob y traslado a Samarcanda o Bujará."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

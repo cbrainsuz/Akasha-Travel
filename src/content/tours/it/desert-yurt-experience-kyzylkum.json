@@ -1,0 +1,40 @@
+{
+  "title": "Deserto e yurta – Avventura nel Kyzylkum",
+  "location": "Navoi",
+  "duration": "3 giorni",
+  "group": "Fino a 14 persone",
+  "teaser": "Passeggiate in cammello, una notte sotto le stelle in una yurta di feltro e un bagno nel lago Aydarkul.",
+  "overview": "Lascia le città per il silenzio del Kyzylkum, il deserto delle “Sabbie Rosse”. Dormirai in un campo di yurte tradizionali in feltro, cavalcherai cammelli tra le dune, condividerai storie attorno al fuoco con un cantastorie akyn kazako e ti rinfrescherai nell’immenso lago Aydarkul.",
+  "itinerary": [
+    {
+      "title": "In viaggio verso Nurata",
+      "text": "Visita la fortezza di Alessandro Magno e la sacra sorgente di Chashma prima di proseguire nel deserto."
+    },
+    {
+      "title": "Campo di yurte e falò",
+      "text": "Sistemazione nel campo, cena e canti popolari attorno al fuoco, poi osservazione delle stelle lontano dalle luci della città."
+    },
+    {
+      "title": "Cammelli e lago Aydarkul",
+      "text": "Una passeggiata in cammello tra le dune all’alba, poi trasferimento al lago Aydarkul per un bagno e un pranzo a base di pesce alla griglia."
+    },
+    {
+      "title": "Villaggio di Sentob e rientro",
+      "text": "Escursione nel villaggio di montagna di Sentob e trasferimento a Samarcanda o Bukhara."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

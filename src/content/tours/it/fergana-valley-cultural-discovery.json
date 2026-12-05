@@ -1,0 +1,40 @@
+{
+  "title": "Alla scoperta della valle di Fergana",
+  "location": "Fergana",
+  "duration": "2 giorni",
+  "group": "Fino a 10 persone",
+  "teaser": "Tessitura della seta a Margilan, ceramiche a Rishtan e il cuore verde dell’Uzbekistan.",
+  "overview": "La valle di Fergana è la capitale dell’artigianato uzbeko. Incontra le famiglie che tessono la seta ikat a Margilan da generazioni, prova il tornio del vasaio a Rishtan e assaggia la leggendaria frutta e il pane della valle.",
+  "itinerary": [
+    {
+      "title": "Dal passo Kamchik a Kokand",
+      "text": "Strada panoramica da Tashkent attraverso il passo Kamchik, poi il palazzo di Khudayar Khan a Kokand."
+    },
+    {
+      "title": "Fabbrica di seta Yodgorlik",
+      "text": "Osserva ogni fase della produzione dell’ikat a Margilan, dal bozzolo del baco da seta al tessuto tinto a mano."
+    },
+    {
+      "title": "Ceramiche di Rishtan",
+      "text": "Visita la bottega di un maestro vasaio famoso per la sua smaltatura turchese “ishkor” e dipingi il tuo piatto."
+    },
+    {
+      "title": "Bazar di Kumtepa e rientro",
+      "text": "Una mattinata al bazar tradizionale, aperto dal giovedì alla domenica, prima del rientro a Tashkent."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "order": 9,
+  "title": "Best Time to Visit Uzbekistan: Weather, Seasons & Travel Tips",
+  "category": "Travel",
+  "date": "February 10, 2026",
+  "img": "blog-mountains.jpg",
+  "thumb": "blog-mountains.jpg",
+  "hero": "hero-single-tour.jpg",
+  "excerpt": "Spring and autumn are ideal—but every season has its charm.",
+  "intro": "Uzbekistan has a sharply continental climate, so timing matters.",
+  "sections": [
+    {
+      "heading": "Spring (March–May)",
+      "paragraphs": [
+        "Mild temperatures, blooming orchards and the Navruz festival in March. Our favourite season."
+      ],
+      "img": "tour-fergana.jpg"
+    },
+    {
+      "heading": "Summer (June–August)",
+      "paragraphs": [
+        "Hot in the cities (often 40°C), but perfect for mountains, lakes and early-morning sightseeing."
+      ],
+      "img": "tour-nurata.jpg"
+    },
+    {
+      "heading": "Autumn and Winter",
+      "paragraphs": [
+        "September–November brings harvest season and golden light. Winter is quiet, cold and great value."
+      ],
+      "img": "blog-mountains.jpg"
+    }
+  ],
+  "quote": "Come in spring or autumn and you'll have the best of everything.",
+  "outro": "Not sure when to go? Tell us your dates and we'll advise."
+}

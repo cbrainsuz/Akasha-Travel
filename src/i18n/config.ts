@@ -1,30 +1,38 @@
-// Languages, URL helpers and per-language formatting.
-export const LOCALES = ['en', 'fr', 'ru', 'it', 'es', 'zh'] as const;
-export type Lang = (typeof LOCALES)[number];
-export const DEFAULT_LANG: Lang = 'en';
+// Languages, URL helpers and per-language formatting. The list of languages: src/data/languages.json.
+import languages from '../data/languages.json';
+
+export const LOCALES = languages.languages.map((l) => l.code);
+export type Lang = string;
+export const DEFAULT_LANG: Lang = languages.default;
 
 /** short labels shown in the language switcher */
-export const LANG_LABELS: Record<Lang, string> = { en: 'EN', fr: 'FR', ru: 'RU', it: 'IT', es: 'ES', zh: '中文' };
+export const LANG_LABELS: Record<Lang, string> = Object.fromEntries(languages.languages.map((l) => [l.code, l.short]));
 /** value for <html lang> and hreflang */
-export const HTML_LANG: Record<Lang, string> = { en: 'en', fr: 'fr', ru: 'ru', it: 'it', es: 'es', zh: 'zh-Hans' };
+export const HTML_LANG: Record<Lang, string> = Object.fromEntries(languages.languages.map((l) => [l.code, l.html || l.code]));
 /** locale for Intl date formatting */
-const INTL: Record<Lang, string> = { en: 'en-US', fr: 'fr-FR', ru: 'ru-RU', it: 'it-IT', es: 'es-ES', zh: 'zh-CN' };
+const INTL: Record<Lang, string> = Object.fromEntries(languages.languages.map((l) => [l.code, l.intl || l.code]));
 
 export const isLang = (s: string | undefined): s is Lang => !!s && (LOCALES as readonly string[]).includes(s);
 
+/** Admin preview addresses (/admin/preview/<token>/fr/tours/x) are read without their prefix. */
+const PREVIEW_PREFIX = /^\/admin\/preview\/[^/]+/;
+export const withoutPreview = (pathname: string) => (PREVIEW_PREFIX.test(pathname) ? pathname.replace(PREVIEW_PREFIX, '') || '/' : pathname);
+
 /** Language of a URL: first path segment if it is a locale prefix, otherwise English. */
 export function langFromPath(pathname: string): Lang {
-  const seg = pathname.split('/')[1];
+  const seg = withoutPreview(pathname).split('/')[1];
   return isLang(seg) ? seg : DEFAULT_LANG;
 }
 
 /** Language of the page being rendered: Astro's i18n currentLocale, falling back to the URL. */
 export function pageLang(currentLocale: string | undefined, url: URL): Lang {
+  if (PREVIEW_PREFIX.test(url.pathname)) return langFromPath(url.pathname);
   return isLang(currentLocale) ? currentLocale : langFromPath(url.pathname);
 }
 
 /** Remove the locale prefix: /fr/tours/x -> /tours/x, /fr -> / */
 export function stripLang(pathname: string): string {
+  pathname = withoutPreview(pathname);
   const seg = pathname.split('/')[1];
   if (!isLang(seg) || seg === DEFAULT_LANG) return pathname || '/';
   const rest = pathname.slice(seg.length + 1);

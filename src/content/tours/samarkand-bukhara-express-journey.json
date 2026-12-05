@@ -1,0 +1,69 @@
+{
+  "order": 7,
+  "title": "Samarkand & Bukhara Express Journey",
+  "location": "Samarkand",
+  "region": "samarkand",
+  "category": "cultural",
+  "months": [
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov",
+    "dec"
+  ],
+  "price": 670,
+  "duration": "3 Days",
+  "group": "Up to 12 people",
+  "img": "tour-samarkand-bukhara.jpg",
+  "hero": "hero-tours.jpg",
+  "teaser": "Two legendary Silk Road cities linked by the high-speed Afrosiyob train.",
+  "overview": "The essential Uzbekistan pairing in just three days. Explore Samarkand's monumental Timurid architecture, ride the Afrosiyob high-speed train, and spend a full day in Bukhara's car-free historic centre. Hotels, train tickets and guides are all arranged for you.",
+  "gallery": [
+    "tour-samarkand-bukhara.jpg",
+    "promo-registan.jpg",
+    "blog-kalyan.jpg",
+    "blog-shahizinda-up.jpg",
+    "blog-bukhara-sunset.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Samarkand Highlights",
+      "text": "Registan Square, Gur-e-Amir and Bibi-Khanym with a local guide, then dinner with a view of the illuminated Registan.",
+      "img": "promo-registan.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Shah-i-Zinda & Afrosiyob Train",
+      "text": "Morning at Shah-i-Zinda and the Ulugbek Observatory, then the 90-minute high-speed train to Bukhara.",
+      "img": "blog-shahizinda-up.jpg"
+    },
+    {
+      "time": "Day 3",
+      "title": "Bukhara Full Day",
+      "text": "The Ark, Po-i-Kalyan, trading domes and Lyabi-Hauz, finishing with a farewell dinner.",
+      "img": "blog-kalyan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

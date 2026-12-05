@@ -2,13 +2,16 @@
 import { defineConfig } from 'astro/config';
 import { existsSync, renameSync, rmdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import languages from './src/data/languages.json' with { type: 'json' };
+
+const LOCALES = languages.languages.map((l) => l.code);
 
 /** Astro writes localized 404s as /fr/404/index.html; hosts (Cloudflare, Netlify) look for /fr/404.html. */
 const flatten404 = {
   name: 'flatten-localized-404',
   hooks: {
     'astro:build:done': ({ dir }) => {
-      for (const lang of ['fr', 'ru', 'it', 'es', 'zh']) {
+      for (const lang of LOCALES.filter((l) => l !== languages.default)) {
         const from = fileURLToPath(new URL(`${lang}/404/index.html`, dir));
         if (!existsSync(from)) continue;
         renameSync(from, fileURLToPath(new URL(`${lang}/404.html`, dir)));
@@ -25,8 +28,8 @@ export default defineConfig({
   integrations: [flatten404],
   // English stays at the root (/tours/…); other languages get a prefix (/fr/tours/…)
   i18n: {
-    locales: ['en', 'fr', 'ru', 'it', 'es', 'zh'],
-    defaultLocale: 'en',
+    locales: LOCALES,
+    defaultLocale: languages.default,
     routing: { prefixDefaultLocale: false },
   },
   vite: {

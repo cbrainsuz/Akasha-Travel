@@ -1,0 +1,44 @@
+{
+  "title": "Samarcande en une journée – Circuit des merveilles intemporelles",
+  "location": "Samarcande",
+  "duration": "1 jour",
+  "group": "Jusqu’à 12 personnes",
+  "teaser": "Le Régistan, Gour-Emir, Bibi-Khanym et Chah-i-Zinda en une seule journée parfaitement rythmée.",
+  "overview": "Découvrez la beauté intemporelle de Samarcande en une journée inoubliable. Ce circuit soigneusement conçu vous emmène vers les monuments les plus emblématiques de la ville, de la majestueuse place du Régistan à la nécropole sacrée de Chah-i-Zinda. Traversez des siècles d’histoire, admirez une architecture islamique à couper le souffle et vivez l’ambiance locale du bazar animé de Siab.",
+  "itinerary": [
+    {
+      "title": "Prise en charge à l’hôtel et présentation",
+      "text": "Retrouvez votre guide à l’hôtel et plongez dans la riche histoire de Samarcande. En route, une courte introduction à la ville, à son rôle sur la route de la soie et à l’héritage d’Amir Timour."
+    },
+    {
+      "title": "Place du Régistan",
+      "text": "Tenez-vous au cœur de la Samarcande timouride, encadrée par les médersas d’Ouloug Beg, de Cher-Dor et de Tilla-Kari. Votre guide décrypte l’astronomie, la calligraphie et les céramiques cachées dans chaque façade, avec du temps pour explorer les cours et les ateliers d’artisans."
+    },
+    {
+      "title": "Mausolée Gour-Emir",
+      "text": "Visitez le dôme côtelé turquoise qui abrite le tombeau d’Amir Timour et de ses descendants. À l’intérieur, le plafond en papier mâché doré et la pierre tombale en jade vert sombre comptent parmi les intérieurs les plus saisissants d’Asie centrale."
+    },
+    {
+      "title": "Mosquée Bibi-Khanym",
+      "text": "Autrefois l’une des plus grandes mosquées du monde islamique, Bibi-Khanym impressionne toujours par ses dimensions. Après la visite, traversez la rue vers le bazar de Siab pour des fruits secs, du pain non tout frais et une pause déjeuner tranquille."
+    },
+    {
+      "title": "Nécropole de Chah-i-Zinda",
+      "text": "Terminez par « l’allée des mausolées », une ruelle de sanctuaires couverts des plus belles majoliques et terres cuites sculptées de Samarcande. La lumière de fin d’après-midi fait briller les bleus — une fin de journée inoubliable avant le retour à l’hôtel."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

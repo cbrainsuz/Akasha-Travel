@@ -1,0 +1,29 @@
+{
+  "order": 12,
+  "title": "A First-Time Traveler's Guide to the Silk Road",
+  "category": "Culture & History",
+  "date": "January 18, 2026",
+  "img": "blog-silk-road.jpg",
+  "thumb": "blog-silk-road.jpg",
+  "hero": "hero-samarkand.jpg",
+  "excerpt": "What the Silk Road was, and how to follow it today.",
+  "intro": "The Silk Road was never a single road but a web of routes linking China to the Mediterranean.",
+  "sections": [
+    {
+      "heading": "A Crossroads of Cultures",
+      "paragraphs": [
+        "Merchants carried silk, spices, paper and ideas through Samarkand and Bukhara, which grew rich as caravan hubs."
+      ],
+      "img": "blog-silk-road.jpg"
+    },
+    {
+      "heading": "Following It Today",
+      "paragraphs": [
+        "Modern trains now link the same oasis cities. Stay in a restored caravanserai to feel the history."
+      ],
+      "img": "tour-samarkand-bukhara.jpg"
+    }
+  ],
+  "quote": "Travel the Silk Road and you follow 2,000 years of footsteps.",
+  "outro": "Our Samarkand & Bukhara Express is the perfect first Silk Road journey."
+}

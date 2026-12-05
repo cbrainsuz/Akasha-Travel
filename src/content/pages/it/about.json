@@ -1,0 +1,39 @@
+{
+  "intro": [
+    "Siamo un team di viaggio locale, appassionato nel mostrare la vera bellezza dell’Uzbekistan. Grazie alla profonda conoscenza della storia, della cultura e dei tesori nascosti del nostro paese, creiamo viaggi studiati con cura che vanno oltre i percorsi turistici standard. Dall’iconica architettura di Samarcanda al fascino tranquillo di antiche città come Bukhara e Khiva, ogni esperienza è pensata per offrirti un legame autentico e memorabile con l’Uzbekistan.",
+    "Il nostro obiettivo è semplice: rendere il tuo viaggio fluido, personale e stimolante. Ci occupiamo di ogni dettaglio, dalla pianificazione dei percorsi alla scelta delle guide migliori, fino al tuo comfort per tutta la durata del viaggio. Che sia la tua prima visita o un ritorno per approfondire, siamo qui per creare un viaggio adatto al tuo ritmo, ai tuoi interessi e alle tue aspettative."
+  ],
+  "services": [
+    {
+      "t": "Tour su misura",
+      "d": "Itinerari creati su misura per il tuo ritmo, i tuoi interessi e il tuo budget"
+    },
+    {
+      "t": "Tour in città e giornalieri",
+      "d": "Passeggiate ed escursioni guidate a Samarcanda, Bukhara, Khiva e Tashkent"
+    },
+    {
+      "t": "Biglietti di treni e voli",
+      "d": "Treni Afrosiyob e voli interni prenotati e sincronizzati con il tuo itinerario"
+    },
+    {
+      "t": "Hotel e yurte",
+      "d": "Hotel centrali 3-5*, boutique hotel e campi di yurte"
+    },
+    {
+      "t": "Guide locali autorizzate",
+      "d": "Narratori esperti di storia, cultura e luoghi nascosti"
+    },
+    {
+      "t": "Assistenza 24/7",
+      "d": "Aiuto con e-visa / lettera d’invito e assistenza WhatsApp / Telegram"
+    }
+  ],
+  "roles": [
+    "CEO",
+    "Tour operator",
+    "Guida",
+    "Guida"
+  ],
+  "ceoQuote": "«Credo nell’offrire ai nostri clienti solo un servizio di viaggio della migliore qualità.»"
+}

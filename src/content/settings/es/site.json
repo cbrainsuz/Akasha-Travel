@@ -1,0 +1,34 @@
+{
+  "destinations": {
+    "uzbekistan": "Uzbekistán",
+    "tajikistan": "Tayikistán",
+    "kyrgyzstan": "Kirguistán",
+    "kazakhstan": "Kazajistán",
+    "turkmenistan": "Turkmenistán",
+    "combined": "Tours combinados"
+  },
+  "faq": [
+    {
+      "q": "¿Necesito visado para visitar Uzbekistán?",
+      "a": "Muchas nacionalidades pueden entrar sin visado u obtener un visado electrónico. Te orientaremos según tu pasaporte antes de reservar."
+    },
+    {
+      "q": "¿Cuál es la mejor época para viajar a Uzbekistán?",
+      "a": "La primavera (abril–mayo) y el otoño (septiembre–octubre) ofrecen días cálidos y noches frescas, ideales para hacer turismo. El verano es perfecto para montañas y lagos."
+    },
+    {
+      "q": "¿Vuestros tours son privados o en grupo?",
+      "a": "Ambos. Cualquier tour puede reservarse en privado, y también organizamos salidas en grupos reducidos de hasta 12 personas en fechas fijas."
+    },
+    {
+      "q": "¿Puedo personalizar mi itinerario?",
+      "a": "Por supuesto. Cuéntanos tus fechas, intereses y presupuesto, y adaptaremos rutas, hoteles y guías a tu medida."
+    }
+  ],
+  "blog": {
+    "comments": [
+      "Acabo de volver de Uzbekistán y esto es totalmente cierto. El tren entre Samarcanda y Bujará era comodísimo, y tener un guía local marcó la diferencia: si no, nos habríamos perdido muchísima historia.",
+      "¡Muy buenos consejos! No sabía lo importante que era planificar la ruta. Ojalá lo hubiera leído antes de mi viaje: perdí mucho tiempo yendo y viniendo entre ciudades 😅"
+    ]
+  }
+}

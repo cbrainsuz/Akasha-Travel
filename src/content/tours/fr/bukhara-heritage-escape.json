@@ -1,0 +1,44 @@
+{
+  "title": "Escapade patrimoniale à Boukhara",
+  "location": "Boukhara",
+  "duration": "1 jour",
+  "group": "Jusqu’à 12 personnes",
+  "teaser": "Flânez dans des rues millénaires, explorez des monuments emblématiques et ressentez l’esprit intemporel de Boukhara lors d’une courte escapade parfaitement organisée.",
+  "overview": "Boukhara est un musée vivant de plus de 140 monuments protégés, presque tous accessibles à pied les uns des autres. Cette escapade d’une journée suit les anciennes routes caravanières à travers les coupoles marchandes, les médersas et les ruelles résidentielles paisibles, et se termine au coucher du soleil au bord du bassin de Lyab-i-Haouz, autour d’une tasse de thé vert.",
+  "itinerary": [
+    {
+      "title": "Prise en charge et forteresse de l’Ark",
+      "text": "Commencez par l’Ark, la citadelle royale qui abrita les émirs de Boukhara pendant plus d’un millénaire. Parcourez ses remparts et sa salle du trône pendant que votre guide plante le décor de la journée."
+    },
+    {
+      "title": "Mosquée Bolo-Haouz et mausolée d’Ismaïl Samani",
+      "text": "Admirez les vingt fines colonnes de bois de Bolo-Haouz se refléter dans son bassin, puis le mausolée samanide du Xe siècle, chef-d’œuvre précoce de l’ornementation en brique."
+    },
+    {
+      "title": "Ensemble Poi-Kalon",
+      "text": "Tenez-vous au pied du minaret Kalon, haut de 47 mètres, que même Gengis Khan choisit d’épargner, entre la mosquée Kalon et la médersa Mir-i-Arab, toujours en activité."
+    },
+    {
+      "title": "Coupoles marchandes et ateliers d’artisans",
+      "text": "Parcourez les bazars couverts du XVIe siècle à la recherche de broderies suzani, de ciseaux forgés à la main et de miniatures, et rencontrez les artisans qui y travaillent encore."
+    },
+    {
+      "title": "Lyab-i-Haouz au coucher du soleil",
+      "text": "Détendez-vous au lieu de rendez-vous préféré de Boukhara, à côté de la médersa Nadir Divan-Begui, puis retour à votre hôtel."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

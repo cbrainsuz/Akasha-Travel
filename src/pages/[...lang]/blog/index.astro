@@ -1,36 +1,7 @@
 ---
-import BaseLayout from '../../../layouts/BaseLayout.astro';
-import PageHero from '../../../components/PageHero.astro';
-import BlogSidebar from '../../../components/BlogSidebar.astro';
-import PostCard from '../../../components/PostCard.astro';
-import { RECENT, POPULAR } from '../../../data/posts';
+import View from '../../../views/Blog.astro';
 import { langParams, localizePath, type Lang } from '../../../i18n/config';
-import { useTranslations } from '../../../i18n/ui';
-import { getContent } from '../../../data/i18n';
-
 export const getStaticPaths = langParams;
-interface Props { lang: Lang }
-const { lang } = Astro.props;
-const u = useTranslations(lang);
-const { posts, postsBySlug } = getContent(lang);
-
-const feat = postsBySlug[RECENT[0]];
-const rest = [
-  ...RECENT.slice(1).map((s) => postsBySlug[s]),
-  ...posts.filter((p) => !RECENT.includes(p.slug) && !POPULAR.includes(p.slug)),
-];
+const props = Astro.props as any;
 ---
-<BaseLayout title={u.meta.blog.title} description={u.meta.blog.description} active="blog">
-<PageHero title={u.blog.title} crumbs={[{ label: u.common.home, href: localizePath('/', lang) }, { label: u.blog.crumb }]} img="hero-blog.jpg" />
-<section class="max-w-site mx-auto px-5 pt-12 lg:pt-[80px] pb-16 lg:pb-[140px]">
-  <div class="flex flex-col-reverse lg:flex-row gap-16 lg:gap-[70px]">
-    <BlogSidebar activeCat="Travel" onBlogPage />
-    <div class="flex-1 min-w-0">
-      <h2 id="recentTitle" class="font-oswald font-semibold uppercase text-[30px] lg:text-[36px] mb-8 lg:mb-[40px]">{u.blog.recent}</h2>
-      <div id="postFeatured"><PostCard post={feat} big /></div>
-      <div id="postGrid" class="grid sm:grid-cols-2 gap-x-6 lg:gap-x-[40px] gap-y-12 lg:gap-y-[50px] mt-12 lg:mt-[56px]">{rest.map((p) => <PostCard post={p} />)}</div>
-      <p id="noPosts" class="hidden text-[18px] text-ink/60 mt-6">{u.blog.noPosts}</p>
-    </div>
-  </div>
-</section>
-</BaseLayout>
+<View {...props} />

@@ -1,0 +1,34 @@
+{
+  "destinations": {
+    "uzbekistan": "Uzbekistan",
+    "tajikistan": "Tagikistan",
+    "kyrgyzstan": "Kirghizistan",
+    "kazakhstan": "Kazakistan",
+    "turkmenistan": "Turkmenistan",
+    "combined": "Tour combinati"
+  },
+  "faq": [
+    {
+      "q": "Serve un visto per visitare l’Uzbekistan?",
+      "a": "Molte nazionalità possono entrare senza visto o ottenere un e-visa. Prima della prenotazione ti consiglieremo in base al tuo passaporto."
+    },
+    {
+      "q": "Qual è il periodo migliore per viaggiare in Uzbekistan?",
+      "a": "La primavera (aprile–maggio) e l’autunno (settembre–ottobre) offrono giornate calde e serate fresche, ideali per le visite. L’estate è perfetta per montagne e laghi."
+    },
+    {
+      "q": "I vostri tour sono privati o di gruppo?",
+      "a": "Entrambi. Ogni tour può essere prenotato in forma privata e organizziamo anche partenze in piccoli gruppi fino a 12 persone in date fisse."
+    },
+    {
+      "q": "Posso personalizzare il mio itinerario?",
+      "a": "Certamente. Dicci date, interessi e budget e adatteremo percorsi, hotel e guide alle tue esigenze."
+    }
+  ],
+  "blog": {
+    "comments": [
+      "Sono appena tornata dall’Uzbekistan ed è tutto vero. Il treno tra Samarcanda e Bukhara era comodissimo e avere una guida locale ha fatto davvero la differenza: altrimenti ci saremmo persi tantissima storia.",
+      "Ottimi consigli! Non pensavo che pianificare il percorso fosse così importante. Avrei voluto leggerlo prima del viaggio: ho perso un sacco di tempo andando avanti e indietro tra le città 😅"
+    ]
+  }
+}

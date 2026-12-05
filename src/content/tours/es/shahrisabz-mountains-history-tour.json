@@ -1,0 +1,40 @@
+{
+  "title": "Shahrisabz: montañas e historia",
+  "location": "Shahrisabz",
+  "duration": "2 días",
+  "group": "Hasta 10 personas",
+  "teaser": "Cruza el paso de Takhtakaracha hasta la ciudad natal de Amir Timur y su colosal palacio Ak-Saray.",
+  "overview": "Sal de Samarcanda por el espectacular paso de Takhtakaracha para llegar a Shahrisabz, la «ciudad verde» donde nació Amir Timur. Combina las ruinas de su Palacio Blanco con una noche en una casa de huéspedes de montaña y una caminata sencilla por las estribaciones del Hissar.",
+  "itinerary": [
+    {
+      "title": "Paso de Takhtakaracha",
+      "text": "Ruta hacia el sur desde Samarcanda con paradas para fotos a 1.700 m y fruta fresca de los puestos junto a la carretera."
+    },
+    {
+      "title": "Ak-Saray y Dorut Tilavat",
+      "text": "Explora el portal de 65 metros del Palacio Blanco y la mezquita Kok Gumbaz, y alójate en una casa de huéspedes familiar."
+    },
+    {
+      "title": "Caminata por las estribaciones",
+      "text": "Una caminata guiada de 3 a 4 horas entre nogales y senderos de pastores, con almuerzo de pícnic junto a un arroyo de montaña."
+    },
+    {
+      "title": "Regreso a Samarcanda",
+      "text": "Vuelta por el paso con la luz de última hora de la tarde y llegada a Samarcanda para la cena."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

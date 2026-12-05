@@ -1,0 +1,70 @@
+{
+  "order": 5,
+  "title": "Shahrisabz Mountains & History Tour",
+  "location": "Shakhrisabz",
+  "region": "kashkadarya",
+  "category": "adventure",
+  "months": [
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "apr",
+    "oct"
+  ],
+  "price": 410,
+  "duration": "2 Days",
+  "group": "Up to 10 people",
+  "img": "tour-shahrisabz.jpg",
+  "hero": "tour-shahrisabz.jpg",
+  "teaser": "Cross the Takhtakaracha Pass to Amir Timur's birthplace and its colossal Ak-Saray Palace.",
+  "overview": "Leave Samarkand over the dramatic Takhtakaracha Pass to reach Shakhrisabz, the 'Green City' where Amir Timur was born. Combine the ruins of his White Palace with a night in a mountain guesthouse and an easy hike in the Hissar foothills.",
+  "gallery": [
+    "tour-shahrisabz.jpg",
+    "blog-mountains.jpg",
+    "dest-kyrgyzstan.jpg",
+    "about-woman-madrasa.jpg",
+    "dest-tajikistan.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Takhtakaracha Pass",
+      "text": "Drive south from Samarkand with photo stops at 1,700 m and fresh fruit from roadside stalls.",
+      "img": "blog-mountains.jpg"
+    },
+    {
+      "time": "Day 1",
+      "title": "Ak-Saray & Dorut Tilavat",
+      "text": "Explore the 65-metre portal of the White Palace and the Kok Gumbaz Mosque, then check in to a family guesthouse.",
+      "img": "tour-shahrisabz.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Foothill Hike",
+      "text": "A 3–4 hour guided walk through walnut groves and shepherd trails, with a picnic lunch by a mountain stream.",
+      "img": "dest-kyrgyzstan.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Return to Samarkand",
+      "text": "Drive back over the pass in the late afternoon light and arrive in Samarkand for dinner.",
+      "img": "dest-tajikistan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

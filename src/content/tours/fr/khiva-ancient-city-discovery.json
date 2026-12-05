@@ -1,0 +1,40 @@
+{
+  "title": "Découverte de la cité antique de Khiva",
+  "location": "Khiva",
+  "duration": "2 jours",
+  "group": "Jusqu’à 10 personnes",
+  "teaser": "Deux jours dans l’Itchan Kala, la ville intérieure fortifiée qui semble figée au XIXe siècle.",
+  "overview": "L’Itchan Kala de Khiva est une ville fortifiée complète : minarets, palais, mosquées et caravansérails, le tout enserré dans des remparts de briques crues. Pendant deux jours sans précipitation, vous l’explorerez à l’heure dorée et de nuit, quand la foule s’en va et que la ville n’est plus éclairée que par des lanternes.",
+  "itinerary": [
+    {
+      "title": "Arrivée et balade depuis la porte Ouest",
+      "text": "Arrivée depuis Ourguentch et entrée dans la vieille ville par Ata Darvoza. Visite du minaret Kalta Minor, de la forteresse Kounya Ark et de la médersa Mohammed Amin Khan, puis montée sur la tour de guet pour le coucher du soleil sur les remparts."
+    },
+    {
+      "title": "Soirée dans l’Itchan Kala",
+      "text": "Dîner dans la cour d’une médersa restaurée, suivi d’une promenade aux lanternes dans les ruelles désertes."
+    },
+    {
+      "title": "Mosquée Djouma et palais Tach-Khaouli",
+      "text": "Promenez-vous dans la forêt de 218 colonnes de bois sculpté de la mosquée Djouma, puis dans les cours carrelées du harem de Tach-Khaouli."
+    },
+    {
+      "title": "Minaret Islam Khodja et départ",
+      "text": "Montez au plus haut minaret de Khiva pour un panorama à 360°, profitez d’un déjeuner d’adieu, puis transfert vers Ourguentch."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

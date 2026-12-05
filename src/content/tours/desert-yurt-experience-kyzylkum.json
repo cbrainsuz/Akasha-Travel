@@ -1,0 +1,70 @@
+{
+  "order": 6,
+  "title": "Desert & Yurt Experience – Kyzylkum Adventure",
+  "location": "Navoi",
+  "region": "navoi",
+  "category": "adventure",
+  "months": [
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "sep",
+    "oct",
+    "nov"
+  ],
+  "price": 590,
+  "duration": "3 Days",
+  "group": "Up to 14 people",
+  "img": "tour-kyzylkum.jpg",
+  "hero": "tour-kyzylkum.jpg",
+  "teaser": "Camel rides, a night under the stars in a felt yurt, and a swim in Aydarkul Lake.",
+  "overview": "Trade cities for silence in the Kyzylkum, the 'Red Sands' desert. You will sleep in a traditional felt yurt camp, ride camels across the dunes, share stories around a campfire with a Kazakh akyn singer, and cool off in the vast Aydarkul Lake.",
+  "gallery": [
+    "tour-kyzylkum.jpg",
+    "tour-nurata.jpg",
+    "dest-combined.jpg",
+    "dest-kazakhstan.jpg",
+    "tour-samarkand-bukhara.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Drive to Nurata",
+      "text": "Visit the fortress of Alexander the Great and the sacred Chashma spring before continuing into the desert.",
+      "img": "tour-nurata.jpg"
+    },
+    {
+      "time": "Day 1",
+      "title": "Yurt Camp & Campfire",
+      "text": "Check in to the yurt camp, enjoy dinner and folk songs by the fire, and stargaze far from any city lights.",
+      "img": "tour-kyzylkum.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Camel Ride & Aydarkul Lake",
+      "text": "A sunrise camel ride across the dunes, then a drive to Aydarkul Lake for swimming and a fish-barbecue lunch.",
+      "img": "dest-kazakhstan.jpg"
+    },
+    {
+      "time": "Day 3",
+      "title": "Sentob Village & Return",
+      "text": "Hike through the mountain village of Sentob and transfer to Samarkand or Bukhara.",
+      "img": "tour-samarkand-bukhara.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

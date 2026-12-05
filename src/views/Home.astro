@@ -1,0 +1,246 @@
+---
+// Page body. The page file in src/pages/ only lists its addresses; the admin preview renders this view directly.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import TourGrid from '../components/TourGrid.astro';
+import Icon from '../components/Icon.astro';
+import { langParams, localizePath, type Lang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
+import { getContent } from '../lib/content';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const { tours, destinations, faq, postsBySlug, pages } = getContent(lang);
+const P = pages.home;
+
+const C = 'max-w-site mx-auto px-5';
+
+const feats = ['Happy_Icon.svg', 'Mountain_Icon_blue.svg', 'Tour_Guide_Icon.svg', 'Time_Icon.svg'].map((ic, i) => ({ ic, ...P.feats[i] }));
+
+const dests = [destinations[0], destinations[2], destinations[1], destinations[3]];
+
+const steps = [
+  { ic: 'Group_13920.svg', grp: true, m: 'lg:mt-[45px]' },
+  { ic: 'Group_13921.svg', grp: true, m: 'lg:mt-[120px]' },
+  { ic: 'Luggage_Icon.svg', grp: false, m: 'lg:mt-0' },
+  { ic: 'Plane_Icon.svg', grp: false, m: 'lg:mt-[120px]' },
+].map((s, i) => ({ ...P.steps[i], ...s }));
+
+const testis = [
+  { n: 'Isla Cameron', a: 'avatar-1.jpg' },
+  { n: 'Rupert Green', a: 'avatar-2.jpg' },
+].map((t, i) => ({ ...P.testimonials[i], ...t }));
+
+// option values stay English: /tours reads them to pre-select the region filter
+const searchDests = getContent('en').pages.home.searchDests.map((value, i) => ({ value, label: P.searchDests[i] }));
+
+const stats = ['10+', '100+', '98%', '2000+'].map((n, i) => [n, P.stats[i]]);
+
+const must = postsBySlug['10-must-see-attractions-uzbekistan'];
+const sideBlogs = [
+  { p: postsBySlug['first-time-travelers-guide-silk-road'], t: P.sideBlogTitles[0] },
+  { p: postsBySlug['samarkand-vs-bukhara'], t: P.sideBlogTitles[1] },
+];
+
+const partners = [['google-reviews', 'Google Reviews'], ['tripadvisor', 'Tripadvisor'], ['getyourguide', 'GetYourGuide'], ['expedia', 'Expedia'], ['viator', 'Viator']];
+---
+<BaseLayout title={u.meta.home.title} description={u.meta.home.description} active="home" lightFooter>
+
+<section class="relative h-[840px] md:h-[860px] 2xl:h-[1042px] overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('/assets/img/hero-home.jpg')"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/15 to-black/10"></div>
+  <div class="relative h-full flex flex-col items-center justify-center text-center text-white px-4 pt-28 lg:pt-6 2xl:-mt-[60px]">
+    <p class="uppercase tracking-[0.3em] text-[14px] sm:text-[18px] lg:text-[26px] font-light">{P.heroKicker}</p>
+    <h1 class="font-oswald font-bold uppercase leading-[1.05] text-[44px] sm:text-[72px] lg:text-[96px] 2xl:text-[110px] tracking-wide mt-2">{P.heroTitle}</h1>
+    <p class="mt-4 text-[15px] lg:text-[21px] max-w-[740px] leading-relaxed">{P.heroText}</p>
+    <form action={L('/tours')} class="mt-8 lg:mt-[44px] w-full max-w-[880px] bg-white text-ink rounded-[18px] p-4 lg:p-5 grid grid-cols-1 md:grid-cols-[1fr_1fr_1fr_auto] gap-4 md:gap-0 text-left shadow-soft">
+      <label class="block md:pr-6 md:border-r border-gray-200"><span class="flex items-center justify-between text-[15px] lg:text-[17px] font-medium">{u.home.destination} <Icon name="chev-down" class="w-5 h-5 text-brand" /></span>
+        <select name="destination" class="w-full mt-1 bg-transparent outline-none text-[13px] lg:text-[14px] font-light text-ink/50 appearance-none cursor-pointer">{searchDests.map((d) => <option value={d.value}>{d.label}</option>)}</select></label>
+      <label class="block md:px-6 md:border-r border-gray-200"><span class="flex items-center justify-between text-[15px] lg:text-[17px] font-medium">{u.home.date} <Icon name="chev-down" class="w-5 h-5 text-brand" /></span>
+        <input type="date" name="date" value="2026-03-30" class="w-full mt-1 bg-transparent outline-none text-[13px] lg:text-[14px] font-light text-ink/50"></label>
+      <label class="block md:px-6"><span class="flex items-center justify-between text-[15px] lg:text-[17px] font-medium">{u.home.price} <Icon name="chev-down" class="w-5 h-5 text-brand" /></span>
+        <select name="price" class="w-full mt-1 bg-transparent outline-none text-[13px] lg:text-[14px] font-light text-ink/50 appearance-none cursor-pointer"><option>$100 - $1,000</option><option>$100 - $300</option><option>$300 - $600</option><option>$600+</option></select></label>
+      <button class="bg-brand hover:bg-brand-dark text-white rounded-xl px-9 py-3.5 text-[15px] lg:text-[17px] transition">{u.home.search}</button>
+    </form>
+  </div>
+</section>
+
+<section class={`${C} pt-16 lg:pt-[72px]`}>
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-10 max-w-[1300px] mx-auto">
+    {feats.map((f) => (
+      <div class="text-center group">
+        <div class="mx-auto w-[72px] h-[72px] lg:w-[84px] lg:h-[84px] rounded-[18px] flex items-center justify-center transition bg-[#EEF5FB] group-hover:bg-brand">
+          <img src={`/assets/icons/${f.ic}`} alt="" class="w-9 h-9 lg:w-10 lg:h-10 group-hover:brightness-0 group-hover:invert transition">
+        </div>
+        <h3 class="mt-6 text-[17px] lg:text-[20px] font-medium">{f.t}</h3>
+        <p class="mt-2 text-[13px] lg:text-[15px] font-light text-ink/80 leading-relaxed" set:html={f.d}></p>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[120px]`}>
+  <SectionTitle big={u.home.explore[0]} small={u.home.explore[1]} />
+  <div class="mt-12 lg:mt-[140px]"><TourGrid tours={tours} /></div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[150px]`}>
+  <SectionTitle big={u.home.destinations[0]} small={u.home.destinations[1]} />
+  <div class="mt-12 lg:mt-[110px] grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-[30px] max-w-[1520px] mx-auto">
+    {dests.map((d, i) => (
+      <a href={L(d.href)} class={`dest-card group block rounded-[20px] p-0 transition duration-300 ${i === 0 ? 'is-active' : ''}`}>
+        <div class="rounded-[18px] overflow-hidden aspect-[357/400]"><img src={`/assets/img/${d.sm}`} alt={d.name} loading="lazy" class="w-full h-full object-cover"></div>
+        <div class="flex items-center justify-between mt-6">
+          <div><h3 class="text-[19px] sm:text-[22px] lg:text-[30px]">{d.name}</h3>
+          <p class="flex items-center gap-2 mt-1 text-[15px] lg:text-[18px] font-light"><span class="text-brand"><Icon name="pin" class="w-4 h-4" /></span>{u.common.toursCount(d.tours)}</p></div>
+          <span class="dest-arrow hidden lg:flex w-[60px] h-[60px] lg:w-[74px] lg:h-[74px] rounded-full bg-brand text-white items-center justify-center"><Icon name="chev-right" class="w-7 h-7" /></span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[170px]`}>
+  <div class="grid lg:grid-cols-[1fr_648px] gap-10 lg:gap-[80px] items-center">
+    <div>
+      <h2 class="font-oswald font-medium text-[44px] sm:text-[60px] lg:text-[64px] 2xl:text-[92px] leading-[1.05]" set:html={P.introTitle}></h2>
+      <p class="mt-10 text-[15px] lg:text-[20px] font-light text-ink/80 leading-relaxed max-w-[780px]">{P.introP1}</p>
+      <p class="mt-6 text-[15px] lg:text-[20px] font-light text-ink/80 leading-relaxed max-w-[780px]">{P.introP2}</p>
+      <a href={L('/about')} class="mt-10 inline-block bg-[#3D86F0] hover:bg-brand-dark text-white rounded-md px-7 py-3.5 text-[16px] lg:text-[20px] transition">{u.home.knowMore}</a>
+    </div>
+    <div class="rounded-[20px] overflow-hidden aspect-[648/568]"><img src="/assets/img/about-woman-madrasa.jpg" alt={P.introImgAlt} class="w-full h-full object-cover"></div>
+  </div>
+  <div class="grid lg:grid-cols-[852fr_624fr] gap-6 lg:gap-[44px] mt-16 lg:mt-[72px]">
+    <div class="relative rounded-[20px] overflow-hidden min-h-[460px] sm:min-h-0 sm:aspect-[852/700]">
+      <img src="/assets/img/promo-registan.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+      <div class="relative text-center pt-6 lg:pt-8 px-4">
+        <h3 class="font-oswald font-bold uppercase text-[34px] sm:text-[48px] lg:text-[68px] leading-none">{P.promo1Title}</h3>
+        <p class="mt-3 text-[14px] lg:text-[21px]" set:html={P.promo1Text}></p>
+        <a href={L('/tours')} class="mt-4 inline-block bg-ink text-white rounded-lg px-10 py-3 text-[14px] lg:text-[20px] hover:bg-brand transition">{u.home.bookNow}</a>
+      </div>
+    </div>
+    <div class="relative rounded-[20px] overflow-hidden min-h-[460px] sm:min-h-0 sm:aspect-[624/700] text-white">
+      <img src="/assets/img/promo-dome.jpg" alt="" class="absolute inset-0 w-full h-full object-cover">
+      <div class="relative p-7 lg:p-[30px] lg:pt-8">
+        <h3 class="font-oswald font-bold uppercase text-[40px] sm:text-[56px] lg:text-[80px] leading-[1.02]" set:html={P.promo2Title}></h3>
+        <p class="mt-5 text-[14px] lg:text-[20px] leading-relaxed" set:html={P.promo2Text}></p>
+        <a href={L('/contact')} class="mt-6 inline-block bg-white text-brand rounded-md px-5 py-2.5 text-[14px] lg:text-[20px] hover:bg-ink hover:text-white transition">{u.nav.sendRequest}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft mt-20 lg:mt-[120px] pt-14 lg:pt-[90px] pb-16 lg:pb-[120px] overflow-hidden">
+  <div class={C}>
+    <SectionTitle big={u.home.process[0]} small={u.home.process[1]} bigColor="text-white" />
+    <div class="relative mt-12 lg:mt-[40px]">
+      <img src="/assets/icons/Line.svg" alt="" class="hidden lg:block absolute left-[8%] right-[8%] top-[40px] w-[84%] h-auto pointer-events-none">
+      <div class="relative grid grid-cols-2 lg:grid-cols-4 gap-y-12 gap-x-6 max-w-[1400px] mx-auto">
+        {steps.map((s) => (
+          <div class={`flex flex-col items-center text-center ${s.m}`}>
+            <div class={`relative w-[104px] h-[104px] lg:w-[124px] lg:h-[124px] rounded-full ${s.grp ? '' : 'bg-white shadow-[0_15px_40px_rgba(0,0,0,0.06)]'} flex items-center justify-center`}>
+              <img src={`/assets/icons/${s.ic}`} alt="" class={s.grp ? 'grp-ico' : 'w-11 lg:w-[52px]'}>
+            </div>
+            <h3 class="mt-6 lg:mt-9 text-[19px] lg:text-[26px]">{s.t}</h3>
+            <p class="mt-2 text-[13px] lg:text-[15px] font-light leading-relaxed" set:html={s.d}></p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[80px]`}>
+  <div class="relative rounded-[20px] overflow-hidden min-h-[460px] lg:aspect-[1520/748] text-white">
+    <img src="/assets/img/quality-registan.jpg" alt={P.qualityImgAlt} class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+    <div class="relative text-center pt-10 lg:pt-[110px] px-4">
+      <h2 class="font-oswald font-semibold uppercase text-[30px] lg:text-[44px]">{P.qualityTitle}</h2>
+      <p class="mt-3 text-[15px] lg:text-[20px] leading-relaxed" set:html={P.qualityText}></p>
+    </div>
+    <div class="absolute inset-x-0 bottom-0 grid grid-cols-2 lg:grid-cols-4 py-6 lg:py-9 gap-y-6">
+      {stats.map(([n, l], i) => (
+        <div class={`text-center ${i ? 'lg:border-l border-white/70' : ''}`}><p class="text-[26px] lg:text-[34px]">{n}</p><p class="text-[14px] lg:text-[21px] font-light mt-1">{l}</p></div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[150px]`}>
+  <SectionTitle big={u.home.testimonials[0]} small={u.home.testimonials[1]} />
+  <div class="mt-12 lg:mt-[90px] grid lg:grid-cols-2 gap-6 lg:gap-[30px]">
+    {testis.map((t) => (
+      <div class="relative bg-white rounded-[24px] shadow-card px-8 lg:px-14 pt-14 lg:pt-20 pb-9">
+        <img src="/assets/img/quote.png" alt="" class="absolute left-5 top-5 w-[44px] lg:w-[58px] opacity-30">
+        <p class="text-[15px] lg:text-[17px] font-light text-ink/80 leading-relaxed">{t.q}</p>
+        <div class="flex items-center justify-between mt-10">
+          <div class="flex items-center gap-5"><img src={`/assets/img/${t.a}`} alt={t.n} class="w-[56px] h-[56px] lg:w-[68px] lg:h-[68px] rounded-full object-cover">
+            <div><p class="text-[16px] lg:text-[18px]">{t.n}</p><p class="text-[12px] lg:text-[14px] font-light text-ink/70">{t.f}</p></div></div>
+          <img src="/assets/img/google-reviews.png" alt={u.common.googleReviews} class="w-[100px] lg:w-[130px]">
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section class={`${C} pt-20 lg:pt-[150px] pb-20 lg:pb-[120px]`}>
+  <SectionTitle big={u.home.blog[0]} small={u.home.blog[1]} />
+  <div class="mt-12 lg:mt-[80px] grid lg:grid-cols-[1015fr_475fr] gap-6 lg:gap-[30px]">
+    <a href={L(`/blog/${must.slug}`)} class="group relative rounded-[20px] overflow-hidden min-h-[420px] text-white block">
+      <img src={`/assets/img/${must.img}`} alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent"></div>
+      <div class="absolute inset-x-0 bottom-0 p-6 lg:p-6 flex items-end justify-between gap-6">
+        <h3 class="font-oswald font-medium text-[38px] sm:text-[52px] lg:text-[72px] leading-[1]" set:html={P.mustSeeTitle}></h3>
+        <span class="shrink-0 w-[56px] h-[56px] lg:w-[72px] lg:h-[72px] rounded-full bg-white text-ink flex items-center justify-center mb-2 lg:mr-6"><Icon name="chev-right" class="w-7 h-7 lg:w-9 lg:h-9" /></span>
+      </div>
+    </a>
+    <div class="grid gap-6 lg:gap-[30px]">
+      {sideBlogs.map(({ p, t }) => (
+        <a href={L(`/blog/${p.slug}`)} class="group relative rounded-[20px] overflow-hidden aspect-[475/365] text-white block">
+          <img src={`/assets/img/${p.img}`} alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-700">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent"></div>
+          <h3 class="absolute left-6 lg:left-[30px] bottom-5 lg:bottom-6 font-oswald font-medium text-[24px] lg:text-[30px] leading-[1.15] pr-10" set:html={t}></h3></a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft py-20 lg:py-[140px]">
+  <div class={`${C} grid lg:grid-cols-[987fr_455fr] gap-12 lg:gap-[78px]`}>
+    <div class="space-y-4 lg:space-y-5 order-2 lg:order-1">
+      {faq.map((f, i) => (
+        <details class={`faq bg-white rounded-[20px] ${i === 0 ? 'shadow-card' : ''} px-6 lg:px-8 py-5 lg:py-6 group`} open={i === 0}>
+          <summary class="flex items-center justify-between gap-6 cursor-pointer list-none text-[16px] lg:text-[21px] leading-snug">
+            <span>{f.q}</span>
+            <span class="faq-ico shrink-0 w-9 h-9 lg:w-10 lg:h-10 rounded-full border border-brand text-brand flex items-center justify-center transition"><Icon name="chev-down" class="w-5 h-5" /></span>
+          </summary>
+          <p class="mt-3 text-[14px] lg:text-[15px] font-light text-ink/70 max-w-[820px]">{f.a}</p>
+        </details>
+      ))}
+    </div>
+    <div class="order-1 lg:order-2 relative">
+      <h2 class="font-oswald font-medium text-[44px] lg:text-[72px] leading-[1]" set:html={u.home.faqTitle}></h2>
+      <p class="mt-6 text-[15px] lg:text-[17px] font-light text-ink/80 leading-relaxed" set:html={u.home.faqText}></p>
+      <img src="/assets/icons/Dots_Ornament.svg" alt="" class="hidden lg:block absolute right-0 bottom-[-80px] w-[150px]">
+    </div>
+  </div>
+</section>
+
+<section class={`${C} py-16 lg:py-[110px]`}>
+  <div class="flex flex-wrap items-center justify-center sm:justify-between gap-x-10 gap-y-8">
+    {partners.map(([n, a]) => <img src={`/assets/img/partner-${n}.png`} alt={a} class="h-[46px] lg:h-[64px] w-auto opacity-80 hover:opacity-100 transition" loading="lazy">)}
+  </div>
+</section>
+
+<section class={`${C} pb-16 lg:pb-[110px]`}>
+  <SectionTitle big={u.home.newsletter[0]} small={u.home.newsletter[1]} />
+  <p class="text-center mt-8 lg:mt-[30px] text-[15px] lg:text-[21px] font-light text-ink/80 max-w-[900px] mx-auto leading-relaxed">{P.newsletterText}</p>
+  <form class="js-fake-form mt-12 lg:mt-[90px] max-w-[815px] mx-auto bg-white rounded-[22px] shadow-[0_25px_60px_rgba(0,0,0,0.10)] p-3 lg:p-4 flex gap-3" data-success={u.home.subscribed}>
+    <input type="email" required placeholder={u.home.emailPh} class="flex-1 min-w-0 px-4 lg:px-5 outline-none text-[15px] lg:text-[20px] font-light">
+    <button class="bg-brand hover:bg-brand-dark text-white rounded-xl px-7 lg:px-11 py-4 lg:py-5 text-[15px] lg:text-[20px] transition">{u.home.subscribe}</button>
+  </form>
+</section>
+
+</BaseLayout>

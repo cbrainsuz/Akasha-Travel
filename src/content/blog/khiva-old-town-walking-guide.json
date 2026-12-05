@@ -1,0 +1,36 @@
+{
+  "order": 6,
+  "title": "Khiva Old Town: A Complete Walking Guide Through History",
+  "category": "Food",
+  "date": "March 5, 2026",
+  "img": "blog-khiva-aerial.jpg",
+  "thumb": "blog-khiva-aerial.jpg",
+  "hero": "hero-blog.jpg",
+  "excerpt": "A self-guided route through every lane of Itchan Kala.",
+  "intro": "Khiva's Itchan Kala is small enough to walk end to end in fifteen minutes—but rich enough to fill two full days.",
+  "sections": [
+    {
+      "heading": "Start at the West Gate",
+      "paragraphs": [
+        "Buy your combined ticket at Ata Darvoza, then head straight to the unfinished Kalta Minor minaret and the Kunya Ark fortress."
+      ],
+      "img": "blog-kalta-minor.jpg"
+    },
+    {
+      "heading": "The Heart of the Old Town",
+      "paragraphs": [
+        "Continue to the Juma Mosque with its 218 wooden columns, then climb the Islam Khoja Minaret for a view across the rooftops."
+      ],
+      "img": "tour-khiva.jpg"
+    },
+    {
+      "heading": "Where to Eat",
+      "paragraphs": [
+        "Try shivit oshi, Khiva's green dill noodles, and tuxum barak egg dumplings at a terrace café overlooking the walls."
+      ],
+      "img": null
+    }
+  ],
+  "quote": "Stay overnight inside the walls—Khiva after dark is pure magic.",
+  "outro": "Our Khiva Ancient City Discovery tour includes a guided evening walk."
+}

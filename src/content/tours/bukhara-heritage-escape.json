@@ -1,0 +1,81 @@
+{
+  "order": 2,
+  "title": "Bukhara Heritage Escape",
+  "location": "Bukhara",
+  "region": "bukhara",
+  "category": "cultural",
+  "months": [
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov",
+    "dec"
+  ],
+  "price": 350,
+  "duration": "1 Day",
+  "group": "Up to 12 people",
+  "img": "blog-kalyan.jpg",
+  "hero": "hero-destinations.jpg",
+  "teaser": "Walk through ancient streets, explore iconic landmarks, and experience the timeless spirit of Bukhara in a perfectly curated short escape.",
+  "overview": "Bukhara is a living museum of more than 140 protected monuments, and almost all of them sit within walking distance of each other. This one-day escape follows the old caravan routes through trading domes, madrasahs and quiet residential lanes, ending at sunset beside the Lyabi-Hauz pond with a cup of green tea.",
+  "gallery": [
+    "blog-kalyan.jpg",
+    "blog-poi-kalyan.jpg",
+    "blog-bukhara-sunset.jpg",
+    "blog-ceramics.jpg",
+    "blog-samarkand-vs-bukhara.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "09:00",
+      "title": "Hotel Pickup & Ark Fortress",
+      "text": "Start at the Ark, the royal citadel that housed Bukhara's emirs for over a millennium. Walk its ramparts and throne room while your guide sets the scene for the day.",
+      "img": "blog-bukhara-sunset.jpg"
+    },
+    {
+      "time": "10:30",
+      "title": "Bolo-Hauz Mosque & Ismail Samani Mausoleum",
+      "text": "See the twenty slender wooden columns of Bolo-Hauz reflected in its pool, then the 10th-century Samanid mausoleum—an early masterpiece of decorative brickwork.",
+      "img": "blog-samarkand-vs-bukhara.jpg"
+    },
+    {
+      "time": "12:00",
+      "title": "Po-i-Kalyan Complex",
+      "text": "Stand beneath the 47-metre Kalyan Minaret, which even Genghis Khan chose to spare, flanked by the Kalyan Mosque and the active Mir-i-Arab Madrasah.",
+      "img": "blog-kalyan.jpg"
+    },
+    {
+      "time": "14:00",
+      "title": "Trading Domes & Craft Workshops",
+      "text": "Browse the 16th-century covered bazaars for suzani embroidery, hand-forged scissors and miniature paintings, and meet the craftsmen who still work there.",
+      "img": "blog-ceramics.jpg"
+    },
+    {
+      "time": "17:30",
+      "title": "Lyabi-Hauz at Sunset",
+      "text": "Wind down at Bukhara's favourite gathering place beside the Nadir Divan-Begi Madrasah, then transfer back to your hotel.",
+      "img": "blog-poi-kalyan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

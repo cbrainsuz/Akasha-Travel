@@ -1,0 +1,40 @@
+{
+  "title": "Montañas de Nurata y lago Aydarkul",
+  "location": "Yizaj",
+  "duration": "1 día",
+  "group": "Hasta 12 personas",
+  "teaser": "Un día de pueblos de montaña, petroglifos y un baño en un lago en pleno desierto.",
+  "overview": "Una refrescante excursión de un día desde Samarcanda a la cordillera de Nurata y al lago Aydarkul. Contempla petroglifos antiguos, almuerza con una familia del pueblo y báñate en un lago turquesa rodeado de desierto.",
+  "itinerary": [
+    {
+      "title": "Salida desde Samarcanda",
+      "text": "Ruta hacia el norte entre campos de algodón y la estepa de Yizaj."
+    },
+    {
+      "title": "Petroglifos de Sarmishsay",
+      "text": "Recorre un desfiladero con más de 4.000 grabados rupestres de hasta 5.000 años de antigüedad."
+    },
+    {
+      "title": "Almuerzo en el pueblo",
+      "text": "Almuerzo casero con una familia local en las estribaciones de Nurata."
+    },
+    {
+      "title": "Lago Aydarkul",
+      "text": "Tiempo libre para nadar y descansar en la orilla antes de volver a Samarcanda al anochecer."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

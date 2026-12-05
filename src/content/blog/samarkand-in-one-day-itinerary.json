@@ -1,0 +1,36 @@
+{
+  "order": 4,
+  "title": "Samarkand in One Day: Perfect Itinerary for First-Time Visitors",
+  "category": "Inspiration",
+  "date": "March 15, 2026",
+  "img": "tour-khiva.jpg",
+  "thumb": "tour-khiva.jpg",
+  "hero": "hero-samarkand.jpg",
+  "excerpt": "A step-by-step plan to see Samarkand's greatest monuments in a single day.",
+  "intro": "Only have one day in Samarkand? With an early start and a smart route you can see all the essential sights without rushing.",
+  "sections": [
+    {
+      "heading": "Morning: Registan & Gur-e-Amir",
+      "paragraphs": [
+        "Arrive at Registan before 9 am for soft light and few crowds, then walk ten minutes to the Gur-e-Amir Mausoleum, Amir Timur's resting place."
+      ],
+      "img": "promo-registan.jpg"
+    },
+    {
+      "heading": "Midday: Bibi-Khanym & Siab Bazaar",
+      "paragraphs": [
+        "Take the pedestrian street to the colossal Bibi-Khanym Mosque and have lunch among the stalls of Siab Bazaar."
+      ],
+      "img": "tour-g-birds.jpg"
+    },
+    {
+      "heading": "Afternoon: Shah-i-Zinda",
+      "paragraphs": [
+        "End at the Shah-i-Zinda necropolis, where late-afternoon sun makes the tilework glow. Return to Registan after dark for the light show."
+      ],
+      "img": "blog-shahizinda-up.jpg"
+    }
+  ],
+  "quote": "Samarkand at sunset, watching the Registan light up, is a moment you won't forget.",
+  "outro": "Prefer a guide? Our Samarkand in One Day tour covers this exact route with hotel pickup."
+}

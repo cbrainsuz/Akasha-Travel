@@ -1,0 +1,44 @@
+{
+  "title": "Samarcanda in un giorno – Tour delle meraviglie senza tempo",
+  "location": "Samarcanda",
+  "duration": "1 giorno",
+  "group": "Fino a 12 persone",
+  "teaser": "Registan, Gur-e-Amir, Bibi-Khanym e Shah-i-Zinda in un’unica giornata dal ritmo perfetto.",
+  "overview": "Scopri la bellezza senza tempo di Samarcanda in una giornata indimenticabile. Questo tour studiato con cura ti accompagna tra i luoghi più iconici della città, dalla maestosa piazza del Registan alla sacra necropoli di Shah-i-Zinda. Attraversa secoli di storia, ammira una splendida architettura islamica e vivi la vita locale nel vivace bazar di Siab.",
+  "itinerary": [
+    {
+      "title": "Prelievo in hotel e introduzione al tour",
+      "text": "Incontra la tua guida in hotel e inizia il viaggio nella ricca storia di Samarcanda. Lungo il tragitto, una breve introduzione alla città, al suo ruolo sulla Via della Seta e all’eredità di Amir Timur."
+    },
+    {
+      "title": "Piazza del Registan",
+      "text": "Trovati nel cuore della Samarcanda timuride, circondato dalle madrase di Ulugbek, Sher-Dor e Tilla-Kari. La guida ti svela l’astronomia, la calligrafia e le maioliche nascoste in ogni facciata, con tempo per esplorare i cortili e le botteghe artigiane."
+    },
+    {
+      "title": "Mausoleo di Gur-e-Amir",
+      "text": "Visita la cupola turchese a costoloni che custodisce la tomba di Amir Timur e dei suoi discendenti. All’interno, il soffitto in cartapesta dorata e la lapide in giada verde scuro sono tra gli interni più sorprendenti dell’Asia centrale."
+    },
+    {
+      "title": "Moschea di Bibi-Khanym",
+      "text": "Un tempo una delle più grandi moschee del mondo islamico, Bibi-Khanym impressiona ancora per le sue dimensioni. Dopo la visita, attraversa la strada fino al bazar di Siab per frutta secca, pane non appena sfornato e una pausa pranzo rilassata."
+    },
+    {
+      "title": "Necropoli di Shah-i-Zinda",
+      "text": "Concludi sul “Viale dei Mausolei”, una stretta strada di santuari rivestiti delle più belle maioliche e terrecotte intagliate di Samarcanda. La luce del tardo pomeriggio fa risplendere i blu: un finale indimenticabile prima del rientro in hotel."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Découverte culturelle de la vallée de Ferghana",
+  "location": "Ferghana",
+  "duration": "2 jours",
+  "group": "Jusqu’à 10 personnes",
+  "teaser": "Tissage de la soie à Marguilan, céramique à Richtan et le cœur verdoyant de l’Ouzbékistan.",
+  "overview": "La vallée de Ferghana est la capitale artisanale de l’Ouzbékistan. Rencontrez les familles qui tissent la soie ikat à Marguilan depuis des générations, essayez le tour de potier à Richtan et goûtez aux fruits et aux pains légendaires de la vallée.",
+  "itinerary": [
+    {
+      "title": "Du col de Kamtchik à Kokand",
+      "text": "Route panoramique depuis Tachkent par le col de Kamtchik, puis visite du palais de Khoudayar Khan à Kokand."
+    },
+    {
+      "title": "Fabrique de soie Yodgorlik",
+      "text": "Découvrez chaque étape de la fabrication de l’ikat à Marguilan, du cocon de ver à soie au tissu teint à la main."
+    },
+    {
+      "title": "Céramiques de Richtan",
+      "text": "Visitez l’atelier d’un maître potier réputé pour sa glaçure turquoise « ichkor » et peignez votre propre assiette."
+    },
+    {
+      "title": "Bazar de Koumtepa et retour",
+      "text": "Une matinée au bazar traditionnel, ouvert du jeudi au dimanche, avant le retour à Tachkent."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

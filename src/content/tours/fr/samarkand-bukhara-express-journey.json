@@ -1,0 +1,36 @@
+{
+  "title": "Samarcande et Boukhara express",
+  "location": "Samarcande",
+  "duration": "3 jours",
+  "group": "Jusqu’à 12 personnes",
+  "teaser": "Deux villes légendaires de la route de la soie reliées par le train à grande vitesse Afrosiyob.",
+  "overview": "Le duo incontournable de l’Ouzbékistan en seulement trois jours. Explorez l’architecture timouride monumentale de Samarcande, embarquez à bord du train à grande vitesse Afrosiyob et passez une journée entière dans le centre historique piéton de Boukhara. Hôtels, billets de train et guides sont organisés pour vous.",
+  "itinerary": [
+    {
+      "title": "Les incontournables de Samarcande",
+      "text": "Le Régistan, Gour-Emir et Bibi-Khanym avec un guide local, puis dîner avec vue sur le Régistan illuminé."
+    },
+    {
+      "title": "Chah-i-Zinda et train Afrosiyob",
+      "text": "Matinée à Chah-i-Zinda et à l’observatoire d’Ouloug Beg, puis 90 minutes de train à grande vitesse jusqu’à Boukhara."
+    },
+    {
+      "title": "Boukhara, journée complète",
+      "text": "L’Ark, Poi-Kalon, les coupoles marchandes et Lyab-i-Haouz, pour finir par un dîner d’adieu."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

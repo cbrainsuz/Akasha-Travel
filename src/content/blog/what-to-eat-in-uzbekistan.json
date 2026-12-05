@@ -1,0 +1,36 @@
+{
+  "order": 8,
+  "title": "What to Eat in Uzbekistan: Traditional Dishes You Must Try",
+  "category": "Destination",
+  "date": "February 18, 2026",
+  "img": "blog-kalta-minor.jpg",
+  "thumb": "blog-kalta-minor.jpg",
+  "hero": "quality-registan.jpg",
+  "excerpt": "Plov, samsa, lagman and more—your guide to Uzbek cuisine.",
+  "intro": "Uzbek food is hearty, generous and deeply tied to hospitality. Here's what to order.",
+  "sections": [
+    {
+      "heading": "Plov",
+      "paragraphs": [
+        "The national dish: rice, carrots, lamb and spices slow-cooked in a kazan. Every region has its own style—try Tashkent's wedding plov at lunchtime."
+      ],
+      "img": null
+    },
+    {
+      "heading": "Samsa, Lagman and Shashlik",
+      "paragraphs": [
+        "Flaky samsa baked in a tandoor, hand-pulled lagman noodles and smoky shashlik skewers are everyday favourites."
+      ],
+      "img": "blog-kalta-minor.jpg"
+    },
+    {
+      "heading": "Bread and Tea",
+      "paragraphs": [
+        "Non bread is sacred—never place it upside down. Green tea is served with every meal and poured three times to 'marry' it."
+      ],
+      "img": null
+    }
+  ],
+  "quote": "In Uzbekistan, a meal is never just food—it's an invitation.",
+  "outro": "Food lovers can add a cooking masterclass to any tour."
+}

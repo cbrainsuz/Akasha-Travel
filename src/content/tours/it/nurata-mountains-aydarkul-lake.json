@@ -1,0 +1,40 @@
+{
+  "title": "Monti Nurata e lago Aydarkul",
+  "location": "Jizzakh",
+  "duration": "1 giorno",
+  "group": "Fino a 12 persone",
+  "teaser": "Una giornata tra villaggi di montagna, petroglifi e un bagno in un lago nel deserto.",
+  "overview": "Una rigenerante gita di un giorno da Samarcanda alla catena del Nurata e al lago Aydarkul. Scopri antichi petroglifi, pranza con una famiglia del villaggio e fai il bagno in un lago turchese circondato dal deserto.",
+  "itinerary": [
+    {
+      "title": "Partenza da Samarcanda",
+      "text": "Viaggio verso nord tra campi di cotone e la steppa di Jizzakh."
+    },
+    {
+      "title": "Petroglifi di Sarmishsay",
+      "text": "Percorri una gola con oltre 4.000 incisioni rupestri, alcune risalenti a 5.000 anni fa."
+    },
+    {
+      "title": "Pranzo al villaggio",
+      "text": "Pranzo casalingo con una famiglia locale ai piedi dei monti Nurata."
+    },
+    {
+      "title": "Lago Aydarkul",
+      "text": "Tempo libero per nuotare e rilassarsi sulla riva prima del rientro a Samarcanda in serata."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

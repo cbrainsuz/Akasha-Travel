@@ -1,0 +1,40 @@
+{
+  "title": "Les incontournables de Tachkent",
+  "location": "Tachkent",
+  "duration": "2 jours",
+  "group": "Jusqu’à 12 personnes",
+  "teaser": "Mosaïques soviétiques, stations de métro ornées, bazar Tchorsou et le nouveau visage d’une capitale moderne.",
+  "overview": "Tachkent est le lieu où le passé et l’avenir de l’Ouzbékistan se rencontrent. Ce circuit de deux jours associe la vieille ville autour de Khast Imam — qui abrite l’un des plus anciens Corans du monde — à l’architecture moderniste soviétique, au célèbre métro décoré et aux boulevards modernes du parc Tashkent City.",
+  "itinerary": [
+    {
+      "title": "Vieille ville et Khast Imam",
+      "text": "Visite de l’ensemble Khast Imam et du Coran d’Othman, puis plongée dans le bazar couvert de Tchorsou pour ses épices, ses fruits secs et son pain frais."
+    },
+    {
+      "title": "Le métro, une galerie d’art",
+      "text": "Voyagez entre les stations Kosmonavtlar, Alicher Navoï et Tachkent, ornées de lustres — chacune est une déclaration artistique différente."
+    },
+    {
+      "title": "Place de l’Indépendance et place Amir Timour",
+      "text": "Parcourez le cœur vert de la ville, des bâtiments du Sénat à la statue équestre d’Amir Timour."
+    },
+    {
+      "title": "Tashkent City et centre du plov",
+      "text": "Terminez par un déjeuner au Centre du plov d’Asie centrale, où le plov cuit dans des chaudrons géants, puis promenez-vous dans le parc Tashkent City."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

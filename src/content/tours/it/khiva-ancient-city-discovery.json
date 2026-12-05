@@ -1,0 +1,40 @@
+{
+  "title": "Alla scoperta dell’antica Khiva",
+  "location": "Khiva",
+  "duration": "2 giorni",
+  "group": "Fino a 10 persone",
+  "teaser": "Due giorni dentro Itchan Kala, la città interna fortificata che sembra ferma al XIX secolo.",
+  "overview": "Itchan Kala, a Khiva, è un’intera città fortificata: minareti, palazzi, moschee e caravanserragli racchiusi da mura di mattoni crudi. In due giorni senza fretta la esplorerai all’ora d’oro e di notte, quando la folla se ne va e la città è illuminata solo dalle lanterne.",
+  "itinerary": [
+    {
+      "title": "Arrivo e passeggiata dalla Porta Ovest",
+      "text": "Arrivo da Urgench e ingresso nella città vecchia dalla porta Ata Darvoza. Visita al minareto Kalta Minor, alla fortezza Kunya Ark e alla madrasa di Mohammed Amin Khan, poi salita sulla torre di guardia per il tramonto sulle mura."
+    },
+    {
+      "title": "Serata a Itchan Kala",
+      "text": "Cena nel cortile di una madrasa restaurata e passeggiata a lume di lanterna tra i vicoli deserti."
+    },
+    {
+      "title": "Moschea Juma e palazzo Tash-Hauli",
+      "text": "Cammina nella foresta di 218 colonne di legno intagliato della moschea Juma, poi tra i cortili piastrellati dell’harem di Tash-Hauli."
+    },
+    {
+      "title": "Minareto Islam Khoja e partenza",
+      "text": "Sali sul minareto più alto di Khiva per un panorama a 360°, goditi un pranzo d’addio e trasferimento a Urgench."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

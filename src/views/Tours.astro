@@ -1,0 +1,44 @@
+---
+// Page body. The page file in src/pages/ only lists its addresses; the admin preview renders this view directly.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import TourGrid from '../components/TourGrid.astro';
+import Icon from '../components/Icon.astro';
+import { ALL_MONTHS } from '../data/tours';
+import { langParams, localizePath, type Lang } from '../i18n/config';
+import { useTranslations } from '../i18n/ui';
+import { getContent } from '../lib/content';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = useTranslations(lang);
+const L = (p: string) => localizePath(p, lang);
+const { tours } = getContent(lang);
+
+// filter options are derived from the tour data (values identical in every language)
+const regionMap = new Map(tours.map((t) => [t.region, t.region !== 'kashkadarya' ? t.location : u.tours.kashkadarya]));
+const regions = [...regionMap.entries()].sort((a, b) => (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0));
+const filters = [
+  { id: 'fRegion', label: u.tours.byRegion, opts: regions },
+  { id: 'fCategory', label: u.tours.byCategory, opts: ['cultural', 'adventure', 'nature', 'city'].map((c) => [c, u.tours.categories[c]]) },
+  { id: 'fMonth', label: u.tours.byMonth, opts: ALL_MONTHS.map((m, i) => [m, u.months[i]]) },
+];
+const C = 'max-w-site mx-auto px-5';
+---
+<BaseLayout title={u.meta.tours.title} description={u.meta.tours.description} active="tours">
+<PageHero title={u.tours.title} crumbs={[{ label: u.common.home, href: L('/') }, { label: u.tours.title }]} img="hero-tours.jpg" />
+<section class={`${C} pt-12 lg:pt-[70px] pb-16 lg:pb-[100px]`}>
+  <h2 class="font-oswald font-semibold uppercase text-center text-[32px] lg:text-[48px]">{u.tours.heading}</h2>
+  <div class="flex flex-wrap justify-center gap-4 lg:gap-[30px] mt-8 lg:mt-[50px]">
+    {filters.map((f) => (
+      <label class="relative">
+        <select id={f.id} class="appearance-none bg-soft rounded-md pl-5 pr-12 py-3.5 text-[15px] lg:text-[20px] font-medium cursor-pointer outline-none focus:ring-2 focus:ring-brand/40"><option value="">{f.label}</option>{f.opts.map(([v, t]) => <option value={v}>{t}</option>)}</select>
+        <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2"><Icon name="chev-down" class="w-5 h-5" /></span></label>
+    ))}
+    <button id="fSearch" class="bg-brand hover:bg-brand-dark text-white rounded-md px-6 py-3.5 text-[15px] lg:text-[20px] font-medium transition">{u.tours.search}</button>
+  </div>
+  <div class="mt-12 lg:mt-[70px]"><TourGrid tours={tours} id="tourGrid" /></div>
+  <p id="noTours" class="hidden text-center text-[18px] text-ink/60 mt-10" set:html={u.tours.noToursHtml.replace('{contact}', L('/contact'))}></p>
+  <div class="text-center mt-14 lg:mt-[140px]"><a href={L('/contact')} class="text-brand text-[17px] lg:text-[21px] font-medium border-b border-brand pb-0.5 hover:text-brand-dark">{u.tours.seeMore}</a></div>
+</section>
+</BaseLayout>

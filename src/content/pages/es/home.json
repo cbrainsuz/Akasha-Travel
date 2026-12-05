@@ -1,0 +1,84 @@
+{
+  "heroKicker": "Te espera un viaje inolvidable",
+  "heroTitle": "Descubre Asia Central",
+  "heroText": "Vive la emoción de explorar los destinos más fascinantes del mundo con nuestros paquetes de viaje diseñados por expertos.",
+  "searchDests": [
+    "Samarcanda, Uzbekistán",
+    "Bujará, Uzbekistán",
+    "Jiva, Uzbekistán",
+    "Taskent, Uzbekistán",
+    "Fergana, Uzbekistán",
+    "Kirguistán",
+    "Tayikistán",
+    "Kazajistán"
+  ],
+  "feats": [
+    {
+      "t": "Clientes encantados",
+      "d": "Ofrecemos el mejor servicio<br>y experiencia a nuestros clientes."
+    },
+    {
+      "t": "Aventura auténtica",
+      "d": "Hacemos vivir a nuestros clientes<br>una aventura de verdad."
+    },
+    {
+      "t": "Guías expertos",
+      "d": "Solo trabajamos con<br>guías turísticos expertos."
+    },
+    {
+      "t": "Fechas flexibles",
+      "d": "Nos adaptamos<br>a tus fechas de viaje."
+    }
+  ],
+  "introTitle": "Viajes sin esfuerzo,<br>servicio excepcional",
+  "introP1": "Diseñamos viajes que van más allá del turismo: experiencias arraigadas en la cultura, la autenticidad y una comodidad sin complicaciones. De las antiguas ciudades de la Ruta de la Seda a paisajes ocultos que pocos turistas ven, cada itinerario se crea con cuidado para adaptarse a tus intereses, tu ritmo y tu forma de viajar.",
+  "introP2": "Nuestra experiencia local hace que no te limites a visitar destinos: conectas de verdad con ellos.",
+  "introImgAlt": "Viajera en una madrasa de Bujará",
+  "promo1Title": "Escápate al paraíso",
+  "promo1Text": "¡Reserva ahora y ahorra un 20 %<br>en tu escapada!",
+  "promo2Title": "La aventura<br>te espera",
+  "promo2Text": "¡Reserva un tour hoy y llévate<br>una excursión de senderismo GRATIS!",
+  "steps": [
+    {
+      "t": "Planificación",
+      "d": "Planificamos qué hacer<br>cada día del viaje."
+    },
+    {
+      "t": "Reservas",
+      "d": "Reservamos los hoteles<br>y traslados necesarios."
+    },
+    {
+      "t": "Preparación",
+      "d": "Preparamos el alojamiento<br>y todo lo necesario."
+    },
+    {
+      "t": "Experiencia",
+      "d": "Te ofrecemos el mejor viaje<br>con nuestro guía."
+    }
+  ],
+  "qualityTitle": "Solo la mejor calidad para ti",
+  "qualityText": "Mereces la mejor calidad<br>para experiencias inolvidables.",
+  "qualityImgAlt": "Plaza del Registán",
+  "stats": [
+    "años de experiencia",
+    "destinos",
+    "clientes satisfechos",
+    "clientes atendidos"
+  ],
+  "testimonials": [
+    {
+      "q": "Todo estuvo perfectamente organizado, desde los guías hasta los hoteles. En Samarcanda y Bujará parecía que viajábamos atrás en el tiempo, y nuestro guía daba vida a cada historia. Muy recomendable para quien busque una experiencia cultural más profunda.",
+      "f": "Clienta del Reino Unido"
+    },
+    {
+      "q": "El viaje superó todas nuestras expectativas. El itinerario tenía el ritmo justo, el servicio fue excelente y descubrimos lugares que nunca habríamos encontrado por nuestra cuenta. Uzbekistán es precioso, y este equipo lo hizo todo muy fácil.",
+      "f": "Cliente de Nueva Zelanda"
+    }
+  ],
+  "mustSeeTitle": "10 lugares<br>imprescindibles<br>de Uzbekistán",
+  "sideBlogTitles": [
+    "Guía de la<br>Ruta de la Seda<br>para primerizos",
+    "Samarcanda o<br>Bujará: ¿cuál<br>elegir?"
+  ],
+  "newsletterText": "Suscríbete a nuestro boletín y recibe ofertas de viaje exclusivas, consejos de expertos e inspiración para tus destinos. No te pierdas la aventura: ¡únete hoy a nuestra lista de correo!"
+}

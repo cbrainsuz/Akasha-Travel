@@ -1,0 +1,29 @@
+{
+  "order": 13,
+  "title": "Samarkand vs Bukhara: Which to Choose?",
+  "category": "Destination",
+  "date": "January 10, 2026",
+  "img": "blog-samarkand-vs-bukhara.jpg",
+  "thumb": "blog-samarkand-vs-bukhara.jpg",
+  "hero": "hero-about.jpg",
+  "excerpt": "Grand monuments or medieval atmosphere? Help choosing between two icons.",
+  "intro": "Short on time and need to choose? Here's how the two cities compare.",
+  "sections": [
+    {
+      "heading": "Choose Samarkand if…",
+      "paragraphs": [
+        "You want monumental scale: Registan, Bibi-Khanym and Shah-i-Zinda are breathtaking."
+      ],
+      "img": "promo-registan.jpg"
+    },
+    {
+      "heading": "Choose Bukhara if…",
+      "paragraphs": [
+        "You prefer atmosphere: a car-free old town, tea houses and craftsmen at work."
+      ],
+      "img": "blog-samarkand-vs-bukhara.jpg"
+    }
+  ],
+  "quote": "Honestly? Take the 90-minute train and see both.",
+  "outro": "Our Samarkand & Bukhara Express covers both in three days."
+}

@@ -1,0 +1,84 @@
+{
+  "heroKicker": "Ti aspetta un viaggio indimenticabile",
+  "heroTitle": "Scopri l’Asia centrale",
+  "heroText": "Vivi l’emozione di esplorare le mete più affascinanti del mondo con i nostri pacchetti di viaggio curati da esperti.",
+  "searchDests": [
+    "Samarcanda, Uzbekistan",
+    "Bukhara, Uzbekistan",
+    "Khiva, Uzbekistan",
+    "Tashkent, Uzbekistan",
+    "Fergana, Uzbekistan",
+    "Kirghizistan",
+    "Tagikistan",
+    "Kazakistan"
+  ],
+  "feats": [
+    {
+      "t": "Clienti soddisfatti",
+      "d": "Offriamo il miglior servizio<br>e la migliore esperienza."
+    },
+    {
+      "t": "Avventura autentica",
+      "d": "Facciamo vivere ai nostri clienti<br>un’avventura vera."
+    },
+    {
+      "t": "Guide esperte",
+      "d": "Lavoriamo solo con<br>guide turistiche esperte."
+    },
+    {
+      "t": "Date flessibili",
+      "d": "Ci adattiamo volentieri<br>alle tue date di viaggio."
+    }
+  ],
+  "introTitle": "Viaggi senza pensieri,<br>servizio eccezionale",
+  "introP1": "Progettiamo viaggi che vanno oltre le visite turistiche: esperienze radicate nella cultura, nell’autenticità e in un comfort impeccabile. Dalle antiche città della Via della Seta a paesaggi nascosti raramente visti dai turisti, ogni itinerario è studiato per adattarsi ai tuoi interessi, al tuo ritmo e al tuo stile di viaggio.",
+  "introP2": "La nostra esperienza locale fa sì che tu non ti limiti a visitare i luoghi: entri davvero in contatto con loro.",
+  "introImgAlt": "Viaggiatrice in una madrasa di Bukhara",
+  "promo1Title": "Fuga in paradiso",
+  "promo1Text": "Prenota ora e risparmia il 20%<br>sulla tua vacanza!",
+  "promo2Title": "L’avventura<br>ti aspetta",
+  "promo2Text": "Prenota un tour oggi e ricevi<br>un’escursione GRATUITA!",
+  "steps": [
+    {
+      "t": "Pianificazione",
+      "d": "Pianifichiamo cosa fare<br>in ogni giorno di viaggio."
+    },
+    {
+      "t": "Prenotazione",
+      "d": "Prenotiamo hotel<br>e spostamenti necessari."
+    },
+    {
+      "t": "Preparazione",
+      "d": "Prepariamo alloggi<br>e tutto il necessario."
+    },
+    {
+      "t": "Esperienza",
+      "d": "Ti offriamo il viaggio migliore<br>con la nostra guida."
+    }
+  ],
+  "qualityTitle": "Solo la migliore qualità per te",
+  "qualityText": "Meriti la massima qualità<br>per esperienze indimenticabili.",
+  "qualityImgAlt": "Piazza del Registan",
+  "stats": [
+    "anni di esperienza",
+    "destinazioni",
+    "clienti soddisfatti",
+    "clienti serviti"
+  ],
+  "testimonials": [
+    {
+      "q": "Tutto era organizzato alla perfezione, dalle guide agli hotel. A Samarcanda e Bukhara sembrava di tornare indietro nel tempo, e la nostra guida dava vita a ogni storia. Consigliatissimo a chi cerca un’esperienza culturale più profonda.",
+      "f": "Cliente dal Regno Unito"
+    },
+    {
+      "q": "L’intero viaggio ha superato le nostre aspettative. L’itinerario aveva il ritmo giusto, il servizio era eccellente e abbiamo scoperto luoghi che da soli non avremmo mai trovato. L’Uzbekistan è splendido e questo team ha reso tutto semplicissimo.",
+      "f": "Cliente dalla Nuova Zelanda"
+    }
+  ],
+  "mustSeeTitle": "10 attrazioni<br>imperdibili<br>in Uzbekistan",
+  "sideBlogTitles": [
+    "Guida alla<br>Via della Seta per chi<br>parte la prima volta",
+    "Samarcanda o<br>Bukhara: quale<br>scegliere?"
+  ],
+  "newsletterText": "Iscriviti alla nostra newsletter e ricevi offerte di viaggio esclusive, consigli da insider e ispirazione per le tue mete. Non perderti l’avventura: unisciti alla nostra mailing list oggi stesso!"
+}

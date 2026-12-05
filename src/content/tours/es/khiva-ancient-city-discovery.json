@@ -1,0 +1,40 @@
+{
+  "title": "Descubre la antigua ciudad de Jiva",
+  "location": "Jiva",
+  "duration": "2 días",
+  "group": "Hasta 10 personas",
+  "teaser": "Dos días dentro de Itchan Kala, la ciudad interior amurallada que parece detenida en el siglo XIX.",
+  "overview": "Itchan Kala, en Jiva, es una ciudad amurallada completa: minaretes, palacios, mezquitas y caravasares rodeados por murallas de adobe. En dos días sin prisas la explorarás a la hora dorada y de noche, cuando las multitudes se marchan y la ciudad solo se ilumina con faroles.",
+  "itinerary": [
+    {
+      "title": "Llegada y paseo desde la puerta Oeste",
+      "text": "Llegada desde Urgench y entrada en la ciudad antigua por Ata Darvoza. Visita al minarete Kalta Minor, la fortaleza Kunya Ark y la madrasa de Mohammed Amin Khan, y subida a la torre de vigilancia para ver el atardecer sobre las murallas."
+    },
+    {
+      "title": "Noche en Itchan Kala",
+      "text": "Cena en el patio de una madrasa restaurada y paseo a la luz de los faroles por las callejuelas vacías."
+    },
+    {
+      "title": "Mezquita Juma y palacio Tash-Hauli",
+      "text": "Pasea por el bosque de 218 columnas de madera tallada de la mezquita Juma y después por los patios alicatados del harén de Tash-Hauli."
+    },
+    {
+      "title": "Minarete Islam Khoja y salida",
+      "text": "Sube al minarete más alto de Jiva para disfrutar de una vista de 360°, almuerzo de despedida y traslado a Urgench."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

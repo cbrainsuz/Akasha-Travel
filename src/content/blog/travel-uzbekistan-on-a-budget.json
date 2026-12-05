@@ -1,0 +1,36 @@
+{
+  "order": 10,
+  "title": "How to Travel Uzbekistan on a Budget (Without Missing the Best Spots)",
+  "category": "Tips & Trick",
+  "date": "February 2, 2026",
+  "img": "blog-poi-kalyan.jpg",
+  "thumb": "blog-poi-kalyan.jpg",
+  "hero": "hero-contact.jpg",
+  "excerpt": "Smart ways to save on trains, rooms and food.",
+  "intro": "Uzbekistan is already good value—here's how to make your money go even further.",
+  "sections": [
+    {
+      "heading": "Transport",
+      "paragraphs": [
+        "Choose the Sharq or regular trains instead of Afrosiyob, and use Yandex Go rather than street taxis."
+      ],
+      "img": "blog-bukhara-sunset.jpg"
+    },
+    {
+      "heading": "Accommodation",
+      "paragraphs": [
+        "Family-run guesthouses offer great breakfasts and local advice at a fraction of hotel prices."
+      ],
+      "img": "blog-poi-kalyan.jpg"
+    },
+    {
+      "heading": "Sightseeing",
+      "paragraphs": [
+        "Buy combined tickets in Khiva and Bukhara, and visit monuments early when they're free of crowds."
+      ],
+      "img": null
+    }
+  ],
+  "quote": "Budget travel here doesn't mean missing out—it means meeting more locals.",
+  "outro": "Ask us for a value-focused itinerary."
+}

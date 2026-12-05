@@ -1,0 +1,36 @@
+{
+  "order": 7,
+  "title": "Top 7 Hidden Gems in Uzbekistan Most Tourists Miss",
+  "category": "Tips & Trick",
+  "date": "February 26, 2026",
+  "img": "blog-ceramics.jpg",
+  "thumb": "blog-ceramics.jpg",
+  "hero": "hero-about.jpg",
+  "excerpt": "Seven places off the classic route that are worth the detour.",
+  "intro": "Beyond the famous Silk Road cities lie places few travellers ever see. Here are seven of our favourites.",
+  "sections": [
+    {
+      "heading": "Mountains and Villages",
+      "paragraphs": [
+        "1. Sentob village in the Nurata mountains. 2. The petroglyphs of Sarmishsay. 3. Zaamin National Park, the 'Uzbek Switzerland'."
+      ],
+      "img": "blog-mountains.jpg"
+    },
+    {
+      "heading": "Deserts and Fortresses",
+      "paragraphs": [
+        "4. The desert fortresses of ancient Khorezm (Ayaz-Kala). 5. The Savitsky Museum in Nukus, home to banned Soviet avant-garde art."
+      ],
+      "img": "dest-combined.jpg"
+    },
+    {
+      "heading": "Craft Towns",
+      "paragraphs": [
+        "6. Rishtan's ceramic workshops. 7. Gijduvan, a family pottery dynasty near Bukhara."
+      ],
+      "img": "blog-ceramics.jpg"
+    }
+  ],
+  "quote": "The real Uzbekistan often begins where the tour buses stop.",
+  "outro": "Ask us to add any of these gems to your custom itinerary."
+}

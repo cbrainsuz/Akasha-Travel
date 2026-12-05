@@ -1,0 +1,39 @@
+{
+  "intro": [
+    "Somos un equipo de viajes local apasionado por mostrar la verdadera belleza de Uzbekistán. Gracias a nuestro profundo conocimiento de la historia, la cultura y las joyas ocultas de nuestro país, creamos viajes cuidadosamente diseñados que van más allá de las rutas turísticas habituales. De la icónica arquitectura de Samarcanda al encanto tranquilo de ciudades antiguas como Bujará y Jiva, cada experiencia está pensada para ofrecerte una conexión auténtica y memorable con Uzbekistán.",
+    "Nuestro objetivo es sencillo: que tu viaje sea fluido, personal e inspirador. Nos encargamos de cada detalle, desde planificar las rutas y elegir a los mejores guías hasta garantizar tu comodidad durante todo el viaje. Tanto si vienes por primera vez como si vuelves para conocer más a fondo el país, estamos aquí para crear un viaje que se adapte a tu ritmo, tus intereses y tus expectativas."
+  ],
+  "services": [
+    {
+      "t": "Tours a medida",
+      "d": "Itinerarios hechos a mano según tu ritmo, intereses y presupuesto"
+    },
+    {
+      "t": "Tours urbanos y de un día",
+      "d": "Paseos y excursiones guiadas en Samarcanda, Bujará, Jiva y Taskent"
+    },
+    {
+      "t": "Billetes de tren y avión",
+      "d": "Trenes Afrosiyob y vuelos nacionales reservados y coordinados con tu ruta"
+    },
+    {
+      "t": "Hoteles y yurtas",
+      "d": "Hoteles céntricos de 3 a 5*, hoteles boutique y campamentos de yurtas"
+    },
+    {
+      "t": "Guías locales con licencia",
+      "d": "Expertos narradores de historia, cultura y lugares ocultos"
+    },
+    {
+      "t": "Asistencia 24/7",
+      "d": "Ayuda con el visado electrónico / carta de invitación y asistencia por WhatsApp / Telegram"
+    }
+  ],
+  "roles": [
+    "CEO",
+    "Operadora turística",
+    "Guía",
+    "Guía"
+  ],
+  "ceoQuote": "«Creo en ofrecer a nuestros clientes solo un servicio de viaje de la mejor calidad»."
+}

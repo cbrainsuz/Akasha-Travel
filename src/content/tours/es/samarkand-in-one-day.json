@@ -1,0 +1,44 @@
+{
+  "title": "Samarcanda en un día – Tour de maravillas eternas",
+  "location": "Samarcanda",
+  "duration": "1 día",
+  "group": "Hasta 12 personas",
+  "teaser": "El Registán, Gur-e-Amir, Bibi-Janym y Shah-i-Zinda en un solo día con el ritmo perfecto.",
+  "overview": "Descubre la belleza eterna de Samarcanda en un día inolvidable. Este tour cuidadosamente diseñado te lleva por los lugares más emblemáticos de la ciudad, desde la majestuosa plaza del Registán hasta la sagrada necrópolis de Shah-i-Zinda. Recorre siglos de historia, admira una arquitectura islámica impresionante y vive el ambiente local en el animado bazar de Siab.",
+  "itinerary": [
+    {
+      "title": "Recogida en el hotel y presentación",
+      "text": "Conoce a tu guía en el hotel y comienza el viaje por la rica historia de Samarcanda. Por el camino, una breve introducción a la ciudad, a su papel en la Ruta de la Seda y al legado de Amir Timur."
+    },
+    {
+      "title": "Plaza del Registán",
+      "text": "Sitúate en el corazón de la Samarcanda timúrida, rodeado por las madrasas de Ulugh Beg, Sher-Dor y Tilla-Kari. Tu guía te explica la astronomía, la caligrafía y los azulejos ocultos en cada fachada, con tiempo para explorar los patios y los talleres artesanos."
+    },
+    {
+      "title": "Mausoleo de Gur-e-Amir",
+      "text": "Visita la cúpula turquesa acanalada que alberga la tumba de Amir Timur y sus descendientes. En el interior, el techo de papel maché dorado y la lápida de jade verde oscuro son de los interiores más impactantes de Asia Central."
+    },
+    {
+      "title": "Mezquita de Bibi-Janym",
+      "text": "En su día una de las mayores mezquitas del mundo islámico, Bibi-Janym sigue impresionando por sus dimensiones. Después de la visita, cruza la calle hasta el bazar de Siab para comprar frutos secos, pan non recién hecho y hacer una pausa tranquila para comer."
+    },
+    {
+      "title": "Necrópolis de Shah-i-Zinda",
+      "text": "Termina en la «avenida de los mausoleos», una estrecha calle de santuarios cubiertos con la mejor mayólica y terracota tallada de Samarcanda. La luz de última hora de la tarde hace brillar los azules: un final inolvidable antes de volver al hotel."
+    }
+  ],
+  "included": [
+    "Guía profesional",
+    "Transporte privado",
+    "Recogida y regreso al hotel",
+    "Entradas a todos los monumentos",
+    "Agua embotellada"
+  ],
+  "not_included": [
+    "Vuelos internacionales",
+    "Tasas de visado en tu país",
+    "Seguro de viaje internacional",
+    "Propinas para guía y conductor",
+    "Comidas y gastos personales"
+  ]
+}

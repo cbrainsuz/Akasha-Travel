@@ -1,0 +1,36 @@
+{
+  "order": 11,
+  "title": "10 Must-See Attractions in Uzbekistan",
+  "category": "Culture & History",
+  "date": "January 25, 2026",
+  "img": "blog-must-see.jpg",
+  "thumb": "blog-must-see.jpg",
+  "hero": "blog-must-see.jpg",
+  "excerpt": "The ten sights every first-time visitor should see.",
+  "intro": "If you only see ten places in Uzbekistan, make it these.",
+  "sections": [
+    {
+      "heading": "Samarkand",
+      "paragraphs": [
+        "1. Registan Square. 2. Shah-i-Zinda. 3. Gur-e-Amir."
+      ],
+      "img": "promo-registan.jpg"
+    },
+    {
+      "heading": "Bukhara",
+      "paragraphs": [
+        "4. Po-i-Kalyan. 5. The Ark Fortress. 6. Lyabi-Hauz."
+      ],
+      "img": "blog-kalyan.jpg"
+    },
+    {
+      "heading": "Khiva and Beyond",
+      "paragraphs": [
+        "7. Itchan Kala. 8. Juma Mosque. 9. Tashkent Metro. 10. Aydarkul Lake."
+      ],
+      "img": "tour-khiva.jpg"
+    }
+  ],
+  "quote": "Each of these places tells a chapter of the Silk Road story.",
+  "outro": "All ten are covered across our tour packages."
+}

@@ -1,0 +1,84 @@
+{
+  "heroKicker": "Un voyage inoubliable vous attend",
+  "heroTitle": "Découvrez l’Asie centrale",
+  "heroText": "Vivez le frisson de la découverte des destinations les plus fascinantes du monde grâce à nos circuits conçus par des experts.",
+  "searchDests": [
+    "Samarcande, Ouzbékistan",
+    "Boukhara, Ouzbékistan",
+    "Khiva, Ouzbékistan",
+    "Tachkent, Ouzbékistan",
+    "Ferghana, Ouzbékistan",
+    "Kirghizistan",
+    "Tadjikistan",
+    "Kazakhstan"
+  ],
+  "feats": [
+    {
+      "t": "Clients ravis",
+      "d": "Nous offrons le meilleur service<br>et la meilleure expérience à nos clients."
+    },
+    {
+      "t": "Aventure authentique",
+      "d": "Nous faisons vivre une vraie<br>aventure à nos clients."
+    },
+    {
+      "t": "Guides experts",
+      "d": "Nous ne travaillons qu’avec<br>des guides experts."
+    },
+    {
+      "t": "Dates flexibles",
+      "d": "Nous nous adaptons<br>à vos dates de voyage."
+    }
+  ],
+  "introTitle": "Voyager sans effort,<br>un service exceptionnel",
+  "introP1": "Nous concevons des voyages qui vont au-delà des visites — des expériences ancrées dans la culture, l’authenticité et un confort sans faille. Des cités antiques de la route de la soie aux paysages secrets rarement vus par les touristes, chaque itinéraire est pensé pour correspondre à vos centres d’intérêt, à votre rythme et à votre façon de voyager.",
+  "introP2": "Grâce à notre expertise locale, vous ne vous contentez pas de visiter des destinations : vous tissez un vrai lien avec elles.",
+  "introImgAlt": "Voyageuse dans une médersa de Boukhara",
+  "promo1Title": "Évadez-vous au paradis",
+  "promo1Text": "Réservez maintenant et économisez 20 %<br>sur votre escapade !",
+  "promo2Title": "L’aventure<br>vous attend",
+  "promo2Text": "Réservez un circuit aujourd’hui et recevez<br>une randonnée OFFERTE !",
+  "steps": [
+    {
+      "t": "Planification",
+      "d": "Nous planifions le programme<br>de chaque journée."
+    },
+    {
+      "t": "Réservation",
+      "d": "Nous réservons les hôtels<br>et les trajets nécessaires."
+    },
+    {
+      "t": "Préparation",
+      "d": "Nous préparons l’hébergement<br>et tout le nécessaire."
+    },
+    {
+      "t": "Expérience",
+      "d": "Nous vous offrons le meilleur voyage<br>avec notre guide."
+    }
+  ],
+  "qualityTitle": "Seulement le meilleur pour vous",
+  "qualityText": "Vous méritez la meilleure qualité<br>pour des souvenirs inoubliables.",
+  "qualityImgAlt": "Place du Régistan",
+  "stats": [
+    "ans d’expérience",
+    "destinations couvertes",
+    "clients satisfaits",
+    "clients accompagnés"
+  ],
+  "testimonials": [
+    {
+      "q": "Tout était parfaitement organisé, des guides aux hôtels. À Samarcande et Boukhara, on avait l’impression de remonter le temps, et notre guide donnait vie à chaque histoire. Je recommande vivement à tous ceux qui recherchent une expérience culturelle plus profonde.",
+      "f": "Cliente du Royaume-Uni"
+    },
+    {
+      "q": "Le voyage a dépassé toutes nos attentes. L’itinéraire était bien rythmé, le service excellent, et nous avons découvert des lieux que nous n’aurions jamais trouvés seuls. L’Ouzbékistan est magnifique, et cette équipe a tout rendu facile.",
+      "f": "Client de Nouvelle-Zélande"
+    }
+  ],
+  "mustSeeTitle": "10 sites<br>incontournables<br>en Ouzbékistan",
+  "sideBlogTitles": [
+    "La route de la soie :<br>guide pour une<br>première découverte",
+    "Samarcande ou<br>Boukhara : laquelle<br>choisir ?"
+  ],
+  "newsletterText": "Inscrivez-vous à notre newsletter et recevez des offres de voyage exclusives, des conseils d’initiés et de l’inspiration. Ne manquez pas l’aventure : rejoignez notre liste de diffusion dès aujourd’hui !"
+}

@@ -1,0 +1,36 @@
+{
+  "order": 3,
+  "title": "Ultimate Uzbekistan Travel Guide: Cities, Routes & Tips (2026 Edition)",
+  "category": "Destination",
+  "date": "March 20, 2026",
+  "img": "tour-samarkand-bukhara.jpg",
+  "thumb": "tour-samarkand-bukhara.jpg",
+  "hero": "hero-tours.jpg",
+  "excerpt": "Everything you need to plan a first trip—cities, routes, budgets and practical tips.",
+  "intro": "Planning your first trip to Uzbekistan? This guide gathers everything you need: where to go, how to move between cities, how long to stay and what it costs.",
+  "sections": [
+    {
+      "heading": "Where to Go",
+      "paragraphs": [
+        "Tashkent for modern life and the metro; Samarkand for monumental Timurid architecture; Bukhara for a walkable medieval centre; Khiva for a perfectly preserved walled city. Add the Fergana Valley for crafts or the Kyzylkum for desert nights."
+      ],
+      "img": "tour-samarkand-bukhara.jpg"
+    },
+    {
+      "heading": "Suggested Routes",
+      "paragraphs": [
+        "7 days: Tashkent – Samarkand – Bukhara. 10 days: add Khiva by train or flight. 14 days: add the Fergana Valley and a yurt night in the Kyzylkum."
+      ],
+      "img": null
+    },
+    {
+      "heading": "Budget & Practicalities",
+      "paragraphs": [
+        "Mid-range travellers spend roughly $70–120 per day including boutique hotels, trains, guides and great food. Book Afrosiyob train tickets a few weeks ahead in high season."
+      ],
+      "img": "blog-woman-madrasa.jpg"
+    }
+  ],
+  "quote": "Take it slow—Uzbekistan rewards travellers who linger over tea and conversation.",
+  "outro": "Want us to put the route together for you? Our team plans every detail from arrival to departure."
+}

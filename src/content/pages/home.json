@@ -1,0 +1,84 @@
+{
+  "heroKicker": "Unforgettable travel awaits",
+  "heroTitle": "Discover Central Asia",
+  "heroText": "Experience the thrill of exploring the world's most fascinating destinations with our expertly curated travel packages.",
+  "searchDests": [
+    "Samarkand, Uzbekistan",
+    "Bukhara, Uzbekistan",
+    "Khiva, Uzbekistan",
+    "Tashkent, Uzbekistan",
+    "Fergana, Uzbekistan",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Kazakhstan"
+  ],
+  "feats": [
+    {
+      "t": "Customer Delight",
+      "d": "We deliver the best service<br>and experience for our customer."
+    },
+    {
+      "t": "Authentic Adventure",
+      "d": "We deliver the real adventure<br>experience for our customer."
+    },
+    {
+      "t": "Expert Guides",
+      "d": "We deliver only expert<br>tour guides for our customer."
+    },
+    {
+      "t": "Time Flexibility",
+      "d": "We welcome time flexibility<br>of traveling for our customer."
+    }
+  ],
+  "introTitle": "Effortless Travel,<br>Exceptional Service",
+  "introP1": "We design journeys that go beyond sightseeing — experiences rooted in culture, authenticity, and seamless comfort. From the ancient cities of the Silk Road to hidden landscapes rarely seen by tourists, every itinerary is thoughtfully crafted to match your interests, pace, and travel style.",
+  "introP2": "Our local expertise ensures you don't just visit destinations — you truly connect with them.",
+  "introImgAlt": "Traveller at a madrasa in Bukhara",
+  "promo1Title": "Escape to Paradise",
+  "promo1Text": "Book now and save 20% on<br>your tropical getaway!",
+  "promo2Title": "Adventure<br>Awaits",
+  "promo2Text": "Book a tour today, get FREE<br>hiking excursion!",
+  "steps": [
+    {
+      "t": "Trip Planning",
+      "d": "We plan on what to do<br>during the trip days."
+    },
+    {
+      "t": "Trip Booking",
+      "d": "We book the necessary<br>hotel and travels for your trip."
+    },
+    {
+      "t": "Trip Preparation",
+      "d": "We prepare all accommodation<br>and trip necessities."
+    },
+    {
+      "t": "Trip Experience",
+      "d": "We give you the best travel<br>experience with our tour guide."
+    }
+  ],
+  "qualityTitle": "Only the best quality for you",
+  "qualityText": "You deserve the ultimate best quality<br>for your memorable experiences.",
+  "qualityImgAlt": "Registan Square",
+  "stats": [
+    "years of experience",
+    "destinations covered",
+    "customer satisfaction",
+    "clients served"
+  ],
+  "testimonials": [
+    {
+      "q": "Everything was perfectly organized — from the guides to the hotels. Samarkand and Bukhara felt like stepping back in time, and our guide made every story come alive. Highly recommended for anyone wanting a deeper cultural experience.",
+      "f": "Client from United Kingdom"
+    },
+    {
+      "q": "The entire trip exceeded our expectations. The itinerary was well-paced, the service was excellent, and we discovered places we would never have found on our own. Uzbekistan is stunning, and this team made it effortless.",
+      "f": "Client from New Zealand"
+    }
+  ],
+  "mustSeeTitle": "10 Must-See<br>Attractions<br>in Uzbekistan",
+  "sideBlogTitles": [
+    "A First-Time<br>Traveler's Guide to<br>the Silk Road",
+    "Samarkand vs<br>Bukhara: Which to<br>Choose?"
+  ],
+  "newsletterText": "Sign up for our newsletter and receive exclusive travel deals, insider tips, and destination inspiration. Don't miss out on the adventure - join our mailing list today!"
+}

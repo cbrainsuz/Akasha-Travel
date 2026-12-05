@@ -1,0 +1,40 @@
+{
+  "title": "Chakhrisabz : montagnes et histoire",
+  "location": "Chakhrisabz",
+  "duration": "2 jours",
+  "group": "Jusqu’à 10 personnes",
+  "teaser": "Franchissez le col de Takhtakaratcha jusqu’à la ville natale d’Amir Timour et son colossal palais Ak-Saraï.",
+  "overview": "Quittez Samarcande par le spectaculaire col de Takhtakaratcha pour rejoindre Chakhrisabz, la « ville verte » où naquit Amir Timour. Associez les ruines de son Palais blanc à une nuit en maison d’hôtes de montagne et une randonnée facile dans les contreforts du Hissar.",
+  "itinerary": [
+    {
+      "title": "Col de Takhtakaratcha",
+      "text": "Route vers le sud depuis Samarcande, avec arrêts photo à 1 700 m et fruits frais achetés aux étals du bord de la route."
+    },
+    {
+      "title": "Ak-Saraï et Dorout Tilavat",
+      "text": "Découvrez le portail de 65 mètres du Palais blanc et la mosquée Kok Goumbaz, puis installation dans une maison d’hôtes familiale."
+    },
+    {
+      "title": "Randonnée dans les contreforts",
+      "text": "Une marche guidée de 3 à 4 heures à travers les noyeraies et les sentiers de bergers, avec pique-nique au bord d’un torrent de montagne."
+    },
+    {
+      "title": "Retour à Samarcande",
+      "text": "Retour par le col dans la lumière de fin d’après-midi et arrivée à Samarcande pour le dîner."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

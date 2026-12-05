@@ -1,0 +1,81 @@
+{
+  "order": 1,
+  "title": "Samarkand in One Day – Timeless Wonders Tour",
+  "location": "Samarkand",
+  "region": "samarkand",
+  "category": "cultural",
+  "months": [
+    "jan",
+    "feb",
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov",
+    "dec"
+  ],
+  "price": 350,
+  "duration": "1 Day",
+  "group": "Up to 12 people",
+  "img": "tour-samarkand-day.jpg",
+  "hero": "hero-single-tour.jpg",
+  "teaser": "See Registan, Gur-e-Amir, Bibi-Khanym and Shah-i-Zinda in a single, perfectly paced day.",
+  "overview": "Discover the timeless beauty of Samarkand in one unforgettable day. This carefully designed tour takes you through the city's most iconic landmarks—from the majestic Registan Square to the sacred Shah-i-Zinda necropolis. Walk through centuries of history, admire breathtaking Islamic architecture, and experience local life at the vibrant Siab Bazaar.",
+  "gallery": [
+    "tour-samarkand-day.jpg",
+    "tour-g-birds.jpg",
+    "promo-registan.jpg",
+    "tour-g-ceiling.jpg",
+    "tour-g-dark.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "09:00",
+      "title": "Hotel Pickup & Tour Introduction",
+      "text": "Meet your guide at the hotel and begin your journey into Samarkand's rich history. On the way, get a short introduction to the city, its role in the Silk Road, and the legacy of Amir Timur.",
+      "img": "tour-itin-shahizinda.jpg"
+    },
+    {
+      "time": "10:00",
+      "title": "Registan Square",
+      "text": "Stand at the heart of Timurid Samarkand, framed by the Ulugbek, Sher-Dor and Tilla-Kari madrasahs. Your guide explains the astronomy, calligraphy and tile-work hidden in every façade, with time to explore the courtyards and artisan workshops.",
+      "img": "promo-registan.jpg"
+    },
+    {
+      "time": "11:00",
+      "title": "Gur-e-Amir Mausoleum",
+      "text": "Visit the ribbed turquoise dome that shelters the tomb of Amir Timur and his descendants. Inside, the gilded papier-mâché ceiling and the dark-green jade tombstone are among the most striking interiors in Central Asia.",
+      "img": "tour-samarkand-day.jpg"
+    },
+    {
+      "time": "12:00",
+      "title": "Bibi-Khanym Mosque",
+      "text": "Once one of the largest mosques in the Islamic world, Bibi-Khanym still overwhelms with its scale. After the visit, cross the street to Siab Bazaar for dried fruit, fresh non bread and a relaxed lunch break.",
+      "img": "tour-g-birds.jpg"
+    },
+    {
+      "time": "15:00",
+      "title": "Shah-i-Zinda Necropolis",
+      "text": "Finish on the 'Avenue of Mausoleums', a narrow street of shrines covered in the finest majolica and carved terracotta in Samarkand. Late-afternoon light makes the blues glow—an unforgettable end to the day before your hotel drop-off.",
+      "img": "tour-itin-shahizinda.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}

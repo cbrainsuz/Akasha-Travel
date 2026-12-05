@@ -1,0 +1,36 @@
+{
+  "title": "Samarcanda e Bukhara express",
+  "location": "Samarcanda",
+  "duration": "3 giorni",
+  "group": "Fino a 12 persone",
+  "teaser": "Due leggendarie città della Via della Seta collegate dal treno ad alta velocità Afrosiyob.",
+  "overview": "La coppia imperdibile dell’Uzbekistan in soli tre giorni. Esplora la monumentale architettura timuride di Samarcanda, sali sul treno ad alta velocità Afrosiyob e trascorri un’intera giornata nel centro storico pedonale di Bukhara. Hotel, biglietti del treno e guide sono organizzati per te.",
+  "itinerary": [
+    {
+      "title": "Il meglio di Samarcanda",
+      "text": "Registan, Gur-e-Amir e Bibi-Khanym con una guida locale, poi cena con vista sul Registan illuminato."
+    },
+    {
+      "title": "Shah-i-Zinda e treno Afrosiyob",
+      "text": "Mattinata a Shah-i-Zinda e all’osservatorio di Ulugbek, poi 90 minuti di treno ad alta velocità fino a Bukhara."
+    },
+    {
+      "title": "Bukhara, giornata intera",
+      "text": "L’Ark, Po-i-Kalyan, le cupole commerciali e Lyabi-Hauz, per finire con una cena d’addio."
+    }
+  ],
+  "included": [
+    "Guida professionale",
+    "Trasporto privato",
+    "Prelievo e rientro in hotel",
+    "Biglietti d’ingresso a tutti i monumenti",
+    "Acqua in bottiglia"
+  ],
+  "not_included": [
+    "Voli internazionali",
+    "Costi del visto nel paese d’origine",
+    "Assicurazione di viaggio internazionale",
+    "Mance per guida e autista",
+    "Pasti e spese personali"
+  ]
+}

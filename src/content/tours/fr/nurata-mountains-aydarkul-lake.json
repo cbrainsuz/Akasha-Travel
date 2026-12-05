@@ -1,0 +1,40 @@
+{
+  "title": "Monts Nourata et lac Aïdarkoul",
+  "location": "Djizak",
+  "duration": "1 jour",
+  "group": "Jusqu’à 12 personnes",
+  "teaser": "Une journée de villages de montagne, de pétroglyphes et de baignade dans un lac du désert.",
+  "overview": "Une excursion rafraîchissante d’une journée depuis Samarcande vers la chaîne de Nourata et le lac Aïdarkoul. Découvrez des pétroglyphes anciens, déjeunez chez une famille du village et baignez-vous dans un lac turquoise entouré de désert.",
+  "itinerary": [
+    {
+      "title": "Départ de Samarcande",
+      "text": "Route vers le nord à travers les champs de coton et la steppe de Djizak."
+    },
+    {
+      "title": "Pétroglyphes de Sarmichsaï",
+      "text": "Parcourez une gorge abritant plus de 4 000 gravures rupestres, dont certaines remontent à 5 000 ans."
+    },
+    {
+      "title": "Déjeuner au village",
+      "text": "Déjeuner fait maison chez une famille locale dans les contreforts de Nourata."
+    },
+    {
+      "title": "Lac Aïdarkoul",
+      "text": "Temps libre pour se baigner et se détendre sur la rive avant le retour à Samarcande en soirée."
+    }
+  ],
+  "included": [
+    "Guide professionnel",
+    "Transport privé",
+    "Prise en charge et retour à l’hôtel",
+    "Billets d’entrée de tous les monuments",
+    "Eau en bouteille"
+  ],
+  "not_included": [
+    "Vols internationaux",
+    "Frais de visa dans votre pays",
+    "Assurance voyage internationale",
+    "Pourboires pour le guide et le chauffeur",
+    "Repas et dépenses personnelles"
+  ]
+}

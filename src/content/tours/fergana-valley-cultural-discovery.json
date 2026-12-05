@@ -1,0 +1,70 @@
+{
+  "order": 8,
+  "title": "Fergana Valley Cultural Discovery",
+  "location": "Fergana",
+  "region": "fergana",
+  "category": "nature",
+  "months": [
+    "mar",
+    "apr",
+    "may",
+    "jun",
+    "sep",
+    "oct",
+    "nov"
+  ],
+  "price": 375,
+  "duration": "2 Days",
+  "group": "Up to 10 people",
+  "img": "tour-fergana.jpg",
+  "hero": "tour-fergana.jpg",
+  "teaser": "Silk weaving in Margilan, ceramics in Rishtan and the green heart of Uzbekistan.",
+  "overview": "The Fergana Valley is Uzbekistan's craft capital. Meet the families who have woven ikat silk in Margilan for generations, try your hand at the potter's wheel in Rishtan, and taste the valley's legendary fruit and bread.",
+  "gallery": [
+    "tour-fergana.jpg",
+    "blog-ceramics.jpg",
+    "dest-kyrgyzstan.jpg",
+    "blog-woman-madrasa.jpg",
+    "blog-silk-road.jpg"
+  ],
+  "itinerary": [
+    {
+      "time": "Day 1",
+      "title": "Kamchik Pass to Kokand",
+      "text": "Scenic drive from Tashkent over the Kamchik Pass, then the Khudayar Khan Palace in Kokand.",
+      "img": "tour-fergana.jpg"
+    },
+    {
+      "time": "Day 1",
+      "title": "Yodgorlik Silk Factory",
+      "text": "See every step of ikat production in Margilan, from silkworm cocoon to hand-dyed fabric.",
+      "img": "blog-silk-road.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Rishtan Ceramics",
+      "text": "Visit a master potter's workshop famed for its turquoise 'ishkor' glaze and paint your own plate.",
+      "img": "blog-ceramics.jpg"
+    },
+    {
+      "time": "Day 2",
+      "title": "Kumtepa Bazaar & Return",
+      "text": "A morning at the traditional Thursday-Sunday bazaar before returning to Tashkent.",
+      "img": "dest-kyrgyzstan.jpg"
+    }
+  ],
+  "included": [
+    "Professional guide",
+    "Private transportation",
+    "Hotel pickup & drop-off",
+    "Entrance tickets to all monuments",
+    "Bottled water"
+  ],
+  "not_included": [
+    "International flights airfare",
+    "Visa fees from home country",
+    "International travel insurance",
+    "Tips for tour guide & driver",
+    "Personal meal & expenses"
+  ]
+}
