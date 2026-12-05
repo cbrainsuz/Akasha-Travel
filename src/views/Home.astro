@@ -48,10 +48,10 @@ const partners = [['google-reviews', 'Google Reviews'], ['tripadvisor', 'Tripadv
 ---
 <BaseLayout title={u.meta.home.title} description={u.meta.home.description} active="home" lightFooter>
 
-<section class="relative h-[840px] md:h-[860px] 2xl:h-[1042px] overflow-hidden">
+<section class="relative md:h-[860px] 2xl:h-[1042px] overflow-hidden">
   <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('/assets/img/hero-home.jpg')"></div>
   <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/15 to-black/10"></div>
-  <div class="relative h-full flex flex-col items-center justify-center text-center text-white px-4 pt-28 lg:pt-6 2xl:-mt-[60px]">
+  <div class="relative min-h-[600px] md:min-h-0 md:h-full flex flex-col items-center justify-center text-center text-white px-4 pt-24 pb-10 md:pb-0 lg:pt-6 2xl:-mt-[60px]">
     <p class="uppercase tracking-[0.3em] text-[14px] sm:text-[18px] lg:text-[26px] font-light">{P.heroKicker}</p>
     <h1 class="font-oswald font-bold uppercase leading-[1.05] text-[34px] sm:text-[52px] lg:text-[68px] 2xl:text-[80px] tracking-wide mt-2">{P.heroTitle}</h1>
     <p class="mt-4 text-[15px] lg:text-[21px] max-w-[740px] leading-relaxed">{P.heroText}</p>
