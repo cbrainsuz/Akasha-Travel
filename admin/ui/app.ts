@@ -257,10 +257,20 @@ function syncSelect() {
   $('#page-btn').dataset.url = path;
   $('#page-list').querySelectorAll('.it').forEach((b) => b.classList.toggle('on', (b as HTMLElement).dataset.url === path));
 }
+/** Opens the page menu under its button, moved left or right as needed so it stays on screen. */
+function placePageMenu() {
+  const menu = $('#page-menu') as HTMLElement, btn = $('#page-btn') as HTMLElement;
+  const pick = (btn.parentElement as HTMLElement).getBoundingClientRect(), b = btn.getBoundingClientRect();
+  const vw = document.documentElement.clientWidth, w = Math.min(menu.offsetWidth, vw - 16);
+  const x = Math.max(8, Math.min(b.left, vw - w - 8));
+  menu.style.left = `${x - pick.left}px`;
+}
+window.addEventListener('resize', () => { if (!$('#page-menu').classList.contains('hidden')) placePageMenu(); });
+
 function closeMenus() { $('#page-menu').classList.add('hidden'); $('#more-menu').classList.add('hidden'); }
 $('#page-btn').addEventListener('click', (e) => {
   e.stopPropagation(); const open = $('#page-menu').classList.contains('hidden'); closeMenus();
-  if (open) { ($('#page-q') as HTMLInputElement).value = ''; renderPageList(); $('#page-menu').classList.remove('hidden'); ($('#page-q') as HTMLInputElement).focus(); }
+  if (open) { ($('#page-q') as HTMLInputElement).value = ''; renderPageList(); $('#page-menu').classList.remove('hidden'); placePageMenu(); ($('#page-q') as HTMLInputElement).focus(); }
 });
 $('#page-q').addEventListener('input', () => { pmExpanded.clear(); renderPageList(); });
 $('#page-q').addEventListener('keydown', (e: KeyboardEvent) => {
