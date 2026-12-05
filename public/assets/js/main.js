@@ -154,9 +154,49 @@
   // Lightbox for tour gallery
   const links = $$('.js-lightbox');
   if (links.length) {
-    const lb = document.createElement('div'); lb.id = 'lightbox'; lb.innerHTML = '<img alt="">'; document.body.appendChild(lb);
-    links.forEach(a => a.addEventListener('click', e => { e.preventDefault(); lb.querySelector('img').src = a.href; lb.classList.add('open'); }));
-    lb.addEventListener('click', () => lb.classList.remove('open'));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+    const lb = document.createElement('div'); lb.id = 'lightbox';
+    lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+    lb.innerHTML = '<button type="button" class="lb-btn lb-close" aria-label="' + tr('lbClose', 'Close') + '">&times;</button>'
+      + '<button type="button" class="lb-btn lb-prev" aria-label="' + tr('lbPrev', 'Previous') + '">&#8249;</button>'
+      + '<img alt="">'
+      + '<button type="button" class="lb-btn lb-next" aria-label="' + tr('lbNext', 'Next') + '">&#8250;</button>'
+      + '<span class="lb-count"></span>';
+    document.body.appendChild(lb);
+    const img = $('img', lb), prev = $('.lb-prev', lb), next = $('.lb-next', lb), count = $('.lb-count', lb);
+    let list = [], cur = 0;
+    const render = () => {
+      img.src = list[cur];
+      const multi = list.length > 1;
+      prev.style.display = next.style.display = count.style.display = multi ? '' : 'none';
+      count.textContent = (cur + 1) + ' / ' + list.length;
+    };
+    const go = d => { if (list.length > 1) { cur = (cur + d + list.length) % list.length; render(); } };
+    const close = () => lb.classList.remove('open');
+    links.forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      // all photos of the same group (gallery or itinerary), each photo once, in page order
+      list = [];
+      links.filter(l => l.dataset.lb === a.dataset.lb).forEach(l => { if (!list.includes(l.href)) list.push(l.href); });
+      cur = Math.max(0, list.indexOf(a.href));
+      render(); lb.classList.add('open');
+    }));
+    prev.addEventListener('click', e => { e.stopPropagation(); go(-1); });
+    next.addEventListener('click', e => { e.stopPropagation(); go(1); });
+    $('.lb-close', lb).addEventListener('click', e => { e.stopPropagation(); close(); });
+    lb.addEventListener('click', e => { if (e.target !== img) close(); });
+    img.addEventListener('click', e => { e.stopPropagation(); go(1); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') go(-1);
+      else if (e.key === 'ArrowRight') go(1);
+    });
+    let sx = null;
+    lb.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', e => {
+      if (sx === null) return;
+      const dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+    });
   }
 })();
