@@ -79,8 +79,12 @@ const jsonLd = [
                 <span class="itin-ico text-ink/70 transition"><Icon name="chev-down" class="w-5 h-5 lg:w-6 lg:h-6" /></span>
               </summary>
               <div class="lg:pl-[124px] pt-5 pb-3">
-                <div class="rounded-[14px] overflow-hidden aspect-[600/240]"><img src={`/assets/img/${s.img}`} alt="" loading="lazy" class="w-full h-full object-cover"></div>
-                <p class="mt-4 text-[14px] lg:text-[16px] font-light text-ink/75 leading-relaxed">{s.text}</p>
+                <p class="text-[14px] lg:text-[16px] font-light text-ink/75 leading-relaxed">{s.text}</p>
+                <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 lg:gap-3 max-w-[560px]">
+                  {(base.itinerary[i]?.images?.length ? base.itinerary[i].images : [base.itinerary[i]?.img ?? s.img]).slice(0, 4).map((im) => (
+                    <a href={`/assets/img/${im}`} class="js-lightbox block rounded-[10px] overflow-hidden aspect-[4/3] bg-soft"><img src={`/assets/img/${im}`} alt={s.title} loading="lazy" class="w-full h-full object-cover hover:scale-105 transition duration-500"></a>
+                  ))}
+                </div>
               </div>
             </details>
           ))}
