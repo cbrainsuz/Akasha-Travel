@@ -66,8 +66,11 @@ const jsonLd = [
           <div><h3 class="font-oswald font-semibold uppercase text-[26px] lg:text-[34px]">{u.tour.notIncluded}</h3><ul class="mt-5 space-y-3 text-[14px] lg:text-[16px] font-light">{t.not_included.map((x) => <li class="flex items-center gap-3"><span class="text-brand"><Icon name="x" class="w-5 h-5" /></span>{x}</li>)}</ul></div>
         </div>
 
-        <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px] mt-16 lg:mt-[80px] mb-7">{u.tour.itinerary}</h2>
-        <div class="space-y-4">
+        <div class="flex items-center justify-between gap-4 mt-16 lg:mt-[80px] mb-7">
+          <h2 class="font-oswald font-semibold uppercase text-[28px] lg:text-[36px]">{u.tour.itinerary}</h2>
+          <button type="button" id="itinToggle" data-view={u.tour.viewAll} data-hide={u.tour.hideAll} aria-controls="itinList" aria-pressed="false" class="shrink-0 inline-flex items-center gap-2 rounded-full border border-brand text-brand hover:bg-brand hover:text-white px-4 lg:px-5 py-2 text-[13px] lg:text-[15px] transition"><span>{u.tour.viewAll}</span></button>
+        </div>
+        <div id="itinList" class="space-y-4">
           {t.itinerary.map((s, i) => (
             <details class={`itin bg-white rounded-[16px] border border-gray-100 ${i === 0 ? 'shadow-card' : ''} px-5 lg:px-7 py-5`} open={i === 0}>
               <summary class="flex items-center gap-6 lg:gap-10 cursor-pointer list-none">
