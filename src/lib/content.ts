@@ -43,6 +43,8 @@ export interface Content {
   recent: string[];
   categories: string[];
   pages: PagesText;
+  /** company details used for search engines (structured data) and sharing */
+  company: Record<string, string>;
 }
 
 const isObj = (v: unknown): v is Record<string, any> => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -117,6 +119,7 @@ function build(lang: Lang): Content {
     recent: site.blog?.recent || [],
     categories: site.blog?.categories || [],
     pages: { home: page('home'), about: page('about'), contact: page('contact'), uzbekistan: page('uzbekistan') },
+    company: site.company || {},
   };
 }
 

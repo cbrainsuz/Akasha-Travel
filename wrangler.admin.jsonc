@@ -1,0 +1,48 @@
+// Admin Worker: the admin page (/admin), its API, logins, and the GitHub and Claude keys.
+// Built only from admin code (admin/, src/lib/), never from the site's templates or scripts.
+// Deploy: `npm run deploy:admin` (GitHub Actions does it on every push to main).
+// Secrets (set once with `npx wrangler secret put <NAME> -c wrangler.admin.jsonc`):
+//   ADMIN_USERS, SESSION_SECRET (both from `npm run admin:setup`), GITHUB_TOKEN, ANTHROPIC_API_KEY
+{
+  // Separate from the site Worker (akasha-travel).
+  "name": "akasha-travel-admin",
+  "main": "admin/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": false },
+  // The admin is only at https://akashatravel.uz/admin: no workers.dev address.
+  "workers_dev": false,
+  "preview_urls": false,
+
+  // Only these two paths of the live domain go to this Worker; the rest goes to the site Worker.
+  // (Routes win over the site Worker's custom domain on the same hostname.)
+  "routes": [
+    { "pattern": "akashatravel.uz/admin", "zone_name": "akashatravel.uz" },
+    { "pattern": "akashatravel.uz/admin/api/*", "zone_name": "akashatravel.uz" }
+  ],
+
+  // Logins (rate limits, changed passwords), AI history and usage, cached GitHub snapshots.
+  // No id needed: Wrangler keeps using the namespace this Worker already has.
+  "kv_namespaces": [{ "binding": "ADMIN" }],
+
+  // The public site. Requests for the site that reach this Worker (e.g. the live domain while it is
+  // still attached here) are passed to it.
+  "services": [{ "binding": "SITE", "service": "akasha-travel" }],
+
+  "vars": {
+    "GITHUB_REPO": "cbrainsuz/akasha-travel",
+    "GITHUB_BRANCH": "main",
+    "DRAFT_BRANCH": "admin-draft",
+    "LIVE_URL": "https://akashatravel.uz",
+    // Where the site (and so the draft preview) is served. Usually the live address.
+    "SITE_URL": "https://akashatravel.uz",
+    // Where the admin answers (at /admin). Same as the site.
+    "ADMIN_URL": "https://akashatravel.uz",
+    // Name of the site Worker (its draft previews are at https://draft-<name>.<subdomain>.workers.dev).
+    "SITE_WORKER": "akasha-travel",
+    // Address of the draft preview build. Leave empty: the admin finds it in the build log.
+    "PREVIEW_URL": "",
+    // Monthly AI budget for this site, in tokens (input + output).
+    "AI_MONTHLY_TOKENS": "5000000"
+  }
+}

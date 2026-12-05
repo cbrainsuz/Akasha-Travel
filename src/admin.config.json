@@ -1,0 +1,92 @@
+{
+  "siteName": "Akasha Travel",
+  "logo": "/assets/img/logo-black.png",
+  "groups": [
+    {
+      "id": "settings",
+      "label": "Destinations, FAQ & blog",
+      "folder": "src/content/settings",
+      "ext": ".json",
+      "labels": {
+        "site": "Destinations, FAQ, blog lists & comments"
+      },
+      "urls": {
+        "site": "/"
+      },
+      "allowCreate": false
+    },
+    {
+      "id": "pages",
+      "label": "Pages",
+      "folder": "src/content/pages",
+      "ext": ".json",
+      "labels": {
+        "home": "Home",
+        "about": "About us",
+        "contact": "Contact",
+        "uzbekistan": "Uzbekistan page"
+      },
+      "urls": {
+        "home": "/",
+        "about": "/about",
+        "contact": "/contact",
+        "uzbekistan": "/destinations/uzbekistan"
+      },
+      "allowCreate": false
+    },
+    {
+      "id": "tours",
+      "listUrl": "/tours",
+      "label": "Tours",
+      "folder": "src/content/tours",
+      "ext": ".json",
+      "titleField": "title",
+      "urlPattern": "/tours/{id}",
+      "allowCreate": true
+    },
+    {
+      "id": "blog",
+      "listUrl": "/blog",
+      "label": "Blog posts",
+      "folder": "src/content/blog",
+      "ext": ".json",
+      "titleField": "title",
+      "urlPattern": "/blog/{id}",
+      "allowCreate": true
+    }
+  ],
+  "codeFolders": [
+    "src/components/",
+    "src/layouts/",
+    "src/views/",
+    "src/pages/",
+    "src/styles/",
+    "src/i18n/",
+    "src/data/",
+    "src/utils/",
+    "public/"
+  ],
+  "uploadsFolder": "public/assets/img/uploads",
+  "maxUploadMB": 8,
+  "ai": {
+    "model": "claude-sonnet-5-5",
+    "maxStepsPerPrompt": 30,
+    "maxTokensPerRequest": 600000,
+    "structure": [
+      "Content (text, prices, images) lives in JSON files under src/content/: tours/<slug>.json, blog/<slug>.json, pages/<home|about|contact|uzbekistan>.json, settings/site.json (destinations, FAQ, blog lists, comments). Change content there, never by hard-coding text into templates.",
+      "Templates: page bodies in src/views/ (one .astro file per page type; src/pages/ only lists the addresses), shared parts in src/components/ and src/layouts/BaseLayout.astro. Styles: Tailwind classes in the templates plus src/styles/global.css. Browser script: public/assets/js/main.js. Small helpers in src/utils/.",
+      "Templates read content with getContent(lang) from src/lib/content.ts (tours, posts, destinations, faq, pages...). When you add a new section, put its text in a content JSON file and read it that way, so it stays editable.",
+      "Fixed interface labels (menu, buttons, headings, form fields, month names) for every language are in src/i18n/ui.ts. Changing them is a design/code change.",
+      "Images: public/assets/img/<file>; content fields hold only the file name (e.g. \"tour-samarkand-day.jpg\"), and the templates add /assets/img/. Uploaded photos are in public/assets/img/uploads/, so their content value is \"uploads/<file>\".",
+      "Translations: <folder>/<code>/<same file name>, e.g. src/content/tours/fr/samarkand-in-one-day.json or src/content/pages/ru/home.json. They hold only text, in the same structure; lists of items (itinerary stops, blog sections) are matched by position and must have the same number of items as English. Slugs, images, prices, regions, categories and months always come from English, so leave them out.",
+      "Adding a language: add it to src/data/languages.json, add its labels to src/i18n/ui.ts (both design/code changes), then create its translation files."
+    ],
+    "guide": [
+      "This is the website of Akasha Travel, a tour operator in Samarkand, Uzbekistan, for foreign travellers. The main language is English; the site is also in French, Russian, Italian, Spanish and Chinese.",
+      "Tours (src/content/tours/*.json): the file name is the page address /tours/<file name>. price is a number in USD. region is one of samarkand, bukhara, khiva, tashkent, fergana, kashkadarya, navoi... (as used by existing tours); category is cultural, adventure, nature or city; months use jan...dec. itinerary stops have time (\"Day 1\" or a clock time), title, text and img. order sets the position in lists.",
+      "Blog posts (src/content/blog/*.json): the file name is the page address /blog/<file name>. date is written like \"April 2, 2026\". sections each have heading, paragraphs and img (or null). order sets the position.",
+      "Destinations on the destinations page and in the menu are in src/content/settings/site.json; its blog.popular and blog.recent lists (post file names) choose which posts appear in the blog sidebar and at the top of /blog.",
+      "Page titles and descriptions for search engines are in src/i18n/ui.ts (meta); tours and posts use their title and teaser/excerpt. Titles up to about 60 characters, descriptions 140-160 characters."
+    ]
+  }
+}

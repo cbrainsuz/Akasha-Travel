@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { LOCALES, DEFAULT_LANG, HTML_LANG, localizePath, stripLang, pageLang } from '../i18n/config';
+import { LOCALES, DEFAULT_LANG, HTML_LANG, OG_LOCALE, localizePath, stripLang, pageLang } from '../i18n/config';
 import { useTranslations } from '../i18n/ui';
 import { getContent } from '../lib/content';
 
@@ -15,14 +15,34 @@ interface Props {
   lightFooter?: boolean;
   /** hreflang alternates (off for the 404 page) */
   alternates?: boolean;
+  /** picture shown when the page is shared (file in /assets/img/ or a full address); defaults to the site's */
+  image?: string;
+  /** "article" for blog posts */
+  ogType?: 'website' | 'article';
+  /** extra structured data for search engines (schema.org), e.g. a tour or a post */
+  jsonLd?: Record<string, any> | Record<string, any>[];
 }
-const { title, description, active = 'home', lightFooter = false, alternates = true } = Astro.props;
+const { title, description, active = 'home', lightFooter = false, alternates = true, image, ogType = 'website', jsonLd } = Astro.props;
 const lang = pageLang(Astro.currentLocale, Astro.url);
 const u = useTranslations(lang);
 
 // same page in every language, for hreflang
 const base = stripLang(Astro.url.pathname.replace(/(.)\/$/, '$1'));
 const abs = (l: typeof lang) => new URL(localizePath(base, l), Astro.site).href;
+
+// SEO: canonical address, share image and structured data
+const canonical = abs(lang);
+const company = getContent(lang).company;
+const img = (f?: string) => (!f ? undefined : /^https?:/.test(f) ? f : new URL(f.startsWith('/') ? f : `/assets/img/${f}`, Astro.site).href);
+const shareImage = img(image || company.shareImage);
+const organization = {
+  '@context': 'https://schema.org', '@type': 'TravelAgency', '@id': new URL('/#organization', Astro.site).href,
+  name: company.name, url: new URL('/', Astro.site).href, logo: img('logo-black.png'), image: shareImage,
+  ...(company.phone ? { telephone: company.phone } : {}), ...(company.email ? { email: company.email } : {}),
+  address: { '@type': 'PostalAddress', addressLocality: company.city, postalCode: company.postalCode, addressCountry: company.country },
+};
+const structured = [organization, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])];
+const ldJson = JSON.stringify(structured.length === 1 ? structured[0] : structured).replace(/</g, '\\u003c');
 
 // strings used by public/assets/js/main.js
 const dests = getContent(lang).destinations;
@@ -46,6 +66,16 @@ const jsStrings = {
 <meta name="generator" content={Astro.generator}>
 {alternates && LOCALES.map((l) => <link rel="alternate" hreflang={HTML_LANG[l]} href={abs(l)}>)}
 {alternates && <link rel="alternate" hreflang="x-default" href={abs(DEFAULT_LANG)}>}
+{alternates && <link rel="canonical" href={canonical}>}
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+{alternates && <meta property="og:url" content={canonical}>}
+<meta property="og:type" content={ogType}>
+<meta property="og:site_name" content={company.name}>
+{shareImage && <meta property="og:image" content={shareImage}>}
+<meta property="og:locale" content={OG_LOCALE[lang]}>
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" set:html={ldJson}></script>
 <link rel="icon" type="image/png" href="/assets/img/logo-black.png">
 </head>
 <body class="font-sans text-ink bg-white antialiased overflow-x-hidden">

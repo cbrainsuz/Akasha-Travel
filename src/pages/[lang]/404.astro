@@ -1,8 +1,0 @@
----
-// Localized 404 pages: /fr/404.html etc. (Cloudflare serves the nearest 404.html for missing pages)
-import NotFound from '../../views/NotFound.astro';
-import { LOCALES, DEFAULT_LANG, type Lang } from '../../i18n/config';
-export const getStaticPaths = () => LOCALES.filter((l) => l !== DEFAULT_LANG).map((lang) => ({ params: { lang } }));
-const lang = Astro.params.lang as Lang;
----
-<NotFound lang={lang} />

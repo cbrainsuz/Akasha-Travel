@@ -1,6 +1,7 @@
 /** Akasha Travel – Tailwind config (same tokens as the original static site) */
 module.exports = {
-  content: ['./src/**/*.{astro,ts,js,html}', './public/assets/js/*.js'],
+  // Site templates only (not the admin code in src/lib/admin and src/middleware.ts).
+  content: ['./src/{components,layouts,views,pages,i18n,utils,data}/**/*.{astro,ts,js,html}', '!./src/pages/admin/**', './public/assets/js/*.js'],
   theme: {
     extend: {
       colors: { brand: '#4997D3', 'brand-dark': '#3A84BE', ink: '#222222', muted: '#6B6B6B', soft: '#F5F5F5' },

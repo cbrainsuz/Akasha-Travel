@@ -19,8 +19,17 @@ const p = posts[i];
 const prev = posts[(i - 1 + posts.length) % posts.length];
 const next = posts[(i + 1) % posts.length];
 const body = 'text-[15px] lg:text-[17px] font-light text-ink/80 leading-relaxed';
+// Structured data for search engines: the article and the breadcrumb trail.
+const published = new Date(`${p.date} 12:00 UTC`);
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.excerpt, image: new URL(`/assets/img/${p.img}`, Astro.site).href,
+    ...(Number.isNaN(published.getTime()) ? {} : { datePublished: published.toISOString().slice(0, 10) }), inLanguage: lang,
+    author: { '@id': new URL('/#organization', Astro.site).href }, publisher: { '@id': new URL('/#organization', Astro.site).href },
+    mainEntityOfPage: new URL(L(`/blog/${p.slug}`), Astro.site).href },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[u.common.home, '/'], [u.blog.crumb, '/blog'], [p.title, `/blog/${p.slug}`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(L(path), Astro.site).href })) },
+];
 ---
-<BaseLayout title={`${p.title} — ${u.meta.postSuffix}`} description={p.excerpt} active="blog">
+<BaseLayout title={`${p.title} — ${u.meta.postSuffix}`} description={p.excerpt} active="blog" image={p.img} ogType="article" jsonLd={jsonLd}>
 <PageHero title={esc(p.title)} img={p.hero} titleClass="text-[26px] sm:text-[40px] lg:text-[58px] 2xl:text-[68px] max-w-[1200px]"
   crumbs={[{ label: u.common.home, href: L('/') }, { label: u.blog.crumb, href: L('/blog') }]} />
 <section class="max-w-site mx-auto px-5 pt-12 lg:pt-[80px] pb-16 lg:pb-[140px]">

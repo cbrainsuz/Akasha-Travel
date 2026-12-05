@@ -5,14 +5,21 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "build:admin": "node scripts/build-admin.mjs",
+    "deploy": "npm run deploy:site && npm run deploy:admin",
+    "deploy:site": "astro build && node scripts/prepare-site-deploy.mjs && wrangler deploy -c deploy/site/wrangler.json",
+    "deploy:admin": "node scripts/build-admin.mjs && node scripts/prepare-admin-deploy.mjs && wrangler deploy -c wrangler.admin.deploy.json",
+    "admin:setup": "node scripts/setup-admin.mjs"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^14.4.10",
     "astro": "^7.4.13"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
     "postcss": "^8.5.34",
-    "tailwindcss": "^3.4.19"
+    "tailwindcss": "^3.4.19",
+    "wrangler": "^4.170.0"
   }
 }

@@ -11,6 +11,8 @@ export const LANG_LABELS: Record<Lang, string> = Object.fromEntries(languages.la
 export const HTML_LANG: Record<Lang, string> = Object.fromEntries(languages.languages.map((l) => [l.code, l.html || l.code]));
 /** locale for Intl date formatting */
 const INTL: Record<Lang, string> = Object.fromEntries(languages.languages.map((l) => [l.code, l.intl || l.code]));
+/** Open Graph locale (en_US, fr_FR...) */
+export const OG_LOCALE: Record<Lang, string> = Object.fromEntries(Object.entries(INTL).map(([k, v]) => [k, v.replace('-', '_')]));
 
 export const isLang = (s: string | undefined): s is Lang => !!s && (LOCALES as readonly string[]).includes(s);
 

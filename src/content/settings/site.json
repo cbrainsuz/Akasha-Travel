@@ -1,4 +1,13 @@
 {
+  "company": {
+    "name": "Akasha Travel",
+    "phone": "+998 97 927-72-99",
+    "email": "info@akashatravel.uz",
+    "city": "Samarkand",
+    "postalCode": "140100",
+    "country": "UZ",
+    "shareImage": "hero-home.jpg"
+  },
   "destinations": [
     {
       "key": "uzbekistan",

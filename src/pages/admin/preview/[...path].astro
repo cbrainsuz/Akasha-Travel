@@ -1,0 +1,34 @@
+---
+/* Renders any public page with the draft content (the middleware hands the draft to src/lib/content.ts).
+   Address: /admin/preview/<token>/<page>. Runs on the site Worker, which holds no secrets. */
+import Home from '../../../views/Home.astro';
+import About from '../../../views/About.astro';
+import Contact from '../../../views/Contact.astro';
+import Destinations from '../../../views/Destinations.astro';
+import Uzbekistan from '../../../views/Uzbekistan.astro';
+import Tours from '../../../views/Tours.astro';
+import Tour from '../../../views/Tour.astro';
+import Blog from '../../../views/Blog.astro';
+import Post from '../../../views/Post.astro';
+import NotFound from '../../../views/NotFound.astro';
+import { splitLang } from '../../../lib/i18n';
+import { getContent } from '../../../lib/content';
+
+export const prerender = false;
+
+// Only through the middleware, with a valid preview token.
+if (!(Astro.locals as any).preview) return new Response('Not found', { status: 404 });
+
+// Drop the token, then the language prefix.
+const rest = '/' + (Astro.params.path || '').split('/').slice(1).join('/');
+const { lang, path: raw } = splitLang(rest);
+const path = raw.replace(/(.)\/$/, '$1');
+const c = getContent(lang);
+const PAGES: Record<string, any> = { '/': Home, '/about': About, '/contact': Contact, '/destinations': Destinations, '/destinations/uzbekistan': Uzbekistan, '/tours': Tours, '/blog': Blog };
+let View: any = PAGES[path];
+let slug: string | undefined;
+const m = /^\/(tours|blog)\/([^/]+)$/.exec(path);
+if (!View && m && (m[1] === 'tours' ? c.toursBySlug : c.postsBySlug)[m[2]]) { View = m[1] === 'tours' ? Tour : Post; slug = m[2]; }
+if (!View) { View = NotFound; Astro.response.status = 404; }
+---
+<View lang={lang} slug={slug} />

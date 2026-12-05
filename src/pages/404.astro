@@ -1,4 +1,7 @@
 ---
+// Missing pages: rendered by the site Worker in the language of the address (/fr/... -> French).
 import NotFound from '../views/NotFound.astro';
+import { langFromPath } from '../i18n/config';
+export const prerender = false;
 ---
-<NotFound lang="en" />
+<NotFound lang={langFromPath(Astro.url.pathname)} />

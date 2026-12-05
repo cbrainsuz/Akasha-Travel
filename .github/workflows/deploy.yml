@@ -1,0 +1,78 @@
+# Deploys whenever main changes (for example when the owner presses Publish in the admin).
+#
+# Two jobs, on purpose:
+# - build: builds the site. This runs the site's templates and scripts, which the admin's AI can
+#   change, so this job gets NO secrets (no Cloudflare token, and a read-only GitHub token that is
+#   not even kept in the checkout).
+# - deploy: holds the Cloudflare token. It never runs code from the build: it uploads the built
+#   files with a config written from the trusted wrangler.jsonc (scripts/prepare-site-deploy.mjs),
+#   and builds the admin Worker from admin code only (admin/, src/lib/).
+name: Deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: dist/
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Packages come from the lockfile, which the admin cannot change; no install scripts.
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist
+      - name: Prepare site upload
+        run: node scripts/prepare-site-deploy.mjs dist
+      # The two Workers bind to each other. On the very first deploy one of them does not exist yet,
+      # so if the site deploy fails here it is tried once more after the admin is deployed.
+      - name: Deploy site
+        id: site
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        continue-on-error: true
+        run: npx wrangler deploy -c deploy/site/wrangler.json
+      - name: Build admin page
+        run: node scripts/build-admin.mjs
+      - name: Deploy admin
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          node scripts/prepare-admin-deploy.mjs
+          npx wrangler deploy -c wrangler.admin.deploy.json
+      - name: Deploy site (second try)
+        if: env.CLOUDFLARE_API_TOKEN != '' && steps.site.outcome == 'failure'
+        run: npx wrangler deploy -c deploy/site/wrangler.json

@@ -30,8 +30,15 @@ const time = (s: string) => s.replace(/^Day (\d+)$/, (_, n) => u.tour.day(n));
 const timeW = lang === 'en' ? 'w-[64px] lg:w-[84px]' : 'min-w-[64px] lg:min-w-[84px] whitespace-nowrap';
 const titleHtml = esc(t.title).replace(' – ', ' –<br>');
 const C = 'max-w-site mx-auto px-5';
+// Structured data for search engines: the tour with its price, and the breadcrumb trail.
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'TouristTrip', name: t.title, description: t.teaser, image: new URL(`/assets/img/${t.hero}`, Astro.site).href,
+    provider: { '@id': new URL('/#organization', Astro.site).href },
+    offers: { '@type': 'Offer', price: t.price, priceCurrency: 'USD', url: new URL(L(`/tours/${t.slug}`), Astro.site).href } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[u.common.home, '/'], [u.nav.tours, '/tours'], [t.title, `/tours/${t.slug}`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(path ? { item: new URL(localizePath(path, lang), Astro.site).href } : {}) })) },
+];
 ---
-<BaseLayout title={`${t.title} — ${u.meta.tourSuffix}`} description={t.teaser} active="tours">
+<BaseLayout title={`${t.title} — ${u.meta.tourSuffix}`} description={t.teaser} active="tours" image={t.img} jsonLd={jsonLd}>
 <PageHero title={titleHtml} img={t.hero} titleClass="text-[28px] sm:text-[44px] lg:text-[62px] 2xl:text-[72px] max-w-[1100px]"
   crumbs={[{ label: u.common.home, href: L('/') }, { label: u.nav.tours, href: L('/tours') }, { label: t.location }]} />
 <section class={`${C} pt-12 lg:pt-[50px]`}>

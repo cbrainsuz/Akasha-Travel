@@ -1,6 +1,28 @@
-// Cloudflare Workers (static assets). Deploy: npm run build && npx wrangler deploy
+// Site Worker: the public site and the admin's draft preview. It holds NO secrets: the AI in the
+// admin can change this site's templates and scripts, so nothing here may give access to anything else.
+// The admin (page, API, login, GitHub and Claude keys) is a separate Worker: wrangler.admin.jsonc.
+// Deploys run from GitHub Actions (.github/workflows/deploy.yml); see README, "Site admin".
 {
   "name": "akasha-travel",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": false },
+  "workers_dev": true,
+
+  // Pages are folders (/tours/index.html): serve them at /tours, and send /tours/ to /tours.
+  "assets": { "html_handling": "drop-trailing-slash" },
+
+  // Preview versions of the admin draft (built by .github/workflows/preview.yml) are served at
+  // https://draft-akasha-travel.<your-subdomain>.workers.dev
+  "preview_urls": true,
+
+  // The only thing this Worker can ask the admin for: the draft, with a preview token from the admin page.
+  "services": [{ "binding": "ADMIN", "service": "akasha-travel-admin", "entrypoint": "PreviewData" }],
+
+  "vars": {
+    "LIVE_URL": "https://akashatravel.uz",
+    // Where the admin is (at /admin; a separate Worker, reached through Cloudflare routes).
+    // Only this address may frame the preview.
+    "ADMIN_URL": "https://akashatravel.uz"
+  }
 }
