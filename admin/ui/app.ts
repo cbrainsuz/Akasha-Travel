@@ -158,7 +158,9 @@ function navigate(url: string, reload = false) {
   const built = S.build.needed && S.build.state === 'success' && S.build.previewUrl;
   const src = built ? S.build.previewUrl.replace(/\/$/, '') + (path || '/') : previewBase() + path;
   $('#loading').classList.remove('hidden');
-  if (reload && frame.src.endsWith(src)) frame.contentWindow?.location.reload(); else frame.src = src;
+  // Setting the address again reloads the frame. (location.reload() is blocked when the preview is the
+  // design build on its workers.dev address, a different origin.)
+  frame.src = src;
   syncSelect();
 }
 frame.addEventListener('load', () => $('#loading').classList.add('hidden'));
